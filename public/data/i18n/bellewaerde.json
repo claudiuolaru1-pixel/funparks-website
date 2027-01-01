@@ -1,0 +1,406 @@
+{
+  "overview": {
+    "ov_overview_body": {
+      "en": "Bellewaerde is a theme park and zoo near Ieper (Ypres) in West Flanders, Belgium. It began in 1954 as a tourist centre, later became a safari park and then a theme park, and today covers about 54 hectares of gardens, themed zones and animals. The zones are inspired by countries and landscapes such as Canada, Mexico, India and the Amazon, and its mascot is King Lion. New for 2026 is a rebuilt Canada zone with the Seesaw Swing, the Timber Trail and The Canadian Burger. The park also opens for Christmas, and the Aquapark next door has its own tickets.",
+      "es": "Bellewaerde es un parque temático y zoo cerca de Ieper (Ypres), en Flandes Occidental, Bélgica. Empezó en 1954 como centro turístico, después fue un parque safari y más tarde un parque temático, y hoy ocupa unas 54 hectáreas de jardines, zonas temáticas y animales. Las zonas se inspiran en países y paisajes como Canadá, México, la India y el Amazonas, y su mascota es el Rey León. La novedad de 2026 es una zona de Canadá reconstruida con la Seesaw Swing, el Timber Trail y The Canadian Burger. El parque también abre en Navidad, y el Aquapark de al lado tiene sus propias entradas.",
+      "fr": "Bellewaerde est un parc d'attractions et zoo près d'Ypres (Ieper), en Flandre-Occidentale, en Belgique. Né en 1954 comme centre touristique, il est ensuite devenu un parc safari puis un parc à thème, et couvre aujourd'hui environ 54 hectares de jardins, de zones thématiques et d'animaux. Les zones s'inspirent de pays et de paysages comme le Canada, le Mexique, l'Inde et l'Amazonie, et sa mascotte est le Roi Lion. La nouveauté 2026 est une zone Canada reconstruite avec la Seesaw Swing, le Timber Trail et The Canadian Burger. Le parc ouvre aussi à Noël, et l'Aquapark voisin a ses propres billets.",
+      "de": "Bellewaerde ist ein Freizeitpark mit Zoo bei Ieper (Ypern) in Westflandern, Belgien. Er begann 1954 als Touristenzentrum, wurde später ein Safaripark und dann ein Freizeitpark und umfasst heute rund 54 Hektar Gärten, Themenbereiche und Tiere. Die Bereiche sind von Ländern und Landschaften wie Kanada, Mexiko, Indien und dem Amazonas inspiriert, das Maskottchen ist King Lion. Neu in 2026 ist ein neu gestalteter Canada-Bereich mit der Seesaw Swing, dem Timber Trail und The Canadian Burger. Der Park öffnet auch zu Weihnachten, und der benachbarte Aquapark hat eigene Tickets.",
+      "it": "Bellewaerde è un parco divertimenti con zoo vicino a Ypres (Ieper), nelle Fiandre Occidentali, in Belgio. Nato nel 1954 come centro turistico, è poi diventato un parco safari e quindi un parco a tema, e oggi occupa circa 54 ettari di giardini, aree tematiche e animali. Le aree si ispirano a paesi e paesaggi come Canada, Messico, India e Amazzonia, e la mascotte è King Lion. La novità del 2026 è un'area Canada ricostruita con la Seesaw Swing, il Timber Trail e The Canadian Burger. Il parco apre anche a Natale, e l'Aquapark accanto ha biglietti propri.",
+      "nl": "Bellewaerde is een pretpark met dierentuin bij Ieper in West-Vlaanderen, België. Het begon in 1954 als toeristisch centrum, werd later een safaripark en daarna een pretpark en beslaat nu ongeveer 54 hectare tuinen, themagebieden en dieren. De gebieden zijn geïnspireerd op landen en landschappen als Canada, Mexico, India en de Amazone, en de mascotte is King Lion. Nieuw in 2026 is een herbouwd Canada-gebied met de Seesaw Swing, de Timber Trail en The Canadian Burger. Het park opent ook met Kerstmis, en het Aquapark ernaast heeft eigen tickets.",
+      "pt": "O Bellewaerde é um parque temático com jardim zoológico perto de Ypres (Ieper), na Flandres Ocidental, na Bélgica. Começou em 1954 como centro turístico, depois foi um parque safári e mais tarde um parque temático, e hoje ocupa cerca de 54 hectares de jardins, zonas temáticas e animais. As zonas inspiram-se em países e paisagens como o Canadá, o México, a Índia e a Amazónia, e a mascote é o King Lion. A novidade de 2026 é uma zona do Canadá reconstruída com a Seesaw Swing, o Timber Trail e o The Canadian Burger. O parque também abre no Natal, e o Aquapark ao lado tem bilhetes próprios.",
+      "ru": "Bellewaerde — парк развлечений с зоопарком возле Ипра (Ieper) в Западной Фландрии, Бельгия. Он начинался в 1954 году как туристический центр, затем стал сафари-парком, а потом парком аттракционов и сегодня занимает около 54 га садов, тематических зон и вольеров. Зоны вдохновлены странами и ландшафтами — Канадой, Мексикой, Индией и Амазонией, а талисман парка — Король Лев (King Lion). Новинка 2026 года — перестроенная зона Канады с Seesaw Swing, Timber Trail и рестораном The Canadian Burger. Парк открывается и на Рождество, а соседний Aquapark продаёт собственные билеты.",
+      "zh": "Bellewaerde是比利时西弗兰德省伊普尔（Ieper）附近的主题乐园兼动物园。它1954年作为旅游中心起步，后来成为野生动物园，再发展为主题乐园，如今占地约54公顷，拥有花园、主题区和动物。各区以加拿大、墨西哥、印度和亚马逊等国家和地貌为灵感，吉祥物是狮子王King Lion。2026年新增了重建后的加拿大区，包括Seesaw Swing、Timber Trail和The Canadian Burger。乐园在圣诞期间也会开放，旁边的Aquapark另设门票。",
+      "ar": "Bellewaerde متنزه ترفيهي وحديقة حيوان قرب إيبر (Ypres) في غرب فلاندرز ببلجيكا. بدأ عام 1954 مركزاً سياحياً ثم أصبح متنزه سفاري ثم متنزهاً ترفيهياً، ويمتد اليوم على نحو 54 هكتاراً من الحدائق والمناطق الموضوعية والحيوانات. تستلهم المناطق دولاً ومناظر طبيعية مثل كندا والمكسيك والهند والأمازون، وتميمته هي الأسد الملك King Lion. الجديد في 2026 منطقة كندا المعاد بناؤها مع Seesaw Swing وTimber Trail وThe Canadian Burger. يفتح المتنزه أيضاً في عيد الميلاد، ولمتنزه Aquapark المجاور تذاكره الخاصة."
+    },
+    "ov_highlights_body": {
+      "en": "Wakala and Huracan are the family coasters, Dawson Duel is a duelling alpine coaster where you race a friend, and Boomerang was the first of its kind in Europe. The Seesaw Swing and the Timber Trail are the 2026 additions in the Canada zone. During the Christmas opening the highlight is the Dream Lights walk through the India zone.",
+      "es": "Wakala y Huracan son las montañas rusas familiares, Dawson Duel es una montaña rusa alpina de duelo donde compites con un amigo, y Boomerang fue la primera de su tipo en Europa. La Seesaw Swing y el Timber Trail son las novedades de 2026 en la zona de Canadá. Durante la apertura navideña, lo más destacado es el paseo Dream Lights por la zona de la India.",
+      "fr": "Wakala et Huracan sont les coasters familiaux, Dawson Duel est un coaster alpin en duel où l'on fait la course avec un ami, et Boomerang fut le premier de son genre en Europe. La Seesaw Swing et le Timber Trail sont les nouveautés 2026 dans la zone Canada. Pendant l'ouverture de Noël, le point fort est la balade Dream Lights dans la zone Inde.",
+      "de": "Wakala und Huracan sind die Familien-Coaster, Dawson Duel ist ein Duell-Alpine-Coaster, bei dem du gegen einen Freund antrittst, und Boomerang war der erste seiner Art in Europa. Die Seesaw Swing und der Timber Trail sind die Neuheiten 2026 im Canada-Bereich. In der Weihnachtszeit ist der Dream-Lights-Rundgang durch den Indien-Bereich das Highlight.",
+      "it": "Wakala e Huracan sono le montagne russe per famiglie, Dawson Duel è una montagna russa alpina a duello in cui sfidi un amico, e Boomerang è stata la prima del suo genere in Europa. La Seesaw Swing e il Timber Trail sono le novità 2026 nella zona Canada. Durante l'apertura natalizia il punto forte è la passeggiata Dream Lights nella zona India.",
+      "nl": "Wakala en Huracan zijn de familieachtbanen, Dawson Duel is een duellerende alpine coaster waarop je tegen een vriend racet, en Boomerang was de eerste van zijn soort in Europa. De Seesaw Swing en de Timber Trail zijn de nieuwigheden van 2026 in het Canada-gebied. Tijdens de kerstopening is de Dream Lights-wandeling door het India-gebied het hoogtepunt.",
+      "pt": "A Wakala e a Huracan são as montanhas-russas familiares, a Dawson Duel é uma montanha-russa alpina de duelo onde compete com um amigo, e a Boomerang foi a primeira do seu tipo na Europa. A Seesaw Swing e o Timber Trail são as novidades de 2026 na zona do Canadá. Durante a abertura de Natal, o ponto alto é o passeio Dream Lights pela zona da Índia.",
+      "ru": "Wakala и Huracan — семейные горки, Dawson Duel — дуэльные альпийские горки, где можно гоняться с другом, а Boomerang стали первыми в Европе горками такого типа. Seesaw Swing и Timber Trail — новинки 2026 года в зоне Канады. Во время рождественского открытия главное событие — прогулка Dream Lights по зоне Индии.",
+      "zh": "Wakala和Huracan是家庭过山车，Dawson Duel是可以与朋友竞速的对决式高山过山车，Boomerang则是欧洲首座同类过山车。Seesaw Swing和Timber Trail是2026年加拿大区的新增项目。圣诞开放期间，最大亮点是穿过印度区的Dream Lights灯光步道。",
+      "ar": "Wakala وHuracan قطاران عائليان، وDawson Duel قطار جبلي متنافس تتسابق فيه مع صديق، وكان Boomerang الأول من نوعه في أوروبا. وSeesaw Swing وTimber Trail هما إضافتا 2026 في منطقة كندا. وخلال افتتاح الميلاد يكون أبرز ما في المتنزه ممشى Dream Lights عبر منطقة الهند."
+    },
+    "ov_did_you_know_body": {
+      "en": "Boomerang, which opened in 1984, was the first Boomerang coaster in Europe. El Volador, from 2005, was the world's first HUSS Topple Tower. Bellewaerde has also opened for Christmas since 2005, with lights and extra attractions, and the Seesaw Swing seats 24 riders and is billed by the park as the largest and highest swing of its kind.",
+      "es": "Boomerang, inaugurada en 1984, fue la primera montaña rusa Boomerang de Europa. El Volador, de 2005, fue la primera Topple Tower de HUSS del mundo. Bellewaerde también abre en Navidad desde 2005, con luces y atracciones extra, y la Seesaw Swing tiene 24 plazas y el parque la presenta como el mayor y más alto columpio de su tipo.",
+      "fr": "Boomerang, ouvert en 1984, fut le premier coaster Boomerang d'Europe. El Volador, de 2005, fut la première Topple Tower de HUSS au monde. Bellewaerde ouvre aussi à Noël depuis 2005, avec des lumières et des attractions en plus, et la Seesaw Swing compte 24 places et est présentée par le parc comme la plus grande et la plus haute balançoire de son genre.",
+      "de": "Boomerang, 1984 eröffnet, war der erste Boomerang-Coaster Europas. El Volador von 2005 war der weltweit erste Topple Tower von HUSS. Bellewaerde öffnet außerdem seit 2005 zu Weihnachten, mit Lichtern und zusätzlichen Attraktionen, und die Seesaw Swing bietet 24 Plätze und wird vom Park als größte und höchste Schaukel ihrer Art bezeichnet.",
+      "it": "Boomerang, aperta nel 1984, è stata la prima montagna russa Boomerang d'Europa. El Volador, del 2005, è stata la prima Topple Tower di HUSS al mondo. Bellewaerde apre anche a Natale dal 2005, con luci e attrazioni extra, e la Seesaw Swing ha 24 posti ed è presentata dal parco come la più grande e alta altalena del suo genere.",
+      "nl": "Boomerang, geopend in 1984, was de eerste Boomerang-achtbaan van Europa. El Volador uit 2005 was de eerste Topple Tower van HUSS ter wereld. Bellewaerde opent sinds 2005 ook met Kerstmis, met lichtjes en extra attracties, en de Seesaw Swing heeft 24 zitplaatsen en wordt door het park omschreven als de grootste en hoogste schommel van zijn soort.",
+      "pt": "A Boomerang, inaugurada em 1984, foi a primeira montanha-russa Boomerang da Europa. O El Volador, de 2005, foi a primeira Topple Tower da HUSS no mundo. O Bellewaerde também abre no Natal desde 2005, com luzes e atrações extra, e a Seesaw Swing tem 24 lugares e é apresentada pelo parque como o maior e mais alto baloiço do seu género.",
+      "ru": "Boomerang, открытые в 1984 году, стали первыми в Европе горками Boomerang. El Volador 2005 года — первая в мире Topple Tower от HUSS. Bellewaerde открывается и на Рождество с 2005 года, с иллюминацией и дополнительными аттракционами, а Seesaw Swing вмещает 24 человека и, по словам парка, является самыми большими и высокими качелями такого типа.",
+      "zh": "1984年开放的Boomerang是欧洲第一座回旋镖过山车。2005年的El Volador是世界上第一座HUSS Topple Tower。Bellewaerde自2005年起也会在圣诞期间开放，配有灯光和额外游乐项目；Seesaw Swing可容纳24人，乐园称其为同类中最大最高的秋千。",
+      "ar": "كان Boomerang الذي افتُتح عام 1984 أول قطار جبال روسية من طراز Boomerang في أوروبا. وكان El Volador عام 2005 أول برج Topple Tower من HUSS في العالم. ويفتح Bellewaerde أبوابه في عيد الميلاد منذ 2005 مع أضواء وألعاب إضافية، وتتسع Seesaw Swing لـ24 راكباً ويصفها المتنزه بأنها أكبر وأعلى أرجوحة من نوعها."
+    },
+    "ov_plan_body": {
+      "en": "The Christmas opening runs from 5 December 2026 to 3 January 2027 on selected days only: weekends first, then most days of the Christmas holidays, usually from 11:00 to 19:00 (11:00 to 17:00 on 24 and 31 December). Check the official calendar, because the park is closed on some days, including 25 December and 1 January. Water rides are closed in winter and other rides may stop in frost. Gate prices are about 47 € for adults, 43 € for children of 100 to 139 cm and 37 € for seniors from 55, and children under 100 cm are free. Christmas tickets can be cheaper online. Parking is 12 €. The Dream Lights walk is best from about 4 p.m.",
+      "es": "La apertura navideña va del 5 de diciembre de 2026 al 3 de enero de 2027 solo en días determinados: primero los fines de semana y luego casi todos los días de las vacaciones de Navidad, normalmente de 11:00 a 19:00 (de 11:00 a 17:00 los días 24 y 31 de diciembre). Consulta el calendario oficial, porque el parque cierra algunos días, entre ellos el 25 de diciembre y el 1 de enero. Las atracciones acuáticas cierran en invierno y otras pueden parar con heladas. En taquilla cuesta unos 47 € para adultos, 43 € para niños de 100 a 139 cm y 37 € para mayores de 55, y los menores de 100 cm entran gratis. Las entradas navideñas pueden ser más baratas online. El aparcamiento cuesta 12 €. El paseo Dream Lights es mejor a partir de las 16:00.",
+      "fr": "L'ouverture de Noël va du 5 décembre 2026 au 3 janvier 2027, uniquement certains jours : d'abord les week-ends, puis la plupart des jours des vacances de Noël, en général de 11 h à 19 h (de 11 h à 17 h les 24 et 31 décembre). Consultez le calendrier officiel, car le parc est fermé certains jours, dont le 25 décembre et le 1er janvier. Les attractions aquatiques sont fermées en hiver et d'autres peuvent s'arrêter en cas de gel. Les tarifs à l'entrée sont d'environ 47 € pour les adultes, 43 € pour les enfants de 100 à 139 cm et 37 € pour les seniors dès 55 ans ; les moins de 100 cm entrent gratuitement. Les billets de Noël peuvent être moins chers en ligne. Le parking coûte 12 €. La balade Dream Lights est idéale à partir de 16 h.",
+      "de": "Die Weihnachtsöffnung läuft vom 5. Dezember 2026 bis 3. Januar 2027 nur an ausgewählten Tagen: zuerst an Wochenenden, dann an den meisten Tagen der Weihnachtsferien, meist von 11:00 bis 19:00 Uhr (am 24. und 31. Dezember von 11:00 bis 17:00 Uhr). Bitte den offiziellen Kalender prüfen, denn an manchen Tagen ist der Park geschlossen, etwa am 25. Dezember und am 1. Januar. Wasserbahnen sind im Winter geschlossen, und bei Frost können weitere Fahrgeschäfte pausieren. An der Kasse kostet der Eintritt etwa 47 € für Erwachsene, 43 € für Kinder von 100 bis 139 cm und 37 € für Senioren ab 55; Kinder unter 100 cm sind frei. Weihnachtstickets sind online oft günstiger. Parken kostet 12 €. Der Dream-Lights-Rundgang ist ab etwa 16 Uhr am schönsten.",
+      "it": "L'apertura natalizia va dal 5 dicembre 2026 al 3 gennaio 2027, solo in alcuni giorni: prima i fine settimana, poi la maggior parte dei giorni delle vacanze di Natale, di solito dalle 11:00 alle 19:00 (dalle 11:00 alle 17:00 il 24 e il 31 dicembre). Controlla il calendario ufficiale, perché il parco è chiuso in alcuni giorni, tra cui il 25 dicembre e il 1° gennaio. Le attrazioni acquatiche sono chiuse in inverno e altre possono fermarsi con il gelo. Alla cassa il biglietto costa circa 47 € per gli adulti, 43 € per i bambini da 100 a 139 cm e 37 € per gli over 55; sotto i 100 cm l'ingresso è gratuito. I biglietti natalizi possono costare meno online. Il parcheggio costa 12 €. La passeggiata Dream Lights è più bella dalle 16:00 circa.",
+      "nl": "De kerstopening loopt van 5 december 2026 tot 3 januari 2027, alleen op geselecteerde dagen: eerst in de weekends, daarna op de meeste dagen van de kerstvakantie, meestal van 11:00 tot 19:00 uur (van 11:00 tot 17:00 uur op 24 en 31 december). Raadpleeg de officiële kalender, want op sommige dagen is het park gesloten, onder meer op 25 december en 1 januari. Waterattracties zijn in de winter gesloten en andere attracties kunnen bij vorst stilvallen. Aan de kassa kost de toegang ongeveer 47 € voor volwassenen, 43 € voor kinderen van 100 tot 139 cm en 37 € voor senioren vanaf 55; kinderen onder 100 cm zijn gratis. Kersttickets zijn online soms goedkoper. Parkeren kost 12 €. De Dream Lights-wandeling is het mooist vanaf ongeveer 16 uur.",
+      "pt": "A abertura de Natal decorre de 5 de dezembro de 2026 a 3 de janeiro de 2027 apenas em dias selecionados: primeiro aos fins de semana e depois na maioria dos dias das férias de Natal, normalmente das 11:00 às 19:00 (das 11:00 às 17:00 a 24 e 31 de dezembro). Consulte o calendário oficial, porque o parque fecha em alguns dias, incluindo 25 de dezembro e 1 de janeiro. As atrações aquáticas fecham no inverno e outras podem parar com geada. Na bilheteira custa cerca de 47 € para adultos, 43 € para crianças dos 100 aos 139 cm e 37 € para maiores de 55; abaixo de 100 cm a entrada é gratuita. Os bilhetes de Natal podem ser mais baratos online. O estacionamento custa 12 €. O passeio Dream Lights é melhor a partir das 16:00.",
+      "ru": "Рождественское открытие длится с 5 декабря 2026 года по 3 января 2027 года, но только в определённые дни: сначала по выходным, затем в большинство дней рождественских каникул, обычно с 11:00 до 19:00 (24 и 31 декабря — с 11:00 до 17:00). Сверяйтесь с официальным календарём: в некоторые дни парк закрыт, в том числе 25 декабря и 1 января. Водные аттракционы зимой закрыты, а другие могут останавливаться при морозе. На кассе билет стоит около 47 € для взрослых, 43 € для детей ростом 100–139 см и 37 € для пенсионеров от 55 лет; дети ниже 100 см проходят бесплатно. Рождественские билеты онлайн иногда дешевле. Парковка стоит 12 €. Прогулка Dream Lights лучше всего с 16:00.",
+      "zh": "圣诞开放时间为2026年12月5日至2027年1月3日，仅限指定日期：先是周末，随后是圣诞假期的大部分日子，通常11:00至19:00（12月24日和31日为11:00至17:00）。请查看官方日历，因为乐园部分日子会关闭，包括12月25日和1月1日。冬季水上项目关闭，结冰时其他项目也可能暂停。现场票价约为成人47欧元，身高100至139厘米的儿童43欧元，55岁以上长者37欧元，100厘米以下儿童免费。圣诞门票网上购买有时更便宜。停车费12欧元。Dream Lights灯光步道最好在下午4点以后游览。",
+      "ar": "يمتد افتتاح الميلاد من 5 ديسمبر 2026 إلى 3 يناير 2027 في أيام محددة فقط: عطلات نهاية الأسبوع أولاً ثم معظم أيام عطلة الميلاد، وعادةً من 11:00 إلى 19:00 (من 11:00 إلى 17:00 في 24 و31 ديسمبر). راجع التقويم الرسمي لأن المتنزه يغلق في بعض الأيام ومنها 25 ديسمبر و1 يناير. وتُغلق الألعاب المائية في الشتاء وقد تتوقف ألعاب أخرى عند الصقيع. يبلغ سعر الدخول عند الشباك نحو 47 يورو للبالغين و43 يورو للأطفال من 100 إلى 139 سم و37 يورو لمن تجاوزوا 55 عاماً، ودخول من هم دون 100 سم مجاني. وقد تكون تذاكر الميلاد أرخص عبر الإنترنت. ويكلف موقف السيارات 12 يورو. ويكون ممشى Dream Lights أجمل من الرابعة عصراً تقريباً."
+    },
+    "ov_photos_body": {
+      "en": "Wakala's curves over the pond and the Seesaw Swing's long arc above the water make the best ride shots. The Huracan building has Maya-style theming, and the Canada zone with the Timber Trail is a pretty backdrop. In winter the Dream Lights walk in the India zone and Santa's Village are the top photo spots, best after dark.",
+      "es": "Las curvas de Wakala sobre el estanque y el largo arco de la Seesaw Swing sobre el agua dan las mejores fotos de atracciones. El edificio de Huracan tiene una ambientación maya, y la zona de Canadá con el Timber Trail es un fondo muy bonito. En invierno, el paseo Dream Lights en la zona de la India y el Pueblo de Papá Noel son los mejores lugares para fotos, sobre todo al anochecer.",
+      "fr": "Les courbes de Wakala au-dessus de l'étang et le long arc de la Seesaw Swing au-dessus de l'eau offrent les plus belles photos d'attractions. Le bâtiment de Huracan a un décor maya, et la zone Canada avec le Timber Trail fait un joli arrière-plan. En hiver, la balade Dream Lights dans la zone Inde et le Village du Père Noël sont les meilleurs spots photo, surtout à la nuit tombée.",
+      "de": "Wakalas Kurven über dem Teich und der lange Bogen der Seesaw Swing über dem Wasser ergeben die besten Fotos. Das Huracan-Gebäude hat eine Maya-Thematisierung, und der Canada-Bereich mit dem Timber Trail ist eine hübsche Kulisse. Im Winter sind der Dream-Lights-Rundgang im Indien-Bereich und das Weihnachtsdorf die besten Fotospots, am schönsten nach Einbruch der Dunkelheit.",
+      "it": "Le curve di Wakala sopra lo stagno e il lungo arco della Seesaw Swing sopra l'acqua regalano le foto più belle. L'edificio di Huracan ha un'ambientazione maya, e la zona Canada con il Timber Trail fa da bella cornice. In inverno la passeggiata Dream Lights nella zona India e il Villaggio di Babbo Natale sono i migliori punti per le foto, soprattutto dopo il tramonto.",
+      "nl": "De bochten van Wakala boven de vijver en de lange boog van de Seesaw Swing boven het water geven de mooiste foto's. Het Huracan-gebouw heeft een Maya-thema, en het Canada-gebied met de Timber Trail is een mooie achtergrond. In de winter zijn de Dream Lights-wandeling in het India-gebied en het Kerstdorp de beste fotoplekken, vooral na het donker worden.",
+      "pt": "As curvas da Wakala sobre o lago e o longo arco da Seesaw Swing sobre a água dão as melhores fotografias. O edifício da Huracan tem uma ambientação maia, e a zona do Canadá com o Timber Trail é um bonito cenário. No inverno, o passeio Dream Lights na zona da Índia e a Aldeia do Pai Natal são os melhores locais para fotografar, sobretudo depois de escurecer.",
+      "ru": "Изгибы Wakala над прудом и длинная дуга Seesaw Swing над водой дают лучшие кадры. Здание Huracan оформлено в стиле майя, а зона Канады с Timber Trail — красивый фон. Зимой лучшие места для съёмки — прогулка Dream Lights в зоне Индии и деревня Санты, особенно после наступления темноты.",
+      "zh": "Wakala在池塘上方的弯道和Seesaw Swing横跨水面的长弧是最佳游乐设施取景。Huracan的建筑带有玛雅风格，设有Timber Trail的加拿大区是漂亮的背景。冬季，印度区的Dream Lights灯光步道和圣诞老人村是最佳拍照地点，天黑后最美。",
+      "ar": "تمنح منحنيات Wakala فوق البركة والقوس الطويل لـ Seesaw Swing فوق الماء أجمل صور الألعاب. ولمبنى Huracan طابع المايا، وتشكل منطقة كندا مع Timber Trail خلفية جميلة. وفي الشتاء يعد ممشى Dream Lights في منطقة الهند وقرية بابا نويل أفضل أماكن التصوير، خاصة بعد حلول الظلام."
+    }
+  },
+  "attractions": {
+    "amazonia": {
+      "desc": {
+        "en": "A boat ride through Mundo Amazonia, the park's Amazon rainforest zone, with jungle scenery along the way. Closed in winter: water rides do not run during the Christmas opening (5 December 2026 to 3 January 2027). They normally reopen with the 2027 season, which has not been announced yet (the 2026 season started on 4 April).",
+        "es": "Un paseo en barca por Mundo Amazonia, la zona del parque dedicada a la selva amazónica, con paisajes de jungla en el recorrido. Cerrada en invierno: las atracciones acuáticas no funcionan durante la apertura navideña (del 5 de diciembre de 2026 al 3 de enero de 2027). Normalmente reabren con la temporada 2027, aún sin anunciar (la de 2026 empezó el 4 de abril).",
+        "fr": "Une balade en bateau à travers Mundo Amazonia, la zone du parc consacrée à la forêt amazonienne, avec des décors de jungle tout au long du parcours. Fermée en hiver : les attractions aquatiques ne fonctionnent pas pendant l'ouverture de Noël (du 5 décembre 2026 au 3 janvier 2027). Elles rouvrent normalement avec la saison 2027, pas encore annoncée (celle de 2026 a commencé le 4 avril).",
+        "de": "Eine Bootsfahrt durch Mundo Amazonia, den Amazonas-Bereich des Parks, mit Dschungelkulisse entlang der Strecke. Im Winter geschlossen: Wasserbahnen laufen während der Weihnachtsöffnung nicht (5. Dezember 2026 bis 3. Januar 2027). Sie öffnen normalerweise mit der Saison 2027 wieder, die noch nicht angekündigt ist (die Saison 2026 begann am 4. April).",
+        "it": "Un giro in barca attraverso Mundo Amazonia, l'area del parco dedicata alla foresta amazzonica, con scenari di giungla lungo il percorso. Chiusa in inverno: le attrazioni acquatiche non funzionano durante l'apertura natalizia (dal 5 dicembre 2026 al 3 gennaio 2027). Di solito riaprono con la stagione 2027, non ancora annunciata (quella del 2026 è iniziata il 4 aprile).",
+        "nl": "Een boottocht door Mundo Amazonia, het Amazonegebied van het park, met junglekaders langs de route. Gesloten in de winter: waterattracties draaien niet tijdens de kerstopening (5 december 2026 tot 3 januari 2027). Ze heropenen normaal met het seizoen 2027, dat nog niet is aangekondigd (het seizoen 2026 begon op 4 april).",
+        "pt": "Um passeio de barco por Mundo Amazonia, a zona do parque dedicada à floresta amazónica, com cenários de selva ao longo do percurso. Fechada no inverno: as atrações aquáticas não funcionam durante a abertura de Natal (de 5 de dezembro de 2026 a 3 de janeiro de 2027). Normalmente reabrem com a temporada de 2027, ainda não anunciada (a de 2026 começou a 4 de abril).",
+        "ru": "Прогулка на лодке по Mundo Amazonia — зоне парка в стиле амазонских джунглей, с декорациями дождевого леса по пути. Закрыт на зиму: водные аттракционы не работают во время рождественского открытия (с 5 декабря 2026 года по 3 января 2027 года). Обычно они открываются с сезоном 2027 года, дата которого ещё не объявлена (сезон 2026 года начался 4 апреля).",
+        "zh": "乘船游览Mundo Amazonia，这是乐园中以亚马逊雨林为主题的区域，沿途布置着丛林景观。 冬季关闭：圣诞开放期间（2026年12月5日至2027年1月3日）水上项目不运行。通常会随2027年运营季重新开放，具体日期尚未公布（2026年运营季于4月4日开始）。",
+        "ar": "رحلة بالقارب عبر Mundo Amazonia، منطقة المتنزه المستوحاة من غابات الأمازون، مع مناظر غابات على طول المسار. مغلقة في الشتاء: لا تعمل الألعاب المائية خلال افتتاح الميلاد (من 5 ديسمبر 2026 إلى 3 يناير 2027). وتُعاد عادةً مع موسم 2027 الذي لم يُعلن عنه بعد (بدأ موسم 2026 في 4 أبريل)."
+      }
+    },
+    "huracan": {
+      "desc": {
+        "en": "A family coaster from Zierer inside an enclosed building, with Maya-style theming. It opened in 2013 and is one of the park's most popular rides.",
+        "es": "Una montaña rusa familiar de Zierer en un edificio cerrado, con ambientación maya. Se inauguró en 2013 y es una de las atracciones más populares del parque.",
+        "fr": "Un coaster familial de Zierer dans un bâtiment fermé, au décor maya. Ouvert en 2013, c'est l'une des attractions les plus populaires du parc.",
+        "de": "Ein Familien-Coaster von Zierer in einem geschlossenen Gebäude mit Maya-Thematisierung. 2013 eröffnet und eines der beliebtesten Fahrgeschäfte des Parks.",
+        "it": "Una montagna russa per famiglie di Zierer in un edificio chiuso, con ambientazione maya. Aperta nel 2013, è una delle attrazioni più popolari del parco.",
+        "nl": "Een familieachtbaan van Zierer in een gesloten gebouw, in Maya-stijl. Geopend in 2013 en een van de populairste attracties van het park.",
+        "pt": "Uma montanha-russa familiar da Zierer num edifício fechado, com ambientação maia. Inaugurada em 2013, é uma das atrações mais populares do parque.",
+        "ru": "Семейные горки Zierer в закрытом здании, оформленном в стиле майя. Открыты в 2013 году и входят в число самых популярных аттракционов парка.",
+        "zh": "Zierer制造的室内家庭过山车，玛雅风格布景，2013年开放，是乐园最受欢迎的项目之一。",
+        "ar": "قطار جبال روسية عائلي من Zierer داخل مبنى مغلق بطابع حضارة المايا، افتُتح عام 2013 وهو من أشهر ألعاب المتنزه."
+      }
+    },
+    "wakala": {
+      "desc": {
+        "en": "A Gerstlauer family coaster in the Canada zone, opened in 2020 and inspired by the Kwakiutl people. It has about 660 m of track at up to 50 km/h, with two lift hills, airtime hills over the pond and a spike finale.",
+        "es": "Una montaña rusa familiar de Gerstlauer en la zona de Canadá, inaugurada en 2020 e inspirada en el pueblo kwakiutl. Tiene unos 660 m de recorrido a hasta 50 km/h, con dos subidas, colinas de ingravidez sobre el estanque y un final con spike.",
+        "fr": "Un coaster familial de Gerstlauer dans la zone Canada, ouvert en 2020 et inspiré du peuple kwakiutl. Il offre environ 660 m de parcours jusqu'à 50 km/h, avec deux lifts, des bosses d'apesanteur au-dessus de l'étang et un final en spike.",
+        "de": "Ein Familien-Coaster von Gerstlauer im Canada-Bereich, 2020 eröffnet und vom Volk der Kwakiutl inspiriert. Er hat rund 660 m Strecke bei bis zu 50 km/h, zwei Lifthills, Airtime-Hügel über dem Teich und ein Spike-Finale.",
+        "it": "Una montagna russa per famiglie di Gerstlauer nella zona Canada, aperta nel 2020 e ispirata al popolo kwakiutl. Ha circa 660 m di percorso fino a 50 km/h, con due salite, collinette di airtime sopra lo stagno e un finale con spike.",
+        "nl": "Een familieachtbaan van Gerstlauer in het Canada-gebied, geopend in 2020 en geïnspireerd op het Kwakiutl-volk. Ze heeft ongeveer 660 m baan met tot 50 km/u, twee liftheuvels, airtimeheuvels boven de vijver en een spike-finale.",
+        "pt": "Uma montanha-russa familiar da Gerstlauer na zona do Canadá, inaugurada em 2020 e inspirada no povo kwakiutl. Tem cerca de 660 m de percurso a até 50 km/h, com duas subidas, colinas de ausência de peso sobre o lago e um final com spike.",
+        "ru": "Семейные горки Gerstlauer в зоне Канады, открыты в 2020 году и вдохновлены народом квакиутль. Трасса длиной около 660 м, скорость до 50 км/ч, два подъёма, «воздушные» холмы над прудом и финал со спайком.",
+        "zh": "Gerstlauer制造的家庭过山车，位于加拿大区，2020年开放，灵感来自夸扣特尔人。轨道长约660米，时速最高50公里，有两段提升、池塘上方的失重坡和结尾的尖刺造型。",
+        "ar": "قطار جبال روسية عائلي من Gerstlauer في منطقة كندا، افتُتح عام 2020 ومستوحى من شعب الكواكيوتل. يبلغ طول مساره نحو 660 م وسرعته حتى 50 كم/س، مع صعودين وتلال انعدام الوزن فوق البركة ونهاية على شكل سبايك."
+      }
+    },
+    "boomerang": {
+      "desc": {
+        "en": "A Boomerang shuttle coaster, opened in 1984. Inversions: 6. The first Boomerang in Europe: the train is pulled up the lift, released through the track, and then runs the whole course again in reverse.",
+        "es": "Una montaña rusa shuttle tipo Boomerang, inaugurada en 1984. Inversiones: 6. El primer Boomerang de Europa: el tren sube por el lift, se suelta por el circuito y luego repite todo el recorrido marcha atrás.",
+        "fr": "Un coaster shuttle de type Boomerang, ouvert en 1984. Inversions : 6. Le premier Boomerang d'Europe : le train est hissé sur la lift, lâché dans le circuit, puis refait tout le parcours en marche arrière.",
+        "de": "Ein Boomerang-Shuttle-Coaster, 1984 eröffnet. Inversionen: 6. Der erste Boomerang Europas: Der Zug wird den Lift hochgezogen, durch die Strecke losgelassen und fährt sie dann komplett rückwärts noch einmal.",
+        "it": "Una montagna russa shuttle tipo Boomerang, aperta nel 1984. Inversioni: 6. Il primo Boomerang d'Europa: il treno viene trainato in cima, lasciato scendere nel percorso e poi ripercorre tutto il tracciato all'indietro.",
+        "nl": "Een Boomerang-shuttlecoaster, geopend in 1984. Inversies: 6. De eerste Boomerang van Europa: de trein wordt omhoog getrokken, door de baan losgelaten en rijdt het hele parcours daarna achterwaarts.",
+        "pt": "Uma montanha-russa shuttle tipo Boomerang, inaugurada em 1984. Inversões: 6. O primeiro Boomerang da Europa: o comboio é puxado para cima, solto pelo circuito e depois percorre todo o trajeto em marcha atrás.",
+        "ru": "Челночные горки типа «Бумеранг», открыты в 1984 году. Инверсии: 6. Первые в Европе горки Boomerang: поезд затаскивают наверх, отпускают по трассе, а затем он проезжает её целиком задним ходом.",
+        "zh": "回旋镖式往返过山车，1984年开放。 翻转次数：6。 欧洲第一座回旋镖过山车：列车先被拉上提升坡，随后冲过轨道，再整段倒行一遍。",
+        "ar": "قطار جبال روسية مكوكي من نوع بوميرانغ، افتُتح عام 1984. عدد الانقلابات: 6. أول بوميرانغ في أوروبا: يُسحب القطار إلى الأعلى ثم ينطلق عبر المسار ثم يعيد المسار كاملاً بالعكس."
+      }
+    },
+    "brazilian_buggies": {
+      "desc": {
+        "en": "A small Zamperla family coaster with a Brazilian theme, opened in 2024 and made for younger children.",
+        "es": "Una pequeña montaña rusa familiar de Zamperla con temática brasileña, inaugurada en 2024 y pensada para los más pequeños.",
+        "fr": "Un petit coaster familial de Zamperla sur le thème du Brésil, ouvert en 2024 et conçu pour les jeunes enfants.",
+        "de": "Ein kleiner Familien-Coaster von Zamperla mit Brasilien-Thema, 2024 eröffnet und für kleinere Kinder gedacht.",
+        "it": "Una piccola montagna russa per famiglie di Zamperla a tema brasiliano, aperta nel 2024 e pensata per i bambini più piccoli.",
+        "nl": "Een kleine familieachtbaan van Zamperla met Braziliaans thema, geopend in 2024 en bedoeld voor jonge kinderen.",
+        "pt": "Uma pequena montanha-russa familiar da Zamperla com tema brasileiro, inaugurada em 2024 e pensada para os mais pequenos.",
+        "ru": "Небольшие семейные горки Zamperla в бразильском стиле, открыты в 2024 году и рассчитаны на детей помладше.",
+        "zh": "Zamperla制造的小型家庭过山车，巴西主题，2024年开放，适合年幼的孩子。",
+        "ar": "قطار جبال روسية عائلي صغير من Zamperla بطابع برازيلي، افتُتح عام 2024 ومخصص للأطفال الصغار."
+      }
+    },
+    "dawson_duel": {
+      "desc": {
+        "en": "A Wiegand duelling alpine coaster in the Canada zone, opened in 2017 and named after Dawson City. Two identical tracks, about 450 m long and up to 25 m high, run side by side so you can race a friend at up to 40 km/h.",
+        "es": "Una montaña rusa alpina de duelo de Wiegand en la zona de Canadá, inaugurada en 2017 y llamada así por Dawson City. Dos circuitos idénticos de unos 450 m y hasta 25 m de altura van en paralelo para competir con un amigo a hasta 40 km/h.",
+        "fr": "Un coaster alpin en duel de Wiegand dans la zone Canada, ouvert en 2017 et nommé d'après Dawson City. Deux pistes identiques d'environ 450 m et jusqu'à 25 m de haut courent côte à côte pour faire la course avec un ami jusqu'à 40 km/h.",
+        "de": "Ein Duell-Alpine-Coaster von Wiegand im Canada-Bereich, 2017 eröffnet und nach Dawson City benannt. Zwei identische Bahnen, rund 450 m lang und bis zu 25 m hoch, laufen nebeneinander, sodass du mit einem Freund mit bis zu 40 km/h um die Wette fahren kannst.",
+        "it": "Una montagna russa alpina a duello di Wiegand nella zona Canada, aperta nel 2017 e intitolata a Dawson City. Due tracciati identici, lunghi circa 450 m e alti fino a 25 m, corrono in parallelo per sfidare un amico fino a 40 km/h.",
+        "nl": "Een duellerende alpine coaster van Wiegand in het Canada-gebied, geopend in 2017 en genoemd naar Dawson City. Twee identieke banen van ongeveer 450 m lang en tot 25 m hoog lopen naast elkaar, zodat je met een vriend tot 40 km/u kunt racen.",
+        "pt": "Uma montanha-russa alpina de duelo da Wiegand na zona do Canadá, inaugurada em 2017 e com o nome de Dawson City. Dois percursos idênticos, com cerca de 450 m e até 25 m de altura, correm lado a lado para competir com um amigo a até 40 km/h.",
+        "ru": "Дуэльные альпийские горки Wiegand в зоне Канады, открыты в 2017 году и названы в честь Доусон-Сити. Две одинаковые трассы длиной около 450 м и высотой до 25 м идут рядом, так что можно наперегонки с другом разогнаться до 40 км/ч.",
+        "zh": "Wiegand制造的对决式高山过山车，位于加拿大区，2017年开放，以道森市命名。两条相同的轨道各长约450米、最高25米，并排而行，你可以与朋友以最高40公里的时速竞速。",
+        "ar": "قطار جبال روسية جبلي متنافس من Wiegand في منطقة كندا، افتُتح عام 2017 وسُمّي نسبةً إلى داوسون سيتي. مساران متطابقان بطول نحو 450 م وارتفاع يصل إلى 25 م يسيران جنباً إلى جنب لتتسابق مع صديق بسرعة تصل إلى 40 كم/س."
+      }
+    },
+    "screaming_eagle": {
+      "desc": {
+        "en": "A HUSS Shot 'n' Drop tower, opened in 1999, that fires riders up to about 52 m and lets them drop back down at up to 70 km/h.",
+        "es": "Una torre Shot 'n' Drop de HUSS, inaugurada en 1999, que lanza a los pasajeros hasta unos 52 m y los deja caer a hasta 70 km/h.",
+        "fr": "Une tour Shot 'n' Drop de HUSS, ouverte en 1999, qui propulse les passagers jusqu'à environ 52 m avant de les laisser retomber jusqu'à 70 km/h.",
+        "de": "Ein Shot-'n'-Drop-Turm von HUSS, 1999 eröffnet, der die Fahrgäste bis auf rund 52 m schießt und mit bis zu 70 km/h wieder nach unten fallen lässt.",
+        "it": "Una torre Shot 'n' Drop di HUSS, aperta nel 1999, che lancia i passeggeri fino a circa 52 m e li lascia ricadere fino a 70 km/h.",
+        "nl": "Een Shot 'n' Drop-toren van HUSS, geopend in 1999, die passagiers tot ongeveer 52 m omhoog schiet en met tot 70 km/u weer laat vallen.",
+        "pt": "Uma torre Shot 'n' Drop da HUSS, inaugurada em 1999, que dispara os passageiros até cerca de 52 m e os deixa cair a até 70 km/h.",
+        "ru": "Башня Shot 'n' Drop от HUSS, открыта в 1999 году: пассажиров выстреливает примерно на 52 м вверх, а затем они падают со скоростью до 70 км/ч.",
+        "zh": "HUSS制造的Shot 'n' Drop塔，1999年开放，将乘客弹射至约52米高，再以最高70公里的时速落下。",
+        "ar": "برج Shot 'n' Drop من HUSS افتُتح عام 1999، يقذف الركاب إلى ارتفاع نحو 52 م ثم يتركهم يسقطون بسرعة تصل إلى 70 كم/س."
+      }
+    },
+    "el_volador": {
+      "desc": {
+        "en": "The world's first Topple Tower from HUSS, opened in 2005: an arm with passenger gondolas rotates and tilts you high above the park. Riders must be between 120 and 195 cm tall. Min 120cm.",
+        "es": "La primera Topple Tower del mundo de HUSS, inaugurada en 2005: un brazo con góndolas gira e inclina a los pasajeros a gran altura sobre el parque. Altura permitida: de 120 a 195 cm. Mín. 120cm.",
+        "fr": "La première Topple Tower au monde, signée HUSS et ouverte en 2005 : un bras portant des nacelles tourne et vous incline très haut au-dessus du parc. Taille autorisée : de 120 à 195 cm. Min 120cm.",
+        "de": "Der weltweit erste Topple Tower von HUSS, 2005 eröffnet: Ein Arm mit Gondeln dreht und neigt dich hoch über dem Park. Körpergröße von 120 bis 195 cm. Min 120cm.",
+        "it": "La prima Topple Tower al mondo di HUSS, aperta nel 2005: un braccio con gondole ruota e inclina i passeggeri molto in alto sopra il parco. Altezza consentita: da 120 a 195 cm. Min 120cm.",
+        "nl": "De eerste Topple Tower ter wereld van HUSS, geopend in 2005: een arm met gondels draait en kantelt je hoog boven het park. Lengte tussen 120 en 195 cm. Min 120cm.",
+        "pt": "A primeira Topple Tower do mundo da HUSS, inaugurada em 2005: um braço com gôndolas gira e inclina os passageiros a grande altura sobre o parque. Altura permitida: de 120 a 195 cm. Mín. 120cm.",
+        "ru": "Первая в мире Topple Tower от HUSS, открыта в 2005 году: рукав с гондолами вращается и наклоняет пассажиров высоко над парком. Рост — от 120 до 195 см. Рост от 120 см.",
+        "zh": "HUSS制造的世界首座Topple Tower，2005年开放：带吊舱的旋臂在乐园上空高处旋转并倾斜。身高要求为120至195厘米。 最低身高120厘米。",
+        "ar": "أول برج Topple Tower في العالم من HUSS افتُتح عام 2005: ذراع بمقصورات يدور ويميل بالركاب عالياً فوق المتنزه. الطول المسموح من 120 إلى 195 سم. الحد الأدنى 120 سم."
+      }
+    },
+    "seesaw_swing": {
+      "desc": {
+        "en": "New in 2026 in the renovated Canada zone: an ART Engineering Wild Swing XL that swings 24 riders side by side over the pond. The park calls it the largest and highest swing of its kind, with vibrating seats and custom music in the gondola. Min 130cm.",
+        "es": "Novedad de 2026 en la zona de Canadá renovada: un Wild Swing XL de ART Engineering que balancea a 24 pasajeros uno junto a otro sobre el estanque. El parque lo presenta como el mayor y más alto columpio de su tipo, con asientos que vibran y música propia en la góndola. Mín. 130cm.",
+        "fr": "Nouveauté 2026 dans la zone Canada rénovée : un Wild Swing XL d'ART Engineering qui balance 24 passagers côte à côte au-dessus de l'étang. Le parc le présente comme la plus grande et la plus haute balançoire de son genre, avec des sièges qui vibrent et une musique sur mesure dans la nacelle. Min 130cm.",
+        "de": "Neu 2026 im erneuerten Canada-Bereich: ein Wild Swing XL von ART Engineering, der 24 Fahrgäste nebeneinander über den Teich schwingen lässt. Der Park nennt ihn die größte und höchste Schaukel ihrer Art, mit vibrierenden Sitzen und eigens produzierter Musik in der Gondel. Min 130cm.",
+        "it": "Novità 2026 nella zona Canada rinnovata: un Wild Swing XL di ART Engineering che fa oscillare 24 passeggeri affiancati sopra lo stagno. Il parco lo presenta come la più grande e alta altalena del suo genere, con sedili che vibrano e musica su misura nella gondola. Min 130cm.",
+        "nl": "Nieuw in 2026 in het vernieuwde Canada-gebied: een Wild Swing XL van ART Engineering die 24 passagiers naast elkaar boven de vijver laat zwaaien. Het park noemt hem de grootste en hoogste schommel van zijn soort, met trillende stoelen en speciaal gemaakte muziek in de gondel. Min 130cm.",
+        "pt": "Novidade de 2026 na zona do Canadá renovada: um Wild Swing XL da ART Engineering que balança 24 passageiros lado a lado sobre o lago. O parque apresenta-o como o maior e mais alto baloiço do seu género, com bancos que vibram e música própria na gôndola. Mín. 130cm.",
+        "ru": "Новинка 2026 года в обновлённой зоне Канады: Wild Swing XL от ART Engineering, который раскачивает 24 пассажира в один ряд над прудом. Парк называет его самыми большими и высокими качелями такого типа; сиденья вибрируют, а в гондоле звучит специально записанная музыка. Рост от 130 см.",
+        "zh": "2026年在翻新后的加拿大区新开：ART Engineering制造的Wild Swing XL，24名乘客并排在池塘上方摆荡。乐园称其为同类中最大最高的秋千，座椅会震动，吊舱内播放专属音乐。 最低身高130厘米。",
+        "ar": "جديد 2026 في منطقة كندا المجددة: لعبة Wild Swing XL من ART Engineering تُرجح 24 راكباً جنباً إلى جنب فوق البركة. يصفها المتنزه بأنها أكبر وأعلى أرجوحة من نوعها، بمقاعد تهتز وموسيقى خاصة داخل المقصورة. الحد الأدنى 130 سم."
+      }
+    },
+    "timber_trail": {
+      "desc": {
+        "en": "New in 2026 in the Canada zone: a 300 m wooden adventure and obstacle course over the water, themed on a Canadian sawmill, with challenges for children and adults.",
+        "es": "Novedad de 2026 en la zona de Canadá: un recorrido de aventura y obstáculos de madera de 300 m sobre el agua, ambientado en un aserradero canadiense, con retos para niños y adultos.",
+        "fr": "Nouveauté 2026 dans la zone Canada : un parcours d'aventure et d'obstacles en bois de 300 m au-dessus de l'eau, sur le thème d'une scierie canadienne, avec des défis pour les enfants et les adultes.",
+        "de": "Neu 2026 im Canada-Bereich: ein 300 m langer Abenteuer- und Hindernisparcours aus Holz über dem Wasser im Look eines kanadischen Sägewerks, mit Herausforderungen für Kinder und Erwachsene.",
+        "it": "Novità 2026 nella zona Canada: un percorso avventura a ostacoli in legno di 300 m sopra l'acqua, a tema segheria canadese, con sfide per bambini e adulti.",
+        "nl": "Nieuw in 2026 in het Canada-gebied: een houten avonturen- en hindernisparcours van 300 m boven het water, met een Canadese houtzagerij als thema, met uitdagingen voor kinderen en volwassenen.",
+        "pt": "Novidade de 2026 na zona do Canadá: um percurso de aventura e obstáculos em madeira de 300 m sobre a água, com o tema de uma serração canadiana, com desafios para crianças e adultos.",
+        "ru": "Новинка 2026 года в зоне Канады: деревянная полоса препятствий длиной 300 м над водой в стиле канадской лесопилки, с испытаниями для детей и взрослых.",
+        "zh": "2026年在加拿大区新开：水面上方长300米的木质探险障碍道，以加拿大锯木厂为主题，为孩子和成人设置了各种挑战。",
+        "ar": "جديد 2026 في منطقة كندا: مسار مغامرات وعقبات خشبي بطول 300 م فوق الماء بطابع مناشر الأخشاب الكندية، مع تحديات للأطفال والكبار."
+      }
+    },
+    "niagara": {
+      "desc": {
+        "en": "A water ride at Bellewaerde where you can expect to get splashed. Bring a poncho or a change of clothes on cooler days. Closed in winter: water rides do not run during the Christmas opening (5 December 2026 to 3 January 2027). They normally reopen with the 2027 season, which has not been announced yet (the 2026 season started on 4 April).",
+        "es": "Una atracción acuática de Bellewaerde en la que es fácil acabar salpicado. Lleva un poncho o ropa de recambio los días más frescos. Cerrada en invierno: las atracciones acuáticas no funcionan durante la apertura navideña (del 5 de diciembre de 2026 al 3 de enero de 2027). Normalmente reabren con la temporada 2027, aún sin anunciar (la de 2026 empezó el 4 de abril).",
+        "fr": "Une attraction aquatique de Bellewaerde où il faut s'attendre à être éclaboussé. Prévoyez un poncho ou des vêtements de rechange quand il fait frais. Fermée en hiver : les attractions aquatiques ne fonctionnent pas pendant l'ouverture de Noël (du 5 décembre 2026 au 3 janvier 2027). Elles rouvrent normalement avec la saison 2027, pas encore annoncée (celle de 2026 a commencé le 4 avril).",
+        "de": "Eine Wasserbahn in Bellewaerde, bei der du mit Spritzern rechnen musst. Nimm an kühleren Tagen einen Poncho oder Wechselkleidung mit. Im Winter geschlossen: Wasserbahnen laufen während der Weihnachtsöffnung nicht (5. Dezember 2026 bis 3. Januar 2027). Sie öffnen normalerweise mit der Saison 2027 wieder, die noch nicht angekündigt ist (die Saison 2026 begann am 4. April).",
+        "it": "Un'attrazione acquatica di Bellewaerde in cui ci si bagna facilmente. Porta un poncho o dei vestiti di ricambio nei giorni più freschi. Chiusa in inverno: le attrazioni acquatiche non funzionano durante l'apertura natalizia (dal 5 dicembre 2026 al 3 gennaio 2027). Di solito riaprono con la stagione 2027, non ancora annunciata (quella del 2026 è iniziata il 4 aprile).",
+        "nl": "Een waterattractie in Bellewaerde waarbij je vrijwel zeker natgespat wordt. Neem op koelere dagen een poncho of droge kleren mee. Gesloten in de winter: waterattracties draaien niet tijdens de kerstopening (5 december 2026 tot 3 januari 2027). Ze heropenen normaal met het seizoen 2027, dat nog niet is aangekondigd (het seizoen 2026 begon op 4 april).",
+        "pt": "Uma atração aquática de Bellewaerde onde é fácil ficar com salpicos. Leve um poncho ou roupa de muda nos dias mais frescos. Fechada no inverno: as atrações aquáticas não funcionam durante a abertura de Natal (de 5 de dezembro de 2026 a 3 de janeiro de 2027). Normalmente reabrem com a temporada de 2027, ainda não anunciada (a de 2026 começou a 4 de abril).",
+        "ru": "Водный аттракцион Bellewaerde, на котором вас наверняка обрызгает. В прохладные дни возьмите дождевик или сменную одежду. Закрыт на зиму: водные аттракционы не работают во время рождественского открытия (с 5 декабря 2026 года по 3 января 2027 года). Обычно они открываются с сезоном 2027 года, дата которого ещё не объявлена (сезон 2026 года начался 4 апреля).",
+        "zh": "Bellewaerde的水上项目，很容易被溅湿。天气较凉时请带上雨披或换洗衣物。 冬季关闭：圣诞开放期间（2026年12月5日至2027年1月3日）水上项目不运行。通常会随2027年运营季重新开放，具体日期尚未公布（2026年运营季于4月4日开始）。",
+        "ar": "لعبة مائية في Bellewaerde من المرجح أن تبتل فيها. أحضر معطفاً واقياً أو ملابس بديلة في الأيام الباردة. مغلقة في الشتاء: لا تعمل الألعاب المائية خلال افتتاح الميلاد (من 5 ديسمبر 2026 إلى 3 يناير 2027). وتُعاد عادةً مع موسم 2027 الذي لم يُعلن عنه بعد (بدأ موسم 2026 في 4 أبريل)."
+      }
+    },
+    "bengal_rapid_river": {
+      "desc": {
+        "en": "A river-rapids ride in the India zone where round boats spin along rushing water. You are very likely to get wet. Closed in winter: water rides do not run during the Christmas opening (5 December 2026 to 3 January 2027). They normally reopen with the 2027 season, which has not been announced yet (the 2026 season started on 4 April).",
+        "es": "Una atracción de rápidos en la zona de la India en la que botes redondos giran por aguas bravas. Lo más probable es que te mojes. Cerrada en invierno: las atracciones acuáticas no funcionan durante la apertura navideña (del 5 de diciembre de 2026 al 3 de enero de 2027). Normalmente reabren con la temporada 2027, aún sin anunciar (la de 2026 empezó el 4 de abril).",
+        "fr": "Une descente de rapides dans la zone Inde où des bouées rondes tournoient sur l'eau vive. Vous serez très probablement mouillé. Fermée en hiver : les attractions aquatiques ne fonctionnent pas pendant l'ouverture de Noël (du 5 décembre 2026 au 3 janvier 2027). Elles rouvrent normalement avec la saison 2027, pas encore annoncée (celle de 2026 a commencé le 4 avril).",
+        "de": "Eine Wildwasserbahn im Indien-Bereich, bei der runde Boote über reißendes Wasser wirbeln. Du wirst sehr wahrscheinlich nass. Im Winter geschlossen: Wasserbahnen laufen während der Weihnachtsöffnung nicht (5. Dezember 2026 bis 3. Januar 2027). Sie öffnen normalerweise mit der Saison 2027 wieder, die noch nicht angekündigt ist (die Saison 2026 begann am 4. April).",
+        "it": "Una discesa di rapide nella zona India in cui barche rotonde girano su acque impetuose. Molto probabilmente ti bagnerai. Chiusa in inverno: le attrazioni acquatiche non funzionano durante l'apertura natalizia (dal 5 dicembre 2026 al 3 gennaio 2027). Di solito riaprono con la stagione 2027, non ancora annunciata (quella del 2026 è iniziata il 4 aprile).",
+        "nl": "Een wildwaterbaan in het India-gebied waar ronde boten over razend water draaien. Je wordt zeer waarschijnlijk nat. Gesloten in de winter: waterattracties draaien niet tijdens de kerstopening (5 december 2026 tot 3 januari 2027). Ze heropenen normaal met het seizoen 2027, dat nog niet is aangekondigd (het seizoen 2026 begon op 4 april).",
+        "pt": "Uma descida de rápidos na zona da Índia em que barcos redondos giram sobre águas agitadas. É muito provável que fique molhado. Fechada no inverno: as atrações aquáticas não funcionam durante a abertura de Natal (de 5 de dezembro de 2026 a 3 de janeiro de 2027). Normalmente reabrem com a temporada de 2027, ainda não anunciada (a de 2026 começou a 4 de abril).",
+        "ru": "Аттракцион «горная река» в зоне Индии: круглые лодки вращаются на бурном потоке. Вы, скорее всего, промокнете. Закрыт на зиму: водные аттракционы не работают во время рождественского открытия (с 5 декабря 2026 года по 3 января 2027 года). Обычно они открываются с сезоном 2027 года, дата которого ещё не объявлена (сезон 2026 года начался 4 апреля).",
+        "zh": "印度区的激流勇进项目，圆形船在湍急的水流中旋转。你很可能会被淋湿。 冬季关闭：圣诞开放期间（2026年12月5日至2027年1月3日）水上项目不运行。通常会随2027年运营季重新开放，具体日期尚未公布（2026年运营季于4月4日开始）。",
+        "ar": "لعبة مجرى مائي سريع في منطقة الهند تدور فيها قوارب مستديرة على مياه متدفقة. من المرجح جداً أن تبتل. مغلقة في الشتاء: لا تعمل الألعاب المائية خلال افتتاح الميلاد (من 5 ديسمبر 2026 إلى 3 يناير 2027). وتُعاد عادةً مع موسم 2027 الذي لم يُعلن عنه بعد (بدأ موسم 2026 في 4 أبريل)."
+      }
+    },
+    "rio_do_cacao": {
+      "desc": {
+        "en": "A water ride themed on the Brazilian rainforest, in the same corner of the park as Mundo Amazonia. Expect a few splashes. Closed in winter: water rides do not run during the Christmas opening (5 December 2026 to 3 January 2027). They normally reopen with the 2027 season, which has not been announced yet (the 2026 season started on 4 April).",
+        "es": "Una atracción acuática con temática de la selva brasileña, en la misma esquina del parque que Mundo Amazonia. Habrá algunas salpicaduras. Cerrada en invierno: las atracciones acuáticas no funcionan durante la apertura navideña (del 5 de diciembre de 2026 al 3 de enero de 2027). Normalmente reabren con la temporada 2027, aún sin anunciar (la de 2026 empezó el 4 de abril).",
+        "fr": "Une attraction aquatique sur le thème de la forêt brésilienne, dans le même coin du parc que Mundo Amazonia. Quelques éclaboussures sont à prévoir. Fermée en hiver : les attractions aquatiques ne fonctionnent pas pendant l'ouverture de Noël (du 5 décembre 2026 au 3 janvier 2027). Elles rouvrent normalement avec la saison 2027, pas encore annoncée (celle de 2026 a commencé le 4 avril).",
+        "de": "Eine Wasserbahn im Thema des brasilianischen Regenwalds, in derselben Ecke des Parks wie Mundo Amazonia. Ein paar Spritzer sind zu erwarten. Im Winter geschlossen: Wasserbahnen laufen während der Weihnachtsöffnung nicht (5. Dezember 2026 bis 3. Januar 2027). Sie öffnen normalerweise mit der Saison 2027 wieder, die noch nicht angekündigt ist (die Saison 2026 begann am 4. April).",
+        "it": "Un'attrazione acquatica a tema foresta brasiliana, nello stesso angolo del parco di Mundo Amazonia. Metti in conto qualche schizzo. Chiusa in inverno: le attrazioni acquatiche non funzionano durante l'apertura natalizia (dal 5 dicembre 2026 al 3 gennaio 2027). Di solito riaprono con la stagione 2027, non ancora annunciata (quella del 2026 è iniziata il 4 aprile).",
+        "nl": "Een waterattractie met het Braziliaanse regenwoud als thema, in dezelfde hoek van het park als Mundo Amazonia. Verwacht een paar spatten. Gesloten in de winter: waterattracties draaien niet tijdens de kerstopening (5 december 2026 tot 3 januari 2027). Ze heropenen normaal met het seizoen 2027, dat nog niet is aangekondigd (het seizoen 2026 begon op 4 april).",
+        "pt": "Uma atração aquática com tema da floresta brasileira, no mesmo canto do parque que Mundo Amazonia. Conte com alguns salpicos. Fechada no inverno: as atrações aquáticas não funcionam durante a abertura de Natal (de 5 de dezembro de 2026 a 3 de janeiro de 2027). Normalmente reabrem com a temporada de 2027, ainda não anunciada (a de 2026 começou a 4 de abril).",
+        "ru": "Водный аттракцион в стиле бразильских джунглей, в том же уголке парка, что и Mundo Amazonia. Несколько брызг гарантировано. Закрыт на зиму: водные аттракционы не работают во время рождественского открытия (с 5 декабря 2026 года по 3 января 2027 года). Обычно они открываются с сезоном 2027 года, дата которого ещё не объявлена (сезон 2026 года начался 4 апреля).",
+        "zh": "以巴西雨林为主题的水上项目，与Mundo Amazonia位于乐园的同一角落。会溅到一些水花。 冬季关闭：圣诞开放期间（2026年12月5日至2027年1月3日）水上项目不运行。通常会随2027年运营季重新开放，具体日期尚未公布（2026年运营季于4月4日开始）。",
+        "ar": "لعبة مائية بطابع الغابات البرازيلية في الزاوية نفسها من المتنزه مع Mundo Amazonia. توقّع بعض الرذاذ. مغلقة في الشتاء: لا تعمل الألعاب المائية خلال افتتاح الميلاد (من 5 ديسمبر 2026 إلى 3 يناير 2027). وتُعاد عادةً مع موسم 2027 الذي لم يُعلن عنه بعد (بدأ موسم 2026 في 4 أبريل)."
+      }
+    },
+    "river_splash": {
+      "desc": {
+        "en": "A water ride with big splashes, so you will probably get wet. Take a poncho or spare clothes along. Closed in winter: water rides do not run during the Christmas opening (5 December 2026 to 3 January 2027). They normally reopen with the 2027 season, which has not been announced yet (the 2026 season started on 4 April).",
+        "es": "Una atracción acuática con grandes salpicaduras, así que lo normal es acabar mojado. Lleva un poncho o ropa de repuesto. Cerrada en invierno: las atracciones acuáticas no funcionan durante la apertura navideña (del 5 de diciembre de 2026 al 3 de enero de 2027). Normalmente reabren con la temporada 2027, aún sin anunciar (la de 2026 empezó el 4 de abril).",
+        "fr": "Une attraction aquatique aux grosses éclaboussures : vous serez probablement mouillé. Emportez un poncho ou des vêtements de rechange. Fermée en hiver : les attractions aquatiques ne fonctionnent pas pendant l'ouverture de Noël (du 5 décembre 2026 au 3 janvier 2027). Elles rouvrent normalement avec la saison 2027, pas encore annoncée (celle de 2026 a commencé le 4 avril).",
+        "de": "Eine Wasserbahn mit großen Spritzern, du wirst also wahrscheinlich nass. Nimm einen Poncho oder Wechselkleidung mit. Im Winter geschlossen: Wasserbahnen laufen während der Weihnachtsöffnung nicht (5. Dezember 2026 bis 3. Januar 2027). Sie öffnen normalerweise mit der Saison 2027 wieder, die noch nicht angekündigt ist (die Saison 2026 begann am 4. April).",
+        "it": "Un'attrazione acquatica con grossi schizzi, quindi probabilmente ti bagnerai. Porta un poncho o dei vestiti di ricambio. Chiusa in inverno: le attrazioni acquatiche non funzionano durante l'apertura natalizia (dal 5 dicembre 2026 al 3 gennaio 2027). Di solito riaprono con la stagione 2027, non ancora annunciata (quella del 2026 è iniziata il 4 aprile).",
+        "nl": "Een waterattractie met flinke spetters, dus je wordt waarschijnlijk nat. Neem een poncho of droge kleren mee. Gesloten in de winter: waterattracties draaien niet tijdens de kerstopening (5 december 2026 tot 3 januari 2027). Ze heropenen normaal met het seizoen 2027, dat nog niet is aangekondigd (het seizoen 2026 begon op 4 april).",
+        "pt": "Uma atração aquática com grandes salpicos, por isso provavelmente vai ficar molhado. Leve um poncho ou roupa de reserva. Fechada no inverno: as atrações aquáticas não funcionam durante a abertura de Natal (de 5 de dezembro de 2026 a 3 de janeiro de 2027). Normalmente reabrem com a temporada de 2027, ainda não anunciada (a de 2026 começou a 4 de abril).",
+        "ru": "Водный аттракцион с большими брызгами — вы, скорее всего, промокнете. Возьмите дождевик или сменную одежду. Закрыт на зиму: водные аттракционы не работают во время рождественского открытия (с 5 декабря 2026 года по 3 января 2027 года). Обычно они открываются с сезоном 2027 года, дата которого ещё не объявлена (сезон 2026 года начался 4 апреля).",
+        "zh": "水花四溅的水上项目，你很可能会被淋湿。请带上雨披或备用衣物。 冬季关闭：圣诞开放期间（2026年12月5日至2027年1月3日）水上项目不运行。通常会随2027年运营季重新开放，具体日期尚未公布（2026年运营季于4月4日开始）。",
+        "ar": "لعبة مائية برذاذ كبير، لذا من المرجح أن تبتل. أحضر معطفاً واقياً أو ملابس بديلة. مغلقة في الشتاء: لا تعمل الألعاب المائية خلال افتتاح الميلاد (من 5 ديسمبر 2026 إلى 3 يناير 2027). وتُعاد عادةً مع موسم 2027 الذي لم يُعلن عنه بعد (بدأ موسم 2026 في 4 أبريل)."
+      }
+    },
+    "flying_carrousel": {
+      "desc": {
+        "en": "A classic swing carousel: chair swings fly outwards as the carousel spins. A gentle ride for the whole family.",
+        "es": "Un clásico carrusel de sillas voladoras: las sillas se abren hacia fuera al girar. Una atracción suave para toda la familia.",
+        "fr": "Un carrousel volant classique : les sièges suspendus s'écartent vers l'extérieur quand il tourne. Une attraction douce pour toute la famille.",
+        "de": "Ein klassisches Kettenkarussell: Die Sitze schwingen beim Drehen nach außen. Eine sanfte Fahrt für die ganze Familie.",
+        "it": "Una classica giostra a seggiolini volanti: i seggiolini si aprono verso l'esterno mentre gira. Un giro tranquillo per tutta la famiglia.",
+        "nl": "Een klassieke zweefmolen: de stoeltjes zwaaien naar buiten terwijl hij draait. Een rustige rit voor het hele gezin.",
+        "pt": "Um clássico carrossel de cadeiras voadoras: as cadeiras abrem para fora enquanto gira. Um passeio tranquilo para toda a família.",
+        "ru": "Классическая карусель с подвесными сиденьями: кресла разлетаются наружу при вращении. Спокойный аттракцион для всей семьи.",
+        "zh": "经典的飞椅旋转木马：旋转时吊椅向外飞扬。适合全家人的轻松项目。",
+        "ar": "دوّامة كلاسيكية بمقاعد معلّقة تتطاير للخارج أثناء الدوران. جولة هادئة لجميع أفراد العائلة."
+      }
+    }
+  },
+  "food": {
+    "food_the_canadian_burger": {
+      "desc": {
+        "en": "Canada-themed burger restaurant at the water's edge, expanded to about 500 seats for 2026.",
+        "es": "Restaurante de hamburguesas con temática canadiense junto al agua, ampliado en 2026 hasta unas 500 plazas.",
+        "fr": "Restaurant de burgers sur le thème du Canada au bord de l'eau, agrandi en 2026 à environ 500 places.",
+        "de": "Burger-Restaurant im Kanada-Look am Wasser, 2026 auf rund 500 Plätze erweitert.",
+        "it": "Hamburgheria a tema canadese in riva all'acqua, ampliata nel 2026 a circa 500 posti.",
+        "nl": "Hamburgerrestaurant met Canadees thema aan het water, in 2026 uitgebreid tot ongeveer 500 zitplaatsen.",
+        "pt": "Restaurante de hambúrgueres com tema canadiano junto à água, ampliado em 2026 para cerca de 500 lugares.",
+        "ru": "Бургерная в канадском стиле у воды, расширенная в 2026 году примерно до 500 мест.",
+        "zh": "水边的加拿大主题汉堡餐厅，2026年扩建至约500个座位。",
+        "ar": "مطعم برغر بطابع كندي على حافة الماء، تم توسيعه عام 2026 ليتسع لنحو 500 مقعد."
+      }
+    },
+    "food_the_tex_mex_grill": {
+      "desc": {
+        "en": "Tex-Mex self-service restaurant in the Mexico area, also listed as Texas Grill.",
+        "es": "Restaurante de autoservicio de cocina tex-mex en la zona de México, también conocido como Texas Grill.",
+        "fr": "Restaurant en libre-service tex-mex dans la zone Mexique, aussi appelé Texas Grill.",
+        "de": "Tex-Mex-Selbstbedienungsrestaurant im Mexiko-Bereich, auch als Texas Grill bekannt.",
+        "it": "Ristorante self-service tex-mex nell'area Messico, indicato anche come Texas Grill.",
+        "nl": "Tex-Mex-zelfbedieningsrestaurant in het Mexico-gebied, ook bekend als Texas Grill.",
+        "pt": "Restaurante self-service tex-mex na zona do México, também chamado Texas Grill.",
+        "ru": "Ресторан самообслуживания в стиле текс-мекс в мексиканской зоне, также известен как Texas Grill.",
+        "zh": "墨西哥区的得墨斯风格自助餐厅，也被称为Texas Grill。",
+        "ar": "مطعم خدمة ذاتية بطابع تكس-مكس في منطقة المكسيك، يُعرف أيضاً باسم Texas Grill."
+      }
+    },
+    "food_the_kings_table": {
+      "desc": {
+        "en": "Large self-service restaurant with hot meals, pasta and salads for families.",
+        "es": "Gran restaurante de autoservicio con platos calientes, pasta y ensaladas para familias.",
+        "fr": "Grand restaurant en libre-service avec plats chauds, pâtes et salades pour les familles.",
+        "de": "Großes Selbstbedienungsrestaurant mit warmen Gerichten, Pasta und Salaten für Familien.",
+        "it": "Grande ristorante self-service con piatti caldi, pasta e insalate per le famiglie.",
+        "nl": "Groot zelfbedieningsrestaurant met warme maaltijden, pasta en salades voor gezinnen.",
+        "pt": "Grande restaurante self-service com pratos quentes, massas e saladas para famílias.",
+        "ru": "Большой ресторан самообслуживания с горячими блюдами, пастой и салатами для семей.",
+        "zh": "大型自助餐厅，为家庭提供热食、意面和沙拉。",
+        "ar": "مطعم خدمة ذاتية كبير يقدّم وجبات ساخنة ومعكرونة وسلطات للعائلات."
+      }
+    },
+    "food_canadian_tea_room": {
+      "desc": {
+        "en": "Cosy tea room in the Canada area with pancakes, waffles and an indoor playground.",
+        "es": "Acogedor salón de té en la zona de Canadá con crepes, gofres y una zona de juegos cubierta.",
+        "fr": "Salon de thé chaleureux dans la zone Canada avec crêpes, gaufres et une aire de jeux couverte.",
+        "de": "Gemütliches Teehaus im Canada-Bereich mit Pfannkuchen, Waffeln und einem Indoor-Spielplatz.",
+        "it": "Accogliente sala da tè nella zona Canada con pancake, waffle e un'area giochi coperta.",
+        "nl": "Gezellige theesalon in het Canada-gebied met pannenkoeken, wafels en een overdekte speelzaal.",
+        "pt": "Salão de chá acolhedor na zona do Canadá com panquecas, waffles e um espaço de jogos coberto.",
+        "ru": "Уютная чайная в зоне Канады с блинчиками, вафлями и крытой игровой площадкой.",
+        "zh": "加拿大区温馨的茶室，供应薄饼、华夫饼和热饮，还有室内儿童游乐区。",
+        "ar": "صالة شاي مريحة في منطقة كندا تقدّم الفطائر والوافل ومنطقة ألعاب داخلية للأطفال."
+      }
+    }
+  },
+  "hotels": {
+    "hotel_albion_hotel_ieper": {
+      "desc": {
+        "en": "Family-run hotel in the centre of Ieper, about 4 km from the park, with free Wi-Fi and a bar.",
+        "es": "Hotel familiar en el centro de Ieper, a unos 4 km del parque, con wifi gratuito y bar.",
+        "fr": "Hôtel familial au centre d'Ieper, à environ 4 km du parc, avec wifi gratuit et bar.",
+        "de": "Familiengeführtes Hotel im Zentrum von Ieper, etwa 4 km vom Park entfernt, mit kostenlosem WLAN und Bar.",
+        "it": "Hotel a conduzione familiare nel centro di Ypres, a circa 4 km dal parco, con wifi gratuito e bar.",
+        "nl": "Familiehotel in het centrum van Ieper, ongeveer 4 km van het park, met gratis wifi en bar.",
+        "pt": "Hotel familiar no centro de Ypres, a cerca de 4 km do parque, com wifi gratuito e bar.",
+        "ru": "Семейный отель в центре Ипра, примерно в 4 км от парка, с бесплатным Wi-Fi и баром.",
+        "zh": "位于伊普尔市中心的家庭经营酒店，距乐园约4公里，提供免费Wi-Fi和酒吧。",
+        "ar": "فندق عائلي في وسط إيبر، يبعد نحو 4 كم عن المتنزه، مع واي فاي مجاني وبار."
+      }
+    },
+    "hotel_novotel_ieper_centrum": {
+      "desc": {
+        "en": "Family-friendly hotel in Ieper's old town, about 4 km from the park; children under 16 stay free.",
+        "es": "Hotel para familias en el casco antiguo de Ieper, a unos 4 km del parque; los menores de 16 años se alojan gratis.",
+        "fr": "Hôtel familial dans la vieille ville d'Ieper, à environ 4 km du parc ; les moins de 16 ans séjournent gratuitement.",
+        "de": "Familienfreundliches Hotel in der Altstadt von Ieper, etwa 4 km vom Park entfernt; Kinder unter 16 übernachten kostenlos.",
+        "it": "Hotel per famiglie nel centro storico di Ypres, a circa 4 km dal parco; i minori di 16 anni soggiornano gratis.",
+        "nl": "Gezinsvriendelijk hotel in de oude binnenstad van Ieper, ongeveer 4 km van het park; kinderen onder 16 verblijven gratis.",
+        "pt": "Hotel para famílias na cidade velha de Ypres, a cerca de 4 km do parque; os menores de 16 anos ficam gratuitamente.",
+        "ru": "Семейный отель в старом городе Ипра, примерно в 4 км от парка; дети до 16 лет проживают бесплатно.",
+        "zh": "位于伊普尔老城的亲子友好酒店，距乐园约4公里；16岁以下儿童免费入住。",
+        "ar": "فندق مناسب للعائلات في البلدة القديمة بإيبر، يبعد نحو 4 كم عن المتنزه، ويقيم الأطفال دون 16 عاماً مجاناً."
+      }
+    },
+    "hotel_loft_d_o_ieper": {
+      "desc": {
+        "en": "4-star two-bedroom apartment with a kitchen in Ieper, about 4 km from the park.",
+        "es": "Apartamento de 4 estrellas con dos dormitorios y cocina en Ieper, a unos 4 km del parque.",
+        "fr": "Appartement 4 étoiles de deux chambres avec cuisine à Ieper, à environ 4 km du parc.",
+        "de": "4-Sterne-Apartment mit zwei Schlafzimmern und Küche in Ieper, etwa 4 km vom Park entfernt.",
+        "it": "Appartamento 4 stelle con due camere e cucina a Ypres, a circa 4 km dal parco.",
+        "nl": "4-sterrenappartement met twee slaapkamers en keuken in Ieper, ongeveer 4 km van het park.",
+        "pt": "Apartamento de 4 estrelas com dois quartos e cozinha em Ypres, a cerca de 4 km do parque.",
+        "ru": "Апартаменты 4 звезды с двумя спальнями и кухней в Ипре, примерно в 4 км от парка.",
+        "zh": "位于伊普尔的四星级两居室公寓，配有厨房，距乐园约4公里。",
+        "ar": "شقة 4 نجوم بغرفتي نوم ومطبخ في إيبر، تبعد نحو 4 كم عن المتنزه."
+      }
+    },
+    "hotel_hotel_o_ieper": {
+      "desc": {
+        "en": "3-star hotel in Ieper's centre by the Market Square, about 4.5 km from the park; no on-site parking.",
+        "es": "Hotel de 3 estrellas en el centro de Ieper, junto a la plaza del Mercado, a unos 4,5 km del parque; sin aparcamiento propio.",
+        "fr": "Hôtel 3 étoiles au centre d'Ieper, près de la Grand-Place, à environ 4,5 km du parc ; pas de parking sur place.",
+        "de": "3-Sterne-Hotel im Zentrum von Ieper am Marktplatz, etwa 4,5 km vom Park entfernt; kein eigener Parkplatz.",
+        "it": "Hotel 3 stelle nel centro di Ypres, vicino alla piazza del Mercato, a circa 4,5 km dal parco; senza parcheggio.",
+        "nl": "3-sterrenhotel in het centrum van Ieper bij de Grote Markt, ongeveer 4,5 km van het park; geen eigen parking.",
+        "pt": "Hotel de 3 estrelas no centro de Ypres, junto à Praça do Mercado, a cerca de 4,5 km do parque; sem estacionamento próprio.",
+        "ru": "Отель 3 звезды в центре Ипра у Рыночной площади, примерно в 4,5 км от парка; собственной парковки нет.",
+        "zh": "位于伊普尔市中心集市广场旁的三星级酒店，距乐园约4.5公里；酒店没有停车场。",
+        "ar": "فندق 3 نجوم في وسط إيبر قرب ساحة السوق، يبعد نحو 4.5 كم عن المتنزه، ولا يوجد موقف سيارات خاص."
+      }
+    },
+    "hotel_poortershuys_ieper": {
+      "desc": {
+        "en": "Guest accommodation in the centre of Ieper, around 4 to 5 km from the park.",
+        "es": "Alojamiento en el centro de Ieper, a unos 4 o 5 km del parque.",
+        "fr": "Hébergement au centre d'Ieper, à environ 4 à 5 km du parc.",
+        "de": "Unterkunft im Zentrum von Ieper, etwa 4 bis 5 km vom Park entfernt.",
+        "it": "Alloggio nel centro di Ypres, a circa 4-5 km dal parco.",
+        "nl": "Verblijf in het centrum van Ieper, ongeveer 4 tot 5 km van het park.",
+        "pt": "Alojamento no centro de Ypres, a cerca de 4 a 5 km do parque.",
+        "ru": "Гостевое жильё в центре Ипра, примерно в 4–5 км от парка.",
+        "zh": "位于伊普尔市中心的住宿，距乐园约4至5公里。",
+        "ar": "إقامة في وسط إيبر على بعد نحو 4 إلى 5 كم من المتنزه."
+      }
+    }
+  }
+}

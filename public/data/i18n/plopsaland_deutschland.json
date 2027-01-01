@@ -1,0 +1,406 @@
+{
+  "overview": {
+    "ov_overview_body": {
+      "en": "Plopsaland Deutschland is a theme park in Haßloch in Rhineland-Palatinate, in south-west Germany. It opened in 1971 as the Pfälzer Märchenpark, was called Holiday Park from 1973 and was renamed Plopsaland Deutschland on 28 June 2025 as part of the Plopsa group. It has more than 60 attractions and shows, with themed areas for Maya the Bee, Vic the Viking, Tabaluga and the Smurfs, plus big coasters such as Expedition GeForce and Sky Scream. In winter only Majaland, Plopsa Indoor and The Smurfs' Adventure are open.",
+      "es": "Plopsaland Deutschland es un parque temático en Haßloch, en Renania-Palatinado, en el suroeste de Alemania. Abrió en 1971 como Pfälzer Märchenpark, se llamó Holiday Park desde 1973 y el 28 de junio de 2025 pasó a llamarse Plopsaland Deutschland como parte del grupo Plopsa. Tiene más de 60 atracciones y espectáculos, con zonas dedicadas a la Abeja Maya, Vicky el Vikingo, Tabaluga y los Pitufos, además de grandes montañas rusas como Expedition GeForce y Sky Scream. En invierno solo abren Majaland, Plopsa Indoor y La Aventura de los Pitufos.",
+      "fr": "Plopsaland Deutschland est un parc d'attractions situé à Haßloch, en Rhénanie-Palatinat, dans le sud-ouest de l'Allemagne. Ouvert en 1971 sous le nom de Pfälzer Märchenpark, il s'est appelé Holiday Park à partir de 1973 et est devenu Plopsaland Deutschland le 28 juin 2025, au sein du groupe Plopsa. Il propose plus de 60 attractions et spectacles, avec des zones consacrées à l'abeille Maya, Vic le Viking, Tabaluga et les Schtroumpfs, ainsi que de grands coasters comme Expedition GeForce et Sky Scream. En hiver, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts.",
+      "de": "Plopsaland Deutschland ist ein Freizeitpark in Haßloch in Rheinland-Pfalz im Südwesten Deutschlands. Er eröffnete 1971 als Pfälzer Märchenpark, hieß ab 1973 Holiday Park und wurde am 28. Juni 2025 als Teil der Plopsa-Gruppe in Plopsaland Deutschland umbenannt. Es gibt mehr als 60 Attraktionen und Shows mit Themenbereichen rund um Biene Maja, Wickie, Tabaluga und die Schlümpfe sowie große Achterbahnen wie Expedition GeForce und Sky Scream. Im Winter sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet.",
+      "it": "Plopsaland Deutschland è un parco divertimenti a Haßloch, in Renania-Palatinato, nel sud-ovest della Germania. È aperto dal 1971 come Pfälzer Märchenpark, si è chiamato Holiday Park dal 1973 ed è diventato Plopsaland Deutschland il 28 giugno 2025 come parte del gruppo Plopsa. Offre più di 60 attrazioni e spettacoli, con aree dedicate all'ape Maia, a Vic il vichingo, a Tabaluga e ai Puffi, oltre a grandi montagne russe come Expedition GeForce e Sky Scream. In inverno sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi.",
+      "nl": "Plopsaland Deutschland is een attractiepark in Haßloch in Rijnland-Palts, in het zuidwesten van Duitsland. Het opende in 1971 als Pfälzer Märchenpark, heette vanaf 1973 Holiday Park en werd op 28 juni 2025 omgedoopt tot Plopsaland Deutschland als onderdeel van de Plopsa-groep. Er zijn meer dan 60 attracties en shows, met themagebieden rond Maya de Bij, Wickie de Viking, Tabaluga en de Smurfen, plus grote achtbanen zoals Expedition GeForce en Sky Scream. In de winter zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open.",
+      "pt": "O Plopsaland Deutschland é um parque temático em Haßloch, na Renânia-Palatinado, no sudoeste da Alemanha. Abriu em 1971 como Pfälzer Märchenpark, chamou-se Holiday Park a partir de 1973 e passou a chamar-se Plopsaland Deutschland a 28 de junho de 2025, como parte do grupo Plopsa. Tem mais de 60 atrações e espetáculos, com zonas dedicadas à Abelha Maia, a Vic, o Viking, a Tabaluga e aos Estrumpfes, além de grandes montanhas-russas como Expedition GeForce e Sky Scream. No inverno só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes.",
+      "ru": "Plopsaland Deutschland — парк развлечений в Хасслохе (земля Рейнланд-Пфальц) на юго-западе Германии. Он открылся в 1971 году как Pfälzer Märchenpark, с 1973 года назывался Holiday Park, а 28 июня 2025 года был переименован в Plopsaland Deutschland и вошёл в группу Plopsa. В парке более 60 аттракционов и шоу, тематические зоны о пчёлке Майе, Вики-викинге, Табалуге и смурфиках, а также крупные горки, такие как Expedition GeForce и Sky Scream. Зимой открыты только Majaland, Plopsa Indoor и «Приключение смурфиков».",
+      "zh": "Plopsaland Deutschland是位于德国西南部莱茵兰-普法尔茨州哈斯洛赫的主题乐园。它1971年作为Pfälzer Märchenpark开业，1973年起称为Holiday Park，2025年6月28日作为Plopsa集团的一员更名为Plopsaland Deutschland。乐园拥有60多个游乐项目和演出，设有小蜜蜂玛雅、小小维京人维克、Tabaluga和蓝精灵主题区，还有Expedition GeForce和Sky Scream等大型过山车。冬季只开放Majaland、Plopsa Indoor和蓝精灵大冒险。",
+      "ar": "Plopsaland Deutschland متنزه ترفيهي في هاسلوخ بولاية راينلاند-بفالتس جنوب غرب ألمانيا. افتُتح عام 1971 باسم Pfälzer Märchenpark، وسُمّي Holiday Park منذ 1973، ثم أصبح Plopsaland Deutschland في 28 يونيو 2025 ضمن مجموعة Plopsa. يضم أكثر من 60 لعبة وعرضاً، مع مناطق مخصصة للنحلة مايا وفيكي الفايكنغ وتابالوغا والسنافر، إضافة إلى قطارات جبال روسية كبيرة مثل Expedition GeForce وSky Scream. في الشتاء لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر."
+    },
+    "ov_highlights_body": {
+      "en": "Expedition GeForce (61 m, 120 km/h) and Sky Scream (three launches) are the big thrills. 100% Wolf, new in March 2026, is a family coaster for all ages. Wickie Splash is a long water ride through a Viking village. The Smurfs' Adventure, an indoor ride awarded Europe's best new attraction, and Tabaluga's indoor coaster stay open in winter, and little ones will enjoy the Maya the Bee rides in Majaland.",
+      "es": "Expedition GeForce (61 m, 120 km/h) y Sky Scream (tres lanzamientos) son las grandes emociones. 100% Lobo, nueva desde marzo de 2026, es una montaña rusa familiar para todas las edades. Wickie Splash es una larga atracción acuática por una aldea vikinga. La Aventura de los Pitufos, una atracción bajo techo premiada como la mejor novedad de Europa, y la montaña rusa cubierta de Tabaluga siguen abiertas en invierno, y los más pequeños disfrutarán con las atracciones de la Abeja Maya en Majaland.",
+      "fr": "Expedition GeForce (61 m, 120 km/h) et Sky Scream (trois lancements) sont les grands frissons. 100 % Loup, nouveau depuis mars 2026, est un coaster familial pour tous les âges. Wickie Splash est une longue attraction aquatique à travers un village viking. L'Aventure des Schtroumpfs, attraction intérieure récompensée comme meilleure nouveauté d'Europe, et le coaster couvert de Tabaluga restent ouverts en hiver, et les plus petits apprécieront les manèges de l'abeille Maya à Majaland.",
+      "de": "Expedition GeForce (61 m, 120 km/h) und Sky Scream (drei Katapultstarts) sind die großen Nervenkitzel. 100% Wolf, neu seit März 2026, ist ein Familien-Coaster für alle Altersgruppen. Wickie Splash ist eine lange Wasserfahrt durch ein Wikingerdorf. Die Schlümpfe Abenteuer, eine als beste Neuheit Europas ausgezeichnete Indoor-Fahrt, und Tabalugas Indoor-Achterbahn bleiben im Winter geöffnet, und die Kleinen freuen sich über die Biene-Maja-Fahrgeschäfte im Majaland.",
+      "it": "Expedition GeForce (61 m, 120 km/h) e Sky Scream (tre lanci) sono i grandi brividi. 100% Wolf, novità di marzo 2026, è una montagna russa per famiglie adatta a tutte le età. Wickie Splash è una lunga attrazione acquatica attraverso un villaggio vichingo. L'avventura dei Puffi, un'attrazione al coperto premiata come migliore novità d'Europa, e la montagna russa indoor di Tabaluga restano aperte in inverno, e i più piccoli si divertiranno con le giostre dell'ape Maia a Majaland.",
+      "nl": "Expedition GeForce (61 m, 120 km/u) en Sky Scream (drie lanceringen) zijn de grote kicks. 100% Wolf, nieuw sinds maart 2026, is een familieachtbaan voor alle leeftijden. Wickie Splash is een lange waterattractie door een Vikingdorp. Het Smurfenavontuur, een indooratractie die werd bekroond als beste nieuwkomer van Europa, en Tabaluga's overdekte achtbaan blijven in de winter open, en de kleintjes genieten van de Maya de Bij-attracties in Majaland.",
+      "pt": "Expedition GeForce (61 m, 120 km/h) e Sky Scream (três lançamentos) são as grandes emoções. A 100% Lobo, nova desde março de 2026, é uma montanha-russa familiar para todas as idades. A Wickie Splash é uma longa atração aquática por uma aldeia viking. A Aventura dos Estrumpfes, uma atração coberta premiada como a melhor novidade da Europa, e a montanha-russa coberta de Tabaluga continuam abertas no inverno, e os mais pequenos vão gostar das atrações da Abelha Maia em Majaland.",
+      "ru": "Главные острые ощущения — Expedition GeForce (61 м, 120 км/ч) и Sky Scream (три запуска). «100% Волк», новинка марта 2026 года, — семейные горки для любого возраста. Wickie Splash — длинный водный аттракцион через деревню викингов. «Приключение смурфиков», крытый аттракцион, признанный лучшей новинкой Европы, и крытые горки Табалуги остаются открытыми зимой, а малышам понравятся аттракционы пчёлки Майи в Majaland.",
+      "zh": "最刺激的是Expedition GeForce（高61米，时速120公里）和Sky Scream（三次弹射）。2026年3月新开的《100%狼》是适合各个年龄段的家庭过山车。Wickie Splash是穿越维京村庄的长距离水上项目。荣获欧洲最佳新游乐项目的室内项目蓝精灵大冒险和Tabaluga室内过山车冬季也开放，小朋友还能在Majaland玩小蜜蜂玛雅的游乐设施。",
+      "ar": "أكبر الإثارات هي Expedition GeForce (61 م و120 كم/س) وSky Scream (ثلاث عمليات قذف). أما «100% ذئب» الجديد منذ مارس 2026 فقطار جبال روسية عائلي لجميع الأعمار. وWickie Splash لعبة مائية طويلة عبر قرية فايكنغ. وتبقى مغامرة السنافر، وهي لعبة داخلية فازت بلقب أفضل جديد في أوروبا، وقطار تابالوغا المغطى مفتوحين في الشتاء، وسيستمتع الصغار بألعاب النحلة مايا في Majaland."
+    },
+    "ov_did_you_know_body": {
+      "en": "Expedition GeForce, which opened in 2001, was the first mega coaster on the European mainland. Sky Scream is a twin of Superman Ultimate Flight at Six Flags Discovery Kingdom in California. The park plans to grow into a multi-day resort by 2028, with about €100 million for new themed areas, attractions and infrastructure, including the Plopsaqua indoor water park, due to open in 2028.",
+      "es": "Expedition GeForce, inaugurada en 2001, fue la primera megamontaña rusa de la Europa continental. Sky Scream es gemela de Superman Ultimate Flight en Six Flags Discovery Kingdom, en California. El parque planea convertirse en un resort de varios días hasta 2028, con unos 100 millones de euros para nuevas zonas temáticas, atracciones e infraestructuras, entre ellas el parque acuático cubierto Plopsaqua, previsto para 2028.",
+      "fr": "Expedition GeForce, ouvert en 2001, fut le premier méga-coaster d'Europe continentale. Sky Scream est le jumeau de Superman Ultimate Flight à Six Flags Discovery Kingdom, en Californie. Le parc prévoit de devenir une destination de plusieurs jours d'ici 2028, avec environ 100 millions d'euros pour de nouvelles zones thématiques, attractions et infrastructures, dont le parc aquatique couvert Plopsaqua, prévu en 2028.",
+      "de": "Expedition GeForce, 2001 eröffnet, war der erste Megacoaster auf dem europäischen Festland. Sky Scream ist baugleich mit Superman Ultimate Flight im Six Flags Discovery Kingdom in Kalifornien. Der Park soll bis 2028 zu einem Mehrtagesziel ausgebaut werden, mit rund 100 Millionen Euro für neue Themenbereiche, Attraktionen und Infrastruktur, darunter der Indoor-Wasserpark Plopsaqua, der 2028 eröffnen soll.",
+      "it": "Expedition GeForce, aperta nel 2001, è stata la prima mega coaster dell'Europa continentale. Sky Scream è gemella di Superman Ultimate Flight al Six Flags Discovery Kingdom in California. Il parco prevede di diventare entro il 2028 una destinazione da più giorni, con circa 100 milioni di euro per nuove aree tematiche, attrazioni e infrastrutture, tra cui il parco acquatico coperto Plopsaqua, previsto nel 2028.",
+      "nl": "Expedition GeForce, geopend in 2001, was de eerste megacoaster op het Europese vasteland. Sky Scream is een tweeling van Superman Ultimate Flight in Six Flags Discovery Kingdom in Californië. Het park wil tegen 2028 uitgroeien tot een meerdaagse bestemming, met ongeveer 100 miljoen euro voor nieuwe themagebieden, attracties en infrastructuur, waaronder het overdekte waterpark Plopsaqua, dat in 2028 moet openen.",
+      "pt": "A Expedition GeForce, inaugurada em 2001, foi a primeira mega coaster da Europa continental. A Sky Scream é gémea da Superman Ultimate Flight no Six Flags Discovery Kingdom, na Califórnia. O parque planeia tornar-se um destino de vários dias até 2028, com cerca de 100 milhões de euros para novas zonas temáticas, atrações e infraestruturas, incluindo o parque aquático coberto Plopsaqua, previsto para 2028.",
+      "ru": "Expedition GeForce, открытые в 2001 году, стали первыми мега-горками на континентальной части Европы. Sky Scream — близнец Superman Ultimate Flight в Six Flags Discovery Kingdom в Калифорнии. К 2028 году парк планирует превратиться в курорт для поездки на несколько дней: около 100 млн евро пойдёт на новые тематические зоны, аттракционы и инфраструктуру, включая крытый аквапарк Plopsaqua, который должен открыться в 2028 году.",
+      "zh": "2001年开放的Expedition GeForce是欧洲大陆首座巨型过山车。Sky Scream与加州Six Flags Discovery Kingdom的Superman Ultimate Flight是同款设备。乐园计划到2028年发展成可停留数日的度假目的地，投入约1亿欧元建设新的主题区、游乐项目和基础设施，其中包括预计2028年开放的室内水上乐园Plopsaqua。",
+      "ar": "كانت Expedition GeForce التي افتُتحت عام 2001 أول قطار جبال روسية عملاق في أوروبا القارية. وSky Scream توأم لـ Superman Ultimate Flight في Six Flags Discovery Kingdom بكاليفورنيا. يخطط المتنزه ليصبح وجهة لعدة أيام بحلول 2028 باستثمار نحو 100 مليون يورو في مناطق وألعاب وبنية تحتية جديدة، منها المتنزه المائي المغطى Plopsaqua المقرر افتتاحه عام 2028."
+    },
+    "ov_plan_body": {
+      "en": "The winter season runs until 14 March 2027. Only Majaland, Plopsa Indoor and The Smurfs' Adventure are open, usually on Fridays to Sundays and in school holidays, around 11:00 to 18:00, so check the official calendar. Majaland tickets start at €16. The main park with the big rides reopens on 19 March 2027, with a day ticket of about €58 at the gate and from about €36 for a dated online ticket. Children of 85 to 99 cm pay about €22 and under 85 cm are free. Parking is €10. Rides that are closed are marked in the app.",
+      "es": "La temporada de invierno dura hasta el 14 de marzo de 2027. Solo abren Majaland, Plopsa Indoor y La Aventura de los Pitufos, normalmente de viernes a domingo y en vacaciones escolares, de 11:00 a 18:00 aproximadamente, así que consulta el calendario oficial. Las entradas de Majaland empiezan en 16 €. El parque principal con las grandes atracciones reabre el 19 de marzo de 2027, con una entrada de unos 58 € en taquilla y desde unos 36 € online con fecha. Los niños de 85 a 99 cm pagan unos 22 € y los menores de 85 cm entran gratis. El aparcamiento cuesta 10 €. Las atracciones cerradas aparecen marcadas en la app.",
+      "fr": "La saison d'hiver dure jusqu'au 14 mars 2027. Seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts, en général du vendredi au dimanche et pendant les vacances scolaires, environ de 11 h à 18 h : consultez le calendrier officiel. Les billets Majaland commencent à 16 €. Le parc principal avec les grandes attractions rouvre le 19 mars 2027, avec un billet d'environ 58 € à l'entrée et à partir d'environ 36 € en ligne avec date. Les enfants de 85 à 99 cm paient environ 22 € et les moins de 85 cm entrent gratuitement. Le parking coûte 10 €. Les attractions fermées sont signalées dans l'appli.",
+      "de": "Die Wintersaison dauert bis zum 14. März 2027. Geöffnet sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer, meist freitags bis sonntags und in den Schulferien, ungefähr von 11:00 bis 18:00 Uhr – bitte den offiziellen Kalender prüfen. Tickets für Majaland gibt es ab 16 €. Der Hauptpark mit den großen Fahrgeschäften öffnet am 19. März 2027 wieder, ein Tagesticket kostet an der Kasse etwa 58 €, online mit festem Datum ab etwa 36 €. Kinder von 85 bis 99 cm zahlen etwa 22 €, unter 85 cm ist der Eintritt frei. Parken kostet 10 €. Geschlossene Fahrgeschäfte sind in der App markiert.",
+      "it": "La stagione invernale dura fino al 14 marzo 2027. Sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi, di solito dal venerdì alla domenica e durante le vacanze scolastiche, circa dalle 11:00 alle 18:00: controlla il calendario ufficiale. I biglietti per Majaland partono da 16 €. Il parco principale con le grandi attrazioni riapre il 19 marzo 2027, con un biglietto giornaliero di circa 58 € alla cassa e da circa 36 € online con data. I bambini tra 85 e 99 cm pagano circa 22 € e sotto gli 85 cm l'ingresso è gratuito. Il parcheggio costa 10 €. Le attrazioni chiuse sono segnalate nell'app.",
+      "nl": "Het winterseizoen loopt tot 14 maart 2027. Alleen Majaland, Plopsa Indoor en Het Smurfenavontuur zijn open, meestal van vrijdag tot en met zondag en in de schoolvakanties, ongeveer van 11:00 tot 18:00 uur; raadpleeg de officiële kalender. Tickets voor Majaland beginnen bij 16 €. Het hoofdpark met de grote attracties heropent op 19 maart 2027, met een dagticket van ongeveer 58 € aan de kassa en vanaf ongeveer 36 € online met datum. Kinderen van 85 tot 99 cm betalen ongeveer 22 € en onder 85 cm is de toegang gratis. Parkeren kost 10 €. Gesloten attracties worden in de app aangegeven.",
+      "pt": "A temporada de inverno dura até 14 de março de 2027. Só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes, normalmente de sexta a domingo e nas férias escolares, aproximadamente das 11:00 às 18:00, por isso consulte o calendário oficial. Os bilhetes do Majaland começam nos 16 €. O parque principal com as grandes atrações reabre a 19 de março de 2027, com um bilhete diário de cerca de 58 € na bilheteira e desde cerca de 36 € online com data. As crianças dos 85 aos 99 cm pagam cerca de 22 € e abaixo de 85 cm a entrada é gratuita. O estacionamento custa 10 €. As atrações fechadas ficam assinaladas na app.",
+      "ru": "Зимний сезон длится до 14 марта 2027 года. Открыты только Majaland, Plopsa Indoor и «Приключение смурфиков», как правило с пятницы по воскресенье и в школьные каникулы, примерно с 11:00 до 18:00 — сверяйтесь с официальным календарём. Билеты в Majaland стоят от 16 €. Основной парк с большими аттракционами снова откроется 19 марта 2027 года: однодневный билет на кассе около 58 €, онлайн с датой — от примерно 36 €. Дети ростом 85–99 см платят около 22 €, а до 85 см вход бесплатный. Парковка стоит 10 €. Закрытые аттракционы отмечены в приложении.",
+      "zh": "冬季运营持续到2027年3月14日。仅Majaland、Plopsa Indoor和蓝精灵大冒险开放，通常在周五至周日及学校假期，大约11:00至18:00开放，请查看官方日历。Majaland门票16欧元起。设有大型项目的主园区将于2027年3月19日重新开放，当日门票现场约58欧元，网上指定日期门票约36欧元起。身高85至99厘米的儿童约22欧元，85厘米以下免费入园。停车费10欧元。已关闭的项目会在应用中标明。",
+      "ar": "يستمر موسم الشتاء حتى 14 مارس 2027. لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر، عادةً من الجمعة إلى الأحد وفي العطل المدرسية، من الحادية عشرة إلى السادسة مساءً تقريباً، لذا راجع التقويم الرسمي. تبدأ تذاكر Majaland من 16 يورو. وسيعيد المتنزه الرئيسي بألعابه الكبيرة فتح أبوابه في 19 مارس 2027، بتذكرة يومية نحو 58 يورو عند الشباك ومن نحو 36 يورو عبر الإنترنت بتاريخ محدد. يدفع الأطفال من 85 إلى 99 سم نحو 22 يورو ودون 85 سم الدخول مجاني. ويكلف موقف السيارات 10 يورو. الألعاب المغلقة معلَّمة في التطبيق."
+    },
+    "ov_photos_body": {
+      "en": "The first drop of Expedition GeForce and the launches of Sky Scream make dramatic coaster shots, and the Lighthouse Tower's swinging chairs look great against the sky in summer. The wolf head on 100% Wolf and the giant flower cups of Maya's Flower Mill are fun photo spots with kids. Late-afternoon light is the softest, and in winter the indoor areas and Majaland are the main places to shoot.",
+      "es": "La primera caída de Expedition GeForce y los lanzamientos de Sky Scream dan fotos espectaculares de montañas rusas, y las sillas voladoras de la Lighthouse Tower lucen muy bien contra el cielo en verano. La cabeza de lobo de 100% Lobo y los cálices de flor gigantes de Maya's Flower Mill son lugares divertidos para fotografiar a los niños. La luz de la tarde es la más suave y, en invierno, las zonas cubiertas y Majaland son los principales sitios para fotografiar.",
+      "fr": "La première descente d'Expedition GeForce et les lancements de Sky Scream donnent des photos de coasters spectaculaires, et les nacelles volantes du Lighthouse Tower se détachent bien sur le ciel en été. La tête de loup de 100 % Loup et les calices de fleurs géants de Maya's Flower Mill sont des lieux amusants pour photographier les enfants. La lumière de fin d'après-midi est la plus douce et, en hiver, les zones couvertes et Majaland sont les principaux lieux de prise de vue.",
+      "de": "Der erste Drop der Expedition GeForce und die Katapultstarts von Sky Scream ergeben dramatische Coaster-Fotos, und die schwingenden Sitze des Lighthouse Towers sehen im Sommer vor dem Himmel toll aus. Der Wolfskopf bei 100% Wolf und die riesigen Blütenkelche von Majas Blütensplash sind lustige Fotospots mit Kindern. Das Licht am späten Nachmittag ist am weichsten, und im Winter sind die Indoor-Bereiche und das Majaland die wichtigsten Orte zum Fotografieren.",
+      "it": "La prima discesa di Expedition GeForce e i lanci di Sky Scream regalano scatti spettacolari, e i seggiolini del Lighthouse Tower stanno benissimo contro il cielo in estate. La testa di lupo di 100% Wolf e i giganteschi calici di fiori di Maya's Flower Mill sono divertenti spot fotografici con i bambini. La luce del tardo pomeriggio è la più morbida e, in inverno, le aree al coperto e Majaland sono i luoghi principali dove scattare.",
+      "nl": "De eerste afdaling van Expedition GeForce en de lanceringen van Sky Scream geven spectaculaire achtbaanfoto's, en de zwaaiende stoeltjes van de Lighthouse Tower staan 's zomers mooi tegen de lucht. De wolvenkop bij 100% Wolf en de reusachtige bloemkelken van Maya's Flower Mill zijn leuke fotoplekken met kinderen. Het licht aan het einde van de middag is het zachtst, en in de winter zijn de overdekte gebieden en Majaland de belangrijkste plekken om te fotograferen.",
+      "pt": "A primeira descida da Expedition GeForce e os lançamentos da Sky Scream dão fotografias dramáticas de montanhas-russas, e as cadeiras giratórias da Lighthouse Tower ficam ótimas contra o céu no verão. A cabeça de lobo da 100% Lobo e os cálices de flor gigantes da Maya's Flower Mill são locais divertidos para fotografar as crianças. A luz do fim da tarde é a mais suave e, no inverno, as zonas cobertas e o Majaland são os principais sítios para fotografar.",
+      "ru": "Первый спуск Expedition GeForce и запуски Sky Scream дают эффектные кадры горок, а летом подвесные кресла Lighthouse Tower красиво смотрятся на фоне неба. Голова волка на «100% Волк» и гигантские цветочные чашечки Maya's Flower Mill — забавные места для фото с детьми. Мягче всего свет ближе к вечеру, а зимой лучше всего снимать в крытых зонах и в Majaland.",
+      "zh": "Expedition GeForce的第一个落差和Sky Scream的弹射是拍摄过山车的绝佳素材，夏季Lighthouse Tower的飞椅在天空衬托下很出片。《100%狼》的狼头和Maya's Flower Mill的巨型花萼是和孩子合影的有趣地点。傍晚的光线最柔和，冬季则主要在室内区域和Majaland拍照。",
+      "ar": "يمنح أول سقوط في Expedition GeForce وعمليات القذف في Sky Scream لقطات مثيرة للقطارات، وتبدو مقاعد Lighthouse Tower المتأرجحة رائعة على خلفية السماء في الصيف. ورأس الذئب في «100% ذئب» وكؤوس الأزهار العملاقة في Maya's Flower Mill مكانان ممتعان لالتقاط الصور مع الأطفال. يكون ضوء آخر النهار أنعم ضوء، وفي الشتاء تكون المناطق الداخلية وMajaland أهم أماكن التصوير."
+    }
+  },
+  "attractions": {
+    "bigfm_expedition_geforce": {
+      "desc": {
+        "en": "A hypercoaster, 61 m high and 120 km/h, opened in 2001. Built by Intamin with 1,300 m of track and an 82° first drop, it was the first mega coaster on the European mainland. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027. Min 140cm.",
+        "es": "Una montaña rusa hypercoaster de 61 m de altura y 120 km/h, inaugurada en 2001. Construida por Intamin, tiene 1.300 m de recorrido y una primera caída de 82°; fue la primera megamontaña rusa de la Europa continental. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027. Mín. 140cm.",
+        "fr": "Un hypercoaster de 61 m de haut et 120 km/h, ouvert en 2001. Construit par Intamin, il compte 1 300 m de parcours et une première descente à 82° ; ce fut le premier méga-coaster d'Europe continentale. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027. Min 140cm.",
+        "de": "Ein Hypercoaster, 61 m hoch und 120 km/h schnell, 2001 eröffnet. Von Intamin gebaut, mit 1.300 m Strecke und einer ersten Abfahrt von 82°; es war der erste Megacoaster auf dem europäischen Festland. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027. Min 140cm.",
+        "it": "Una montagna russa hypercoaster alta 61 m e a 120 km/h, aperta nel 2001. Costruita da Intamin, ha 1.300 m di percorso e una prima discesa a 82°; è stata la prima mega coaster dell'Europa continentale. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027. Min 140cm.",
+        "nl": "Een hypercoaster van 61 m hoog en 120 km/u, geopend in 2001. Gebouwd door Intamin, met 1.300 m baan en een eerste afdaling van 82°; het was de eerste megacoaster op het Europese vasteland. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027. Min 140cm.",
+        "pt": "Uma montanha-russa hypercoaster de 61 m de altura e 120 km/h, inaugurada em 2001. Construída pela Intamin, tem 1.300 m de percurso e uma primeira descida de 82°; foi a primeira mega coaster da Europa continental. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027. Mín. 140cm.",
+        "ru": "Горки-гиперкастер высотой 61 м и скоростью 120 км/ч, открыты в 2001 году. Построены компанией Intamin: трасса 1300 м, первый спуск под углом 82°; это были первые мега-горки на континентальной части Европы. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года. Рост от 140 см.",
+        "zh": "超级过山车，高61米，时速120公里，2001年开放。 由Intamin建造，轨道长1300米，第一个落差坡度达82°，是欧洲大陆首座巨型过山车。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。 最低身高140厘米。",
+        "ar": "قطار جبال روسية فائق الارتفاع بارتفاع 61 م وسرعة 120 كم/س، افتُتح عام 2001. بنتها Intamin بمسار طوله 1300 م وأول انحدار بزاوية 82 درجة، وكانت أول قطار جبال روسية عملاق في أوروبا القارية. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027. الحد الأدنى 140 سم."
+      }
+    },
+    "sky_scream": {
+      "desc": {
+        "en": "A Sky Rocket II launch coaster from Premier Rides, opened in 2014. Magnetic launches send the train forwards and backwards three times at up to 100 km/h, with a slow-motion roll and a non-inverted loop, all on a compact 263 m track. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027. Min 140cm.",
+        "es": "Una montaña rusa de lanzamiento Sky Rocket II de Premier Rides, inaugurada en 2014. Los lanzamientos magnéticos envían el tren hacia delante y hacia atrás tres veces a hasta 100 km/h, con un giro en cámara lenta y un lazo sin inversión, en un recorrido compacto de 263 m. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027. Mín. 140cm.",
+        "fr": "Un coaster à lancement Sky Rocket II de Premier Rides, ouvert en 2014. Des lancements magnétiques propulsent le train trois fois, en avant puis en arrière, jusqu'à 100 km/h, avec une rotation au ralenti et une boucle sans inversion, sur un parcours compact de 263 m. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027. Min 140cm.",
+        "de": "Ein Sky Rocket II Launch-Coaster von Premier Rides, 2014 eröffnet. Magnetische Katapultstarts schicken den Zug dreimal vorwärts und rückwärts mit bis zu 100 km/h, dazu kommen eine Zeitlupen-Rolle und ein Looping ohne Überkopffahrt, auf kompakten 263 m Strecke. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027. Min 140cm.",
+        "it": "Una montagna russa a lancio Sky Rocket II di Premier Rides, aperta nel 2014. I lanci magnetici spingono il treno tre volte, in avanti e all'indietro, fino a 100 km/h, con una rotazione al rallentatore e un anello senza inversione, su un tracciato compatto di 263 m. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027. Min 140cm.",
+        "nl": "Een Sky Rocket II-lanceercoaster van Premier Rides, geopend in 2014. Magnetische lanceringen schieten de trein driemaal vooruit en achteruit met tot 100 km/u, met een slow-motion-rol en een niet-omgekeerde loop, op een compacte baan van 263 m. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027. Min 140cm.",
+        "pt": "Uma montanha-russa de lançamento Sky Rocket II da Premier Rides, inaugurada em 2014. Lançamentos magnéticos disparam o comboio três vezes, para a frente e para trás, a até 100 km/h, com um rolamento em câmara lenta e um loop sem inversão, num percurso compacto de 263 m. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027. Mín. 140cm.",
+        "ru": "Горки с запуском Sky Rocket II от Premier Rides, открыты в 2014 году. Магнитные запуски трижды отправляют поезд вперёд и назад со скоростью до 100 км/ч, есть вращение в замедленном темпе и петля без переворота, всё на компактной трассе длиной 263 м. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года. Рост от 140 см.",
+        "zh": "Premier Rides制造的Sky Rocket II弹射过山车，2014年开放。磁力弹射三次将列车向前和向后推出，时速最高100公里，包含慢动作翻滚和不倒挂的回环，轨道紧凑，全长263米。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。 最低身高140厘米。",
+        "ar": "قطار جبال روسية بالقذف من طراز Sky Rocket II من Premier Rides، افتُتح عام 2014. تدفع عمليات القذف المغناطيسية القطار ثلاث مرات إلى الأمام وإلى الخلف بسرعة تصل إلى 100 كم/س، مع دورة بالحركة البطيئة وحلقة دون انقلاب، على مسار مدمج طوله 263 م. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027. الحد الأدنى 140 سم."
+      }
+    },
+    "100_percent_wolf": {
+      "desc": {
+        "en": "A family coaster from Gerstlauer, opened on 22 March 2026 and themed on the animated film 100% Wolf. It is about 17.5 m high with a top speed of 55 km/h, runs both forwards and backwards, and its track passes through a giant wolf's head. Built for all ages. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una montaña rusa familiar de Gerstlauer, inaugurada el 22 de marzo de 2026 y ambientada en la película de animación 100% Lobo. Mide unos 17,5 m de altura, alcanza 55 km/h, recorre el circuito hacia delante y hacia atrás, y su trazado atraviesa la cabeza de un lobo gigante. Pensada para todas las edades. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Un coaster familial de Gerstlauer, ouvert le 22 mars 2026 et inspiré du film d'animation 100 % Loup. Il mesure environ 17,5 m de haut, atteint 55 km/h, roule en avant puis en arrière, et son parcours traverse une tête de loup géante. Conçu pour tous les âges. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Ein Familien-Coaster von Gerstlauer, am 22. März 2026 eröffnet und nach dem Animationsfilm 100% Wolf gestaltet. Er ist rund 17,5 m hoch, erreicht 55 km/h, fährt vorwärts und rückwärts, und seine Strecke führt durch einen riesigen Wolfskopf. Für alle Altersgruppen gedacht. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Una montagna russa per famiglie di Gerstlauer, aperta il 22 marzo 2026 e ispirata al film d'animazione 100% Wolf. È alta circa 17,5 m, raggiunge 55 km/h, percorre il tracciato in avanti e all'indietro, e passa attraverso una gigantesca testa di lupo. Pensata per tutte le età. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een familieachtbaan van Gerstlauer, geopend op 22 maart 2026 en gebaseerd op de animatiefilm 100% Wolf. Hij is zo'n 17,5 m hoog, haalt 55 km/u, rijdt zowel vooruit als achteruit en de baan voert door een gigantische wolfskop. Gemaakt voor alle leeftijden. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Uma montanha-russa familiar da Gerstlauer, inaugurada a 22 de março de 2026 e inspirada no filme de animação 100% Lobo. Tem cerca de 17,5 m de altura, atinge 55 km/h, percorre o circuito para a frente e para trás, e o percurso atravessa a cabeça de um lobo gigante. Pensada para todas as idades. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Семейные горки Gerstlauer, открытые 22 марта 2026 года по мотивам анимационного фильма «100% Волк». Высота около 17,5 м, скорость до 55 км/ч, поезд едет и вперёд, и назад, а трасса проходит сквозь голову гигантского волка. Подходят для всех возрастов. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Gerstlauer制造的家庭过山车，2026年3月22日开放，以动画电影《100%狼》为主题。高约17.5米，时速最高55公里，列车可前进也可倒行，轨道穿过一个巨大的狼头。适合各个年龄段。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "قطار جبال روسية عائلي من Gerstlauer افتُتح في 22 مارس 2026 ومستوحى من فيلم الرسوم المتحركة «100% ذئب». يبلغ ارتفاعه نحو 17.5 م وسرعته 55 كم/س، ويسير للأمام وللخلف، ويمر مساره عبر رأس ذئب عملاق. مناسب لجميع الأعمار. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "tabalugas_achterbahn": {
+      "desc": {
+        "en": "A family coaster from Zierer inside Plopsa Indoor, opened in 2018 and themed on Tabaluga, the little dragon. It is indoors, so it runs in any weather and stays open during the winter season.",
+        "es": "Una montaña rusa familiar de Zierer dentro de Plopsa Indoor, inaugurada en 2018 y dedicada a Tabaluga, el pequeño dragón. Está bajo techo, así que funciona con cualquier clima y sigue abierta en invierno.",
+        "fr": "Un coaster familial de Zierer à l'intérieur de Plopsa Indoor, ouvert en 2018 et consacré à Tabaluga, le petit dragon. Il est couvert, donc fonctionne par tous les temps et reste ouvert en hiver.",
+        "de": "Ein Familien-Coaster von Zierer in Plopsa Indoor, 2018 eröffnet und dem kleinen Drachen Tabaluga gewidmet. Er liegt in der Halle, fährt also bei jedem Wetter und bleibt in der Wintersaison geöffnet.",
+        "it": "Una montagna russa per famiglie di Zierer dentro Plopsa Indoor, aperta nel 2018 e dedicata a Tabaluga, il draghetto. È al coperto, quindi funziona con qualsiasi tempo e resta aperta in inverno.",
+        "nl": "Een familieachtbaan van Zierer in Plopsa Indoor, geopend in 2018 en gewijd aan Tabaluga, de kleine draak. Ze staat binnen, dus rijdt bij elk weer en blijft in het winterseizoen open.",
+        "pt": "Uma montanha-russa familiar da Zierer dentro do Plopsa Indoor, inaugurada em 2018 e dedicada a Tabaluga, o pequeno dragão. É coberta, por isso funciona com qualquer tempo e continua aberta no inverno.",
+        "ru": "Семейные горки Zierer в Plopsa Indoor, открыты в 2018 году и посвящены маленькому дракону Табалуге. Они находятся в помещении, поэтому работают в любую погоду и остаются открытыми зимой.",
+        "zh": "Zierer制造的家庭过山车，位于Plopsa Indoor室内，2018年开放，以小龙Tabaluga为主题。位于室内，不受天气影响，冬季也开放。",
+        "ar": "قطار جبال روسية عائلي من Zierer داخل Plopsa Indoor، افتُتح عام 2018 ومخصص للتنين الصغير تابالوغا. يقع في الداخل فيعمل في كل الأحوال الجوية ويبقى مفتوحاً في الشتاء."
+      }
+    },
+    "free_fall_tower": {
+      "desc": {
+        "en": "An Intamin drop tower, opened in 1997, that lifts you about 70 m into the air before dropping you in free fall. It is one of the park's biggest thrills. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una torre de caída libre de Intamin, inaugurada en 1997, que te eleva unos 70 m antes de soltarte en caída libre. Es una de las mayores emociones del parque. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Une tour de chute libre d'Intamin, ouverte en 1997, qui vous hisse à environ 70 m avant de vous lâcher en chute libre. C'est l'un des plus gros frissons du parc. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Ein Fallturm von Intamin, 1997 eröffnet, der dich rund 70 m hochzieht und dann im freien Fall nach unten schickt. Einer der größten Nervenkitzel des Parks. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Una torre di caduta libera di Intamin, aperta nel 1997, che ti solleva di circa 70 m prima di lasciarti cadere. È uno dei maggiori brividi del parco. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een vrijevaltoren van Intamin, geopend in 1997, die je ongeveer 70 m omhoog brengt voordat je in vrije val naar beneden gaat. Een van de grootste spanningen van het park. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Uma torre de queda livre da Intamin, inaugurada em 1997, que o leva a cerca de 70 m de altura antes de o largar em queda livre. É uma das maiores emoções do parque. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Башня свободного падения Intamin, открыта в 1997 году: вас поднимают примерно на 70 м, а затем отпускают в свободное падение. Один из самых сильных аттракционов парка. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Intamin制造的自由落体塔，1997年开放，将游客升至约70米高处后自由下落，是乐园最刺激的项目之一。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "برج سقوط حر من Intamin افتُتح عام 1997، يرفعك نحو 70 م ثم يتركك تسقط سقوطاً حراً. إنه من أقوى الإثارات في المتنزه. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "dino_splash": {
+      "desc": {
+        "en": "A dinosaur-themed water ride and, with Wickie Splash, one of the park's two big water rides. You will probably get splashed, so bring a waterproof layer on cool days. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una atracción acuática con temática de dinosaurios y, junto con Wickie Splash, una de las dos grandes atracciones de agua del parque. Probablemente te salpiques, así que lleva algo impermeable en los días frescos. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Une attraction aquatique sur le thème des dinosaures et, avec Wickie Splash, l'une des deux grandes attractions d'eau du parc. Vous serez sans doute éclaboussé : prévoyez un coupe-vent imperméable les jours frais. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Eine Wasserbahn im Dinosaurier-Thema und neben Wickie Splash eine von zwei großen Wasserfahrten des Parks. Du wirst vermutlich nass, also nimm an kühlen Tagen etwas Wasserdichtes mit. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Un'attrazione acquatica a tema dinosauri e, insieme a Wickie Splash, una delle due grandi attrazioni d'acqua del parco. Probabilmente ti schizzerai: nei giorni freschi porta un impermeabile. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een waterattractie met dinosaurussen als thema en, samen met Wickie Splash, een van de twee grote waterattracties van het park. Je wordt waarschijnlijk nat, dus neem op koele dagen iets waterdichts mee. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Uma atração aquática com tema de dinossauros e, com a Wickie Splash, uma das duas grandes atrações de água do parque. Provavelmente vai apanhar salpicos, por isso leve algo impermeável nos dias frescos. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Водный аттракцион в стиле динозавров и, вместе с Wickie Splash, один из двух больших водных аттракционов парка. Вас, скорее всего, обрызгает, поэтому в прохладные дни возьмите непромокаемую одежду. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "恐龙主题的水上项目，与Wickie Splash并称乐园两大水上项目。你很可能会被溅湿，天气凉时请带上防水衣物。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة مائية بطابع الديناصورات، وهي مع Wickie Splash إحدى لعبتين مائيتين كبيرتين في المتنزه. من المرجح أن تبتل، فاحمل ما يقيك الماء في الأيام الباردة. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "wickie_splash": {
+      "desc": {
+        "en": "A Mack Rides water ride, opened in 1992, where big wooden barrels carry you about 1 km through a Viking village past animated scenes before a steep final drop. Themed on Vic the Viking. Expect to get wet. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una atracción acuática de Mack Rides, inaugurada en 1992, en la que grandes barriles de madera te llevan unos 1.000 m por una aldea vikinga con escenas animadas antes de una última bajada empinada. Ambientada en Vicky el Vikingo. Te mojarás. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Une attraction aquatique de Mack Rides, ouverte en 1992, où de grands tonneaux en bois vous emmènent sur environ 1 km à travers un village viking, devant des scènes animées, avant une dernière descente raide. Sur le thème de Vic le Viking. Attendez-vous à être mouillé. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Eine Wasserbahn von Mack Rides, 1992 eröffnet: Große Holzfässer tragen dich rund 1 km durch ein Wikingerdorf, vorbei an animierten Szenen, bevor es steil nach unten geht. Thema ist Wickie. Du wirst nass. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Un'attrazione acquatica di Mack Rides, aperta nel 1992, in cui grandi botti di legno ti portano per circa 1 km attraverso un villaggio vichingo, tra scene animate, prima di una ripida discesa finale. A tema Vic il vichingo. Ti bagnerai. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een waterattractie van Mack Rides, geopend in 1992, waarbij grote houten vaten je ongeveer 1 km door een Vikingdorp voeren, langs geanimeerde taferelen, voor een steile laatste afdaling. Met Wickie de Viking als thema. Je wordt nat. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Uma atração aquática da Mack Rides, inaugurada em 1992, em que grandes barris de madeira o levam cerca de 1 km por uma aldeia viking, junto a cenas animadas, antes de uma última descida íngreme. Com o tema de Vic, o Viking. Vai ficar molhado. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Водный аттракцион Mack Rides, открыт в 1992 году: большие деревянные бочки везут вас около 1 км по деревне викингов мимо анимированных сцен, а в конце ждёт крутой спуск. Тема — Вики-викинг. Вы наверняка промокнете. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Mack Rides制造的水上项目，1992年开放。大木桶载着游客穿过维京村庄，沿途有动画场景，全程约1公里，最后是陡峭的下坡。主题为小小维京人维克。你会被淋湿。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة مائية من Mack Rides افتُتحت عام 1992، تحملك فيها براميل خشبية كبيرة مسافة نحو كيلومتر عبر قرية فايكنغ ومشاهد متحركة قبل هبوط أخير حاد. بطابع فيكي الفايكنغ. ستبتل بالتأكيد. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "splash_battle": {
+      "desc": {
+        "en": "An interactive Mack Rides water ride opened in 2021 in Wickieland. Boats cruise across a lake and riders fire water cannons at other boats and at people on the shore, so everyone gets wet. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una atracción acuática interactiva de Mack Rides inaugurada en 2021 en Wickieland. Las barcas recorren un lago y los pasajeros disparan cañones de agua a otras barcas y a la gente de la orilla, así que todos acaban mojados. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Une attraction aquatique interactive de Mack Rides ouverte en 2021 à Wickieland. Les bateaux naviguent sur un lac et les passagers tirent au canon à eau sur les autres bateaux et sur les gens de la rive : tout le monde est mouillé. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Eine interaktive Wasserbahn von Mack Rides, 2021 in Wickieland eröffnet. Die Boote fahren über einen See, und die Fahrgäste beschießen mit Wasserkanonen andere Boote und Leute am Ufer, sodass alle nass werden. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Un'attrazione acquatica interattiva di Mack Rides aperta nel 2021 a Wickieland. Le barche scorrono su un lago e i passeggeri sparano acqua con i cannoni contro le altre barche e le persone a riva: si bagnano tutti. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een interactieve waterattractie van Mack Rides, geopend in 2021 in Wickieland. Boten varen over een meer en passagiers beschieten met waterkanonnen andere boten en mensen aan de oever, zodat iedereen nat wordt. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Uma atração aquática interativa da Mack Rides inaugurada em 2021 em Wickieland. Os barcos deslizam num lago e os passageiros disparam canhões de água contra outros barcos e contra as pessoas na margem, por isso toda a gente fica molhada. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Интерактивный водный аттракцион Mack Rides, открыт в 2021 году в Wickieland. Лодки плывут по озеру, а пассажиры стреляют из водяных пушек по другим лодкам и людям на берегу — промокнут все. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Mack Rides制造的互动水上项目，2021年在Wickieland开放。小船在湖面上行驶，乘客用水炮向其他小船和岸上的人喷水，大家都会被淋湿。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة مائية تفاعلية من Mack Rides افتُتحت عام 2021 في Wickieland. تبحر القوارب على بحيرة ويطلق الركاب مدافع المياه على القوارب الأخرى والناس على الشاطئ، فيبتل الجميع. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "die_grosse_welle": {
+      "desc": {
+        "en": "A Zamperla Disk'O ride opened in 2021 in Wickieland (The Big Wave in English). A big disc swings back and forth like a pendulum while the riders spin around. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una atracción Disk'O de Zamperla inaugurada en 2021 en Wickieland (La Gran Ola). Un gran disco oscila de un lado a otro como un péndulo mientras los pasajeros giran. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Une attraction Disk'O de Zamperla ouverte en 2021 à Wickieland (La Grande Vague). Un grand disque oscille comme un pendule tandis que les passagers tournent sur eux-mêmes. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Ein Disk'O von Zamperla, 2021 in Wickieland eröffnet (englisch The Big Wave). Eine große Scheibe schwingt wie ein Pendel hin und her, während sich die Fahrgäste drehen. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Un Disk'O di Zamperla aperto nel 2021 a Wickieland (The Big Wave in inglese). Un grande disco oscilla come un pendolo mentre i passeggeri ruotano. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een Disk'O van Zamperla, geopend in 2021 in Wickieland (in het Engels The Big Wave). Een grote schijf zwaait als een slinger heen en weer terwijl de passagiers ronddraaien. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Um Disk'O da Zamperla inaugurado em 2021 em Wickieland (The Big Wave em inglês). Um grande disco oscila como um pêndulo enquanto os passageiros giram. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Аттракцион Disk'O от Zamperla, открыт в 2021 году в Wickieland (по-английски The Big Wave). Большой диск качается как маятник, пока пассажиры вращаются. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Zamperla制造的Disk'O游乐设施，2021年在Wickieland开放（英文名The Big Wave）。大圆盘像钟摆一样来回摆动，乘客同时旋转。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة Disk'O من Zamperla افتُتحت عام 2021 في Wickieland (The Big Wave بالإنجليزية). يتأرجح قرص كبير كالبندول بينما يدور الركاب. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "sky_fly": {
+      "desc": {
+        "en": "An interactive Gerstlauer Sky Fly ride opened in 2015: you can decide for yourself how thrilling the flight gets. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Una atracción interactiva Sky Fly de Gerstlauer inaugurada en 2015: tú decides lo emocionante que es el vuelo. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Une attraction interactive Sky Fly de Gerstlauer ouverte en 2015 : vous décidez vous-même de l'intensité du vol. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Ein interaktiver Gerstlauer Sky Fly, 2015 eröffnet: Du bestimmst selbst, wie aufregend der Flug wird. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Un'attrazione interattiva Sky Fly di Gerstlauer aperta nel 2015: decidi tu quanto sarà emozionante il volo. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een interactieve Sky Fly van Gerstlauer, geopend in 2015: je bepaalt zelf hoe spannend de vlucht wordt. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Uma atração interativa Sky Fly da Gerstlauer inaugurada em 2015: é você quem decide a intensidade do voo. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Интерактивный аттракцион Sky Fly от Gerstlauer, открыт в 2015 году: вы сами решаете, насколько острым будет полёт. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Gerstlauer制造的互动式Sky Fly，2015年开放，你可以自己决定飞行的刺激程度。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة Sky Fly التفاعلية من Gerstlauer افتُتحت عام 2015: أنت من يقرر مدى إثارة الرحلة. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "lighthouse_tower": {
+      "desc": {
+        "en": "A Funtime Star Flyer opened in 2006 in the Holiday Beach Club area: a tall tower from which chair swings carry you out in wide circles with views over the park. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Un Star Flyer de Funtime inaugurado en 2006 en la zona Holiday Beach Club: una alta torre de la que cuelgan sillas voladoras que giran en amplios círculos con vistas al parque. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Un Star Flyer de Funtime ouvert en 2006 dans la zone Holiday Beach Club : une haute tour d'où des nacelles suspendues tournent en grands cercles avec vue sur le parc. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Ein Funtime Star Flyer, 2006 im Bereich Holiday Beach Club eröffnet: ein hoher Turm, an dem Kettensitze in weiten Kreisen mit Blick über den Park schwingen. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Uno Star Flyer di Funtime aperto nel 2006 nell'area Holiday Beach Club: un'alta torre da cui seggiolini appesi girano in ampi cerchi con vista sul parco. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een Star Flyer van Funtime, geopend in 2006 in het Holiday Beach Club-gebied: een hoge toren waaraan stoelen in wijde cirkels draaien met uitzicht over het park. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Um Star Flyer da Funtime inaugurado em 2006 na zona Holiday Beach Club: uma torre alta de onde cadeiras suspensas giram em grandes círculos com vista para o parque. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Star Flyer от Funtime, открыт в 2006 году в зоне Holiday Beach Club: высокая башня, на которой подвесные кресла описывают широкие круги, открывая виды на парк. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Funtime制造的Star Flyer，2006年在Holiday Beach Club区域开放：高塔上的吊椅划出大圈，可俯瞰乐园。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة Star Flyer من Funtime افتُتحت عام 2006 في منطقة Holiday Beach Club: برج عالٍ تدور منه مقاعد معلّقة في دوائر واسعة مع إطلالة على المتنزه. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    },
+    "die_schluempfe_abenteuer": {
+      "desc": {
+        "en": "An indoor dark ride themed on the Smurfs and awarded 'Best New Attraction in Europe'. It is under cover and open during the winter season.",
+        "es": "Una atracción de recorrido oscuro bajo techo dedicada a los Pitufos y premiada como «Mejor nueva atracción de Europa». Está cubierta y abre durante la temporada de invierno.",
+        "fr": "Une attraction intérieure sur le thème des Schtroumpfs, récompensée comme « meilleure nouvelle attraction d'Europe ». Elle est couverte et ouverte pendant la saison d'hiver.",
+        "de": "Eine Indoor-Fahrt im Schlumpf-Thema, ausgezeichnet als „Beste neue Attraktion Europas“. Sie ist überdacht und in der Wintersaison geöffnet.",
+        "it": "Un'attrazione al coperto a tema Puffi, premiata come «Migliore nuova attrazione d'Europa». È al coperto e aperta durante la stagione invernale.",
+        "nl": "Een indooratractie met de Smurfen als thema, bekroond als 'Beste nieuwe attractie van Europa'. Ze is overdekt en open tijdens het winterseizoen.",
+        "pt": "Uma atração coberta com o tema dos Estrumpfes, premiada como «Melhor nova atração da Europa». É coberta e está aberta durante a temporada de inverno.",
+        "ru": "Крытый аттракцион о смурфиках, получивший награду «Лучший новый аттракцион Европы». Работает под крышей и открыт в зимний сезон.",
+        "zh": "以蓝精灵为主题的室内游乐项目，荣获“欧洲最佳新游乐项目”。位于室内，冬季开放。",
+        "ar": "لعبة داخلية بطابع السنافر حازت لقب «أفضل لعبة جديدة في أوروبا». تقع تحت سقف وتعمل خلال موسم الشتاء."
+      }
+    },
+    "majas_bluetensplash": {
+      "desc": {
+        "en": "A Zierer ride in Majaland where the gondolas are shaped like giant flower cups, so you feel as small as a bee. It is interactive: listen to Maya's song to steer your tulip correctly. Open in winter.",
+        "es": "Una atracción de Zierer en Majaland cuyas góndolas tienen forma de cálices de flor gigantes, para que te sientas pequeño como una abeja. Es interactiva: escucha la canción de Maya para dirigir bien tu tulipán. Abre en invierno.",
+        "fr": "Une attraction de Zierer à Majaland dont les nacelles ont la forme de calices de fleurs géantes : on se sent aussi petit qu'une abeille. Elle est interactive : écoutez la chanson de Maya pour bien diriger votre tulipe. Ouverte en hiver.",
+        "de": "Ein Zierer-Fahrgeschäft im Majaland, dessen Gondeln wie riesige Blütenkelche geformt sind – du fühlst dich so klein wie eine Biene. Es ist interaktiv: Hör genau auf Majas Lied, um deine Tulpe richtig zu steuern. Im Winter geöffnet.",
+        "it": "Un'attrazione di Zierer a Majaland le cui gondole hanno la forma di giganteschi calici di fiori, così ti senti piccolo come un'ape. È interattiva: ascolta la canzone di Maya per guidare bene il tuo tulipano. Aperta in inverno.",
+        "nl": "Een attractie van Zierer in Majaland waarvan de gondels de vorm hebben van reusachtige bloemkelken, zodat je je zo klein voelt als een bij. Ze is interactief: luister goed naar Maya's liedje om je tulp juist te sturen. Open in de winter.",
+        "pt": "Uma atração da Zierer em Majaland cujas gôndolas têm a forma de enormes cálices de flor, para se sentir pequeno como uma abelha. É interativa: ouça a canção da Maia para guiar bem a sua tulipa. Aberta no inverno.",
+        "ru": "Аттракцион Zierer в Majaland: гондолы имеют форму гигантских цветочных чашечек, и вы чувствуете себя маленькой пчёлкой. Он интерактивный: слушайте песенку Майи, чтобы правильно управлять своим тюльпаном. Работает зимой.",
+        "zh": "Majaland里的Zierer游乐设施，吊舱形似巨大的花萼，让你感觉像蜜蜂一样小。这是一项互动项目：仔细听小蜜蜂玛雅的歌声，才能正确操控你的郁金香。冬季开放。",
+        "ar": "لعبة من Zierer في Majaland تشبه مقصوراتها كؤوس أزهار عملاقة فتشعر بأنك صغير كالنحلة. وهي تفاعلية: استمع إلى أغنية مايا لتوجّه زهرة التوليب بشكل صحيح. تعمل في الشتاء."
+      }
+    },
+    "blumenturm": {
+      "desc": {
+        "en": "A small Zierer family tower in Majaland, opened in 2011, that lifts you about 12 m up in a gondola for two riders at a gentle pace. Suitable for little ones and open in winter.",
+        "es": "Una pequeña torre familiar de Zierer en Majaland, inaugurada en 2011, que te sube a unos 12 m en una góndola para dos personas a un ritmo suave. Apta para los más pequeños y abierta en invierno.",
+        "fr": "Une petite tour familiale de Zierer à Majaland, ouverte en 2011, qui vous hisse à environ 12 m dans une nacelle pour deux personnes, tout en douceur. Adaptée aux petits et ouverte en hiver.",
+        "de": "Ein kleiner Zierer-Familienturm im Majaland, 2011 eröffnet, der dich in einer Gondel für zwei Personen sanft rund 12 m hochhebt. Für die Kleinen geeignet und im Winter geöffnet.",
+        "it": "Una piccola torre per famiglie di Zierer a Majaland, aperta nel 2011, che ti solleva di circa 12 m in una gondola per due persone, con dolcezza. Adatta ai più piccoli e aperta in inverno.",
+        "nl": "Een kleine familietoren van Zierer in Majaland, geopend in 2011, die je rustig ongeveer 12 m omhoog brengt in een gondel voor twee personen. Geschikt voor de kleintjes en open in de winter.",
+        "pt": "Uma pequena torre familiar da Zierer em Majaland, inaugurada em 2011, que o leva suavemente a cerca de 12 m numa gôndola para duas pessoas. Adequada para os mais pequenos e aberta no inverno.",
+        "ru": "Небольшая семейная башня Zierer в Majaland, открыта в 2011 году: плавно поднимает на высоту около 12 м в гондоле на двоих. Подходит для малышей и работает зимой.",
+        "zh": "Majaland里的Zierer小型家庭观景塔，2011年开放，双人吊舱平稳升至约12米高。适合小朋友，冬季开放。",
+        "ar": "برج عائلي صغير من Zierer في Majaland افتُتح عام 2011، يرفعك بلطف نحو 12 م في مقصورة لشخصين. مناسب للصغار ويعمل في الشتاء."
+      }
+    },
+    "wellenflug": {
+      "desc": {
+        "en": "A classic wave swinger from Wood Design Amusement Rides, opened in 2016. Chair swings spin around a central tower and rise and dip in waves. Closed for the winter: until 14 March 2027 only Majaland, Plopsa Indoor and The Smurfs' Adventure are open. The summer season starts on 19 March 2027.",
+        "es": "Un clásico Wellenflug de Wood Design Amusement Rides, inaugurado en 2016. Los asientos colgantes giran alrededor de una torre central subiendo y bajando en ondas. Cerrada en invierno: hasta el 14 de marzo de 2027 solo están abiertos Majaland, Plopsa Indoor y La Aventura de los Pitufos. La temporada de verano empieza el 19 de marzo de 2027.",
+        "fr": "Un classique « Wellenflug » de Wood Design Amusement Rides, ouvert en 2016. Des sièges suspendus tournent autour d'une tour centrale en montant et descendant par ondulations. Fermée en hiver : jusqu'au 14 mars 2027, seuls Majaland, Plopsa Indoor et L'Aventure des Schtroumpfs sont ouverts. La saison d'été commence le 19 mars 2027.",
+        "de": "Ein klassischer Wellenflug von Wood Design Amusement Rides, 2016 eröffnet. Kettensitze drehen sich um einen zentralen Turm und heben und senken sich in Wellen. Im Winter geschlossen: Bis zum 14. März 2027 sind nur Majaland, Plopsa Indoor und Die Schlümpfe Abenteuer geöffnet. Die Sommersaison beginnt am 19. März 2027.",
+        "it": "Un classico Wellenflug di Wood Design Amusement Rides, aperto nel 2016. Seggiolini sospesi girano attorno a una torre centrale salendo e scendendo a ondate. Chiusa per l'inverno: fino al 14 marzo 2027 sono aperti solo Majaland, Plopsa Indoor e L'avventura dei Puffi. La stagione estiva inizia il 19 marzo 2027.",
+        "nl": "Een klassieke Wellenflug van Wood Design Amusement Rides, geopend in 2016. Hangende stoeltjes draaien rond een middentoren en stijgen en dalen in golven. Gesloten in de winter: tot en met 14 maart 2027 zijn alleen Majaland, Plopsa Indoor en Het Smurfenavontuur open. Het zomerseizoen begint op 19 maart 2027.",
+        "pt": "Um clássico Wellenflug da Wood Design Amusement Rides, inaugurado em 2016. Cadeiras suspensas giram em torno de uma torre central, subindo e descendo em ondas. Fechada no inverno: até 14 de março de 2027 só estão abertos o Majaland, o Plopsa Indoor e A Aventura dos Estrumpfes. A temporada de verão começa a 19 de março de 2027.",
+        "ru": "Классический «Волновой полёт» (Wellenflug) от Wood Design Amusement Rides, открыт в 2016 году. Подвесные кресла вращаются вокруг центральной башни, поднимаясь и опускаясь волнами. Закрыт на зиму: до 14 марта 2027 года работают только Majaland, Plopsa Indoor и «Приключение смурфиков». Летний сезон начинается 19 марта 2027 года.",
+        "zh": "Wood Design Amusement Rides制造的经典波浪飞椅，2016年开放。吊椅围绕中央塔旋转，并随波浪般起伏。 冬季关闭：至2027年3月14日，仅Majaland、Plopsa Indoor和蓝精灵大冒险开放。夏季运营季从2027年3月19日开始。",
+        "ar": "لعبة Wellenflug كلاسيكية من Wood Design Amusement Rides افتُتحت عام 2016. تدور مقاعد معلّقة حول برج مركزي وتعلو وتهبط على شكل موجات. مغلقة في الشتاء: حتى 14 مارس 2027 لا يفتح سوى Majaland وPlopsa Indoor ومغامرة السنافر. يبدأ موسم الصيف في 19 مارس 2027."
+      }
+    }
+  },
+  "food": {
+    "food_restaurant_pfalzgraf": {
+      "desc": {
+        "en": "Sit-down restaurant in the Pfälzer Dorf area with Italian flair and pasta as the main draw.",
+        "es": "Restaurante con servicio en mesa en la zona Pfälzer Dorf, con aire italiano y la pasta como protagonista.",
+        "fr": "Restaurant avec service à table dans la zone Pfälzer Dorf, d'inspiration italienne, avec les pâtes en vedette.",
+        "de": "Restaurant mit Bedienung im Bereich Pfälzer Dorf mit italienischem Flair und Pasta als Hauptattraktion.",
+        "it": "Ristorante con servizio al tavolo nell'area Pfälzer Dorf, dal tocco italiano e con la pasta come protagonista.",
+        "nl": "Restaurant met bediening in het Pfälzer Dorf-gebied, met Italiaanse flair en pasta als blikvanger.",
+        "pt": "Restaurante com serviço à mesa na zona Pfälzer Dorf, com ar italiano e a massa como protagonista.",
+        "ru": "Ресторан с обслуживанием за столиком в зоне Pfälzer Dorf в итальянском духе, главное блюдо — паста.",
+        "zh": "位于Pfälzer Dorf区域的坐式餐厅，带有意式风情，主打意大利面。",
+        "ar": "مطعم بخدمة الطاولات في منطقة Pfälzer Dorf بلمسة إيطالية وتتصدّر قائمته المعكرونة."
+      }
+    },
+    "food_alpen_grill": {
+      "desc": {
+        "en": "Casual grill by Plopsa Indoor serving bratwurst, fries and chicken nuggets.",
+        "es": "Parrilla informal junto a Plopsa Indoor que sirve bratwurst, patatas fritas y nuggets de pollo.",
+        "fr": "Grill décontracté près de Plopsa Indoor, servant des bratwursts, des frites et des nuggets de poulet.",
+        "de": "Einfacher Grill neben Plopsa Indoor mit Bratwurst, Pommes und Chicken Nuggets.",
+        "it": "Grill informale accanto a Plopsa Indoor con bratwurst, patatine fritte e crocchette di pollo.",
+        "nl": "Informele grill naast Plopsa Indoor met bratwurst, friet en kipnuggets.",
+        "pt": "Grelhador informal junto ao Plopsa Indoor com bratwurst, batatas fritas e nuggets de frango.",
+        "ru": "Неформальный гриль рядом с Plopsa Indoor: братвурст, картофель фри и куриные нагетсы.",
+        "zh": "Plopsa Indoor旁的休闲烧烤摊，供应德式烤香肠、薯条和鸡块。",
+        "ar": "مطعم مشويات بسيط بجوار Plopsa Indoor يقدّم النقانق الألمانية والبطاطس المقلية وقطع الدجاج."
+      }
+    },
+    "food_wikinger_grill": {
+      "desc": {
+        "en": "Viking-themed grill stand in the Wickieland area serving grilled meat and fries.",
+        "es": "Puesto de parrilla con temática vikinga en la zona Wickieland que sirve carne a la brasa y patatas fritas.",
+        "fr": "Stand de grillades sur le thème des Vikings dans la zone Wickieland, servant de la viande grillée et des frites.",
+        "de": "Grillstand im Wikinger-Look im Bereich Wickieland mit Grillfleisch und Pommes.",
+        "it": "Chiosco grill a tema vichingo nell'area Wickieland con carne alla griglia e patatine fritte.",
+        "nl": "Grillkraam met Vikingthema in het Wickieland-gebied met gegrild vlees en friet.",
+        "pt": "Banca de grelhados com tema viking na zona Wickieland, com carne grelhada e batatas fritas.",
+        "ru": "Гриль-стойка в стиле викингов в зоне Wickieland: мясо на гриле и картофель фри.",
+        "zh": "Wickieland区域的维京主题烧烤摊，供应烤肉和薯条。",
+        "ar": "كشك مشويات بطابع الفايكنغ في منطقة Wickieland يقدّم اللحوم المشوية والبطاطس المقلية."
+      }
+    },
+    "food_maja_burger": {
+      "desc": {
+        "en": "Majaland burger restaurant serving premium burgers with fresh ingredients.",
+        "es": "Restaurante de hamburguesas en Majaland con hamburguesas premium de ingredientes frescos.",
+        "fr": "Restaurant de burgers à Majaland proposant des burgers premium aux ingrédients frais.",
+        "de": "Burger-Restaurant im Majaland mit Premium-Burgern aus frischen Zutaten.",
+        "it": "Hamburgheria a Majaland con hamburger premium preparati con ingredienti freschi.",
+        "nl": "Hamburgerrestaurant in Majaland met premiumburgers van verse ingrediënten.",
+        "pt": "Restaurante de hambúrgueres em Majaland com hambúrgueres premium de ingredientes frescos.",
+        "ru": "Бургерная в Majaland с бургерами премиум-класса из свежих ингредиентов.",
+        "zh": "Majaland里的汉堡餐厅，供应选用新鲜食材的高品质汉堡。",
+        "ar": "مطعم برغر في Majaland يقدّم برغر فاخراً من مكونات طازجة."
+      }
+    }
+  },
+  "hotels": {
+    "hotel_family_and_friends_hassloch": {
+      "desc": {
+        "en": "Budget guesthouse in Haßloch, about 10 minutes by car from the park, with a restaurant and bar.",
+        "es": "Alojamiento económico en Haßloch, a unos 10 minutos en coche del parque, con restaurante y bar.",
+        "fr": "Hébergement économique à Haßloch, à environ 10 minutes en voiture du parc, avec restaurant et bar.",
+        "de": "Günstige Pension in Haßloch, etwa 10 Autominuten vom Park entfernt, mit Restaurant und Bar.",
+        "it": "Sistemazione economica a Haßloch, a circa 10 minuti d'auto dal parco, con ristorante e bar.",
+        "nl": "Betaalbaar verblijf in Haßloch, ongeveer 10 minuten rijden van het park, met restaurant en bar.",
+        "pt": "Alojamento económico em Haßloch, a cerca de 10 minutos de carro do parque, com restaurante e bar.",
+        "ru": "Недорогой гостевой дом в Хасслохе, примерно в 10 минутах езды от парка, с рестораном и баром.",
+        "zh": "位于哈斯洛赫的经济型旅馆，驾车约10分钟可到达乐园，设有餐厅和酒吧。",
+        "ar": "نُزل اقتصادي في هاسلوخ يبعد نحو 10 دقائق بالسيارة عن المتنزه، وفيه مطعم وبار."
+      }
+    },
+    "hotel_achat_neustadt": {
+      "desc": {
+        "en": "3.5-star partner hotel in Neustadt an der Weinstraße, about 20 minutes from the park, with a well-reviewed breakfast.",
+        "es": "Hotel asociado de 3,5 estrellas en Neustadt an der Weinstraße, a unos 20 minutos del parque, con un desayuno bien valorado.",
+        "fr": "Hôtel partenaire 3,5 étoiles à Neustadt an der Weinstraße, à environ 20 minutes du parc, avec un petit-déjeuner bien noté.",
+        "de": "3,5-Sterne-Partnerhotel in Neustadt an der Weinstraße, etwa 20 Minuten vom Park entfernt, mit gut bewertetem Frühstück.",
+        "it": "Hotel partner da 3,5 stelle a Neustadt an der Weinstraße, a circa 20 minuti dal parco, con una colazione molto apprezzata.",
+        "nl": "Partnerhotel van 3,5 sterren in Neustadt an der Weinstraße, ongeveer 20 minuten van het park, met een goed beoordeeld ontbijt.",
+        "pt": "Hotel parceiro de 3,5 estrelas em Neustadt an der Weinstraße, a cerca de 20 minutos do parque, com um pequeno-almoço bem avaliado.",
+        "ru": "Партнёрский отель на 3,5 звезды в Нойштадте-ан-дер-Вайнштрассе, примерно в 20 минутах от парка, с хорошо оцениваемым завтраком.",
+        "zh": "三星半级合作酒店，位于葡萄酒之路畔的诺伊施塔特，距乐园约20分钟，早餐口碑良好。",
+        "ar": "فندق شريك من 3.5 نجوم في نويشتات أن دير فاينشترازه يبعد نحو 20 دقيقة عن المتنزه، وفطوره حاصل على تقييمات جيدة."
+      }
+    },
+    "hotel_panorama_am_rosengarten": {
+      "desc": {
+        "en": "Well-rated partner hotel in Neustadt an der Weinstraße, about 20 minutes from the park.",
+        "es": "Hotel asociado bien valorado en Neustadt an der Weinstraße, a unos 20 minutos del parque.",
+        "fr": "Hôtel partenaire bien noté à Neustadt an der Weinstraße, à environ 20 minutes du parc.",
+        "de": "Gut bewertetes Partnerhotel in Neustadt an der Weinstraße, etwa 20 Minuten vom Park entfernt.",
+        "it": "Hotel partner ben valutato a Neustadt an der Weinstraße, a circa 20 minuti dal parco.",
+        "nl": "Goed beoordeeld partnerhotel in Neustadt an der Weinstraße, ongeveer 20 minuten van het park.",
+        "pt": "Hotel parceiro bem avaliado em Neustadt an der Weinstraße, a cerca de 20 minutos do parque.",
+        "ru": "Хорошо оцениваемый партнёрский отель в Нойштадте-ан-дер-Вайнштрассе, примерно в 20 минутах от парка.",
+        "zh": "评价良好的合作酒店，位于葡萄酒之路畔的诺伊施塔特，距乐园约20分钟。",
+        "ar": "فندق شريك بتقييمات جيدة في نويشتات أن دير فاينشترازه يبعد نحو 20 دقيقة عن المتنزه."
+      }
+    },
+    "hotel_paelzer_buwe": {
+      "desc": {
+        "en": "Family-run hotel in the centre of Haßloch, a short drive from the park.",
+        "es": "Hotel familiar en el centro de Haßloch, a poca distancia en coche del parque.",
+        "fr": "Hôtel familial au centre de Haßloch, à quelques minutes en voiture du parc.",
+        "de": "Familiengeführtes Hotel im Zentrum von Haßloch, nur eine kurze Autofahrt vom Park entfernt.",
+        "it": "Hotel a conduzione familiare nel centro di Haßloch, a poca distanza in auto dal parco.",
+        "nl": "Familiehotel in het centrum van Haßloch, een korte rit van het park.",
+        "pt": "Hotel familiar no centro de Haßloch, a pouca distância de carro do parque.",
+        "ru": "Семейный отель в центре Хасслоха, в нескольких минутах езды от парка.",
+        "zh": "位于哈斯洛赫市中心的家庭经营酒店，驾车到乐园很近。",
+        "ar": "فندق عائلي في وسط هاسلوخ، على مسافة قصيرة بالسيارة من المتنزه."
+      }
+    },
+    "hotel_domhof_speyer": {
+      "desc": {
+        "en": "Hotel in the old town of Speyer near the cathedral, about 15 to 20 minutes by car from the park.",
+        "es": "Hotel en el casco antiguo de Espira, junto a la catedral, a unos 15 o 20 minutos en coche del parque.",
+        "fr": "Hôtel dans la vieille ville de Spire, près de la cathédrale, à environ 15 à 20 minutes en voiture du parc.",
+        "de": "Hotel in der Altstadt von Speyer nahe dem Dom, etwa 15 bis 20 Autominuten vom Park entfernt.",
+        "it": "Hotel nel centro storico di Spira, vicino alla cattedrale, a circa 15-20 minuti d'auto dal parco.",
+        "nl": "Hotel in de oude binnenstad van Speyer bij de kathedraal, ongeveer 15 tot 20 minuten rijden van het park.",
+        "pt": "Hotel na cidade velha de Espira, perto da catedral, a cerca de 15 a 20 minutos de carro do parque.",
+        "ru": "Отель в старом городе Шпайера рядом с собором, примерно в 15–20 минутах езды от парка.",
+        "zh": "位于施派尔老城的酒店，靠近大教堂，驾车到乐园约15至20分钟。",
+        "ar": "فندق في البلدة القديمة بشباير قرب الكاتدرائية، يبعد نحو 15 إلى 20 دقيقة بالسيارة عن المتنزه."
+      }
+    }
+  }
+}

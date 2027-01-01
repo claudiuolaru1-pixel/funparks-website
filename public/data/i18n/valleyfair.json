@@ -1,0 +1,406 @@
+{
+  "overview": {
+    "ov_overview_body": {
+      "en": "Valleyfair is a theme park in Shakopee, Minnesota, near Minneapolis, which opened on 25 May 1976 and covers about 90 acres. It has eight roller coasters and more than 75 rides and attractions, and admission also includes the Superior Shores Waterpark, which was greatly expanded in 2026. Since April 2026 the park has been owned by EPR Properties and run by Enchanted Parks, no longer by Six Flags.",
+      "es": "Valleyfair es un parque temático de Shakopee, Minnesota, cerca de Mineápolis, que abrió el 25 de mayo de 1976 y ocupa unas 90 acres. Tiene ocho montañas rusas y más de 75 atracciones, y la entrada incluye también el parque acuático Superior Shores, muy ampliado en 2026. Desde abril de 2026 el parque pertenece a EPR Properties y lo gestiona Enchanted Parks, ya no Six Flags.",
+      "fr": "Valleyfair est un parc à thème de Shakopee, dans le Minnesota, près de Minneapolis, ouvert le 25 mai 1976 et d'environ 90 acres. Il compte huit montagnes russes et plus de 75 attractions, et le billet inclut aussi le parc aquatique Superior Shores, largement agrandi en 2026. Depuis avril 2026, le parc appartient à EPR Properties et est exploité par Enchanted Parks, et non plus par Six Flags.",
+      "de": "Valleyfair ist ein Freizeitpark in Shakopee, Minnesota, in der Nähe von Minneapolis, der am 25. Mai 1976 eröffnet wurde und etwa 90 Acres groß ist. Er hat acht Achterbahnen und mehr als 75 Attraktionen, und im Eintritt ist auch der Wasserpark Superior Shores enthalten, der 2026 stark erweitert wurde. Seit April 2026 gehört der Park EPR Properties und wird von Enchanted Parks betrieben, nicht mehr von Six Flags.",
+      "it": "Valleyfair è un parco a tema a Shakopee, nel Minnesota, vicino a Minneapolis, aperto il 25 maggio 1976 e grande circa 90 acri. Ha otto montagne russe e più di 75 attrazioni, e il biglietto include anche il parco acquatico Superior Shores, molto ampliato nel 2026. Da aprile 2026 il parco appartiene a EPR Properties ed è gestito da Enchanted Parks, non più da Six Flags.",
+      "nl": "Valleyfair is een attractiepark in Shakopee, Minnesota, vlak bij Minneapolis, dat op 25 mei 1976 opende en ongeveer 90 acres beslaat. Het heeft acht achtbanen en meer dan 75 attracties, en de toegang omvat ook het waterpark Superior Shores, dat in 2026 sterk is uitgebreid. Sinds april 2026 is het park eigendom van EPR Properties en wordt het beheerd door Enchanted Parks, niet meer door Six Flags.",
+      "pt": "O Valleyfair é um parque temático em Shakopee, Minnesota, perto de Minneapolis, inaugurado a 25 de maio de 1976 e com cerca de 90 acres. Tem oito montanhas-russas e mais de 75 atrações, e a entrada inclui também o parque aquático Superior Shores, muito ampliado em 2026. Desde abril de 2026 o parque pertence à EPR Properties e é gerido pela Enchanted Parks, já não pela Six Flags.",
+      "ru": "Valleyfair — тематический парк в Шакопи, штат Миннесота, недалеко от Миннеаполиса; он открылся 25 мая 1976 года и занимает около 90 акров. В нём восемь американских горок и более 75 аттракционов, а билет включает и аквапарк Superior Shores, сильно расширенный в 2026 году. С апреля 2026 года парк принадлежит EPR Properties и управляется Enchanted Parks, а не Six Flags.",
+      "zh": "Valleyfair 是位于明尼苏达州沙科皮（靠近明尼阿波利斯）的主题乐园，1976年5月25日开园，占地约90英亩。园内有八条过山车和75项以上的游乐设施，门票还包含2026年大幅扩建的 Superior Shores 水上乐园。自2026年4月起，乐园归 EPR Properties 所有，由 Enchanted Parks 运营，不再属于六旗。",
+      "ar": "Valleyfair متنزه ترفيهي في شاكوبي بولاية مينيسوتا قرب مينيابوليس، افتُتح في 25 مايو 1976 وتبلغ مساحته نحو 90 فدانًا. فيه ثمانية قطارات أفعوانية وأكثر من 75 لعبة، وتشمل التذكرة أيضًا المتنزه المائي Superior Shores الذي جرى توسيعه كثيرًا عام 2026. منذ أبريل 2026 يملك المتنزه EPR Properties وتديره Enchanted Parks ولم يعد تابعًا لـ Six Flags."
+    },
+    "ov_highlights_body": {
+      "en": "Wild Thing is the park's tallest coaster, a hypercoaster reaching about 63 m and 119 km/h, and Steel Venom launches riders up a 56 m tower for a 360° twist. Renegade is the award-winning wooden coaster and High Roller is the classic wooden coaster from 1976. Corkscrew is the only coaster with inversions, and Power Tower is the tallest ride at 84 m. Thunder Canyon is the whitewater rafting ride.",
+      "es": "Wild Thing es la montaña rusa más alta del parque, una hipermontaña rusa que alcanza unos 63 m y 119 km/h, y Steel Venom lanza a los pasajeros por una torre de 56 m con un giro de 360°. Renegade es la premiada montaña rusa de madera y High Roller es la clásica de madera de 1976. Corkscrew es la única con inversiones, y Power Tower es la atracción más alta con 84 m. Thunder Canyon es la atracción de rápidos.",
+      "fr": "Wild Thing est la plus haute montagne russe du parc, un hypercoaster qui atteint environ 63 m et 119 km/h, et Steel Venom propulse les passagers le long d'une tour de 56 m avec une torsion à 360°. Renegade est la montagne russe en bois primée et High Roller la classique en bois de 1976. Corkscrew est la seule avec des inversions, et Power Tower est l'attraction la plus haute avec 84 m. Thunder Canyon est l'attraction de rapides.",
+      "de": "Wild Thing ist die höchste Achterbahn des Parks, ein Hypercoaster mit etwa 63 m und 119 km/h, und Steel Venom katapultiert die Fahrgäste einen 56 m hohen Turm hinauf, mit einer 360°-Drehung. Renegade ist die preisgekrönte Holzachterbahn und High Roller die klassische Holzbahn von 1976. Corkscrew ist die einzige Bahn mit Inversionen, und Power Tower ist mit 84 m die höchste Attraktion. Thunder Canyon ist die Wildwasserbahn.",
+      "it": "Wild Thing è la montagna russa più alta del parco, un hypercoaster che raggiunge circa 63 m e 119 km/h, e Steel Venom lancia i passeggeri lungo una torre di 56 m con una torsione di 360°. Renegade è la premiata montagna russa in legno e High Roller è la classica in legno del 1976. Corkscrew è l'unica con inversioni, e Power Tower è l'attrazione più alta con 84 m. Thunder Canyon è l'attrazione di rapide.",
+      "nl": "Wild Thing is de hoogste achtbaan van het park, een hypercoaster die ongeveer 63 m en 119 km/u haalt, en Steel Venom lanceert passagiers een toren van 56 m op met een draai van 360°. Renegade is de bekroonde houten achtbaan en High Roller is de klassieke houten achtbaan uit 1976. Corkscrew is de enige met inversies, en Power Tower is met 84 m de hoogste attractie. Thunder Canyon is de wildwaterbaan.",
+      "pt": "Wild Thing é a montanha-russa mais alta do parque, uma hipermontanha-russa que atinge cerca de 63 m e 119 km/h, e a Steel Venom lança os passageiros por uma torre de 56 m com uma rotação de 360°. A Renegade é a premiada montanha-russa de madeira e a High Roller é a clássica de madeira de 1976. A Corkscrew é a única com inversões, e a Power Tower é a atração mais alta, com 84 m. A Thunder Canyon é a atração de rápidos.",
+      "ru": "Wild Thing — самые высокие американские горки парка, гиперкоастер высотой около 63 м и скоростью 119 км/ч, а Steel Venom запускает гостей вверх по башне в 56 м с поворотом на 360°. Renegade — отмеченные наградой деревянные горки, High Roller — классические деревянные горки 1976 года. Corkscrew — единственные горки с инверсиями, а Power Tower — самый высокий аттракцион, 84 м. Thunder Canyon — аттракцион с речными порогами.",
+      "zh": "Wild Thing 是乐园最高的过山车，这条超级过山车高约63米，时速119公里；Steel Venom 把乘客弹射到56米高的塔顶并扭转360°。Renegade 是屡获殊荣的木质过山车，High Roller 是1976年的经典木质过山车。Corkscrew 是唯一带倒转的过山车，Power Tower 则是最高的游乐设施，高84米。Thunder Canyon 是激流勇进项目。",
+      "ar": "Wild Thing هو أعلى قطار أفعواني في المتنزه، قطار فائق يبلغ ارتفاعه نحو 63 م وسرعته 119 كم/س، بينما يقذف Steel Venom الركاب على برج بارتفاع 56 م مع التفاف 360°. Renegade هو القطار الخشبي الحائز على جوائز وHigh Roller هو القطار الخشبي الكلاسيكي من عام 1976. Corkscrew هو الوحيد الذي يحتوي على انقلابات، وPower Tower هو أعلى لعبة بارتفاع 84 م. Thunder Canyon هي لعبة المجاري المائية."
+    },
+    "ov_did_you_know_body": {
+      "en": "The park's carousel was built in 1925 for Excelsior Park, which closed in 1973, and has been at Valleyfair since 1976. Power Tower was first planned at 300 feet but the FAA limited it to 275 feet because of the nearby Flying Cloud Airport. Steel Venom is the only Impulse coaster that still has a holding brake, and Excalibur and Thunder Canyon were built outside a river dike with flooding in mind.",
+      "es": "El carrusel del parque se construyó en 1925 para Excelsior Park, que cerró en 1973, y está en Valleyfair desde 1976. Power Tower se planeó primero con 300 pies, pero la FAA la limitó a 275 pies por el cercano aeropuerto Flying Cloud. Steel Venom es la única montaña rusa Impulse que conserva un freno de retención, y Excalibur y Thunder Canyon se construyeron fuera de un dique fluvial pensando en posibles inundaciones.",
+      "fr": "Le carrousel du parc a été construit en 1925 pour Excelsior Park, fermé en 1973, et se trouve à Valleyfair depuis 1976. Power Tower était d'abord prévue à 300 pieds, mais la FAA l'a limitée à 275 pieds à cause de l'aéroport voisin de Flying Cloud. Steel Venom est la seule montagne russe Impulse à avoir encore un frein de maintien, et Excalibur et Thunder Canyon ont été construites à l'extérieur d'une digue fluviale en prévision d'éventuelles inondations.",
+      "de": "Das Karussell des Parks wurde 1925 für den 1973 geschlossenen Excelsior Park gebaut und steht seit 1976 in Valleyfair. Power Tower war zunächst mit 300 Fuß geplant, doch die FAA begrenzte sie wegen des nahen Flugplatzes Flying Cloud auf 275 Fuß. Steel Venom ist der einzige Impulse-Coaster, der noch eine Haltebremse hat, und Excalibur und Thunder Canyon wurden mit Blick auf mögliches Hochwasser außerhalb eines Flussdeichs gebaut.",
+      "it": "La giostra del parco fu costruita nel 1925 per l'Excelsior Park, chiuso nel 1973, ed è a Valleyfair dal 1976. Power Tower era stata prevista di 300 piedi, ma la FAA la limitò a 275 piedi a causa del vicino aeroporto Flying Cloud. Steel Venom è l'unica montagna russa Impulse che ha ancora un freno di stazionamento, ed Excalibur e Thunder Canyon furono costruite fuori da un argine fluviale tenendo conto del rischio di inondazioni.",
+      "nl": "De draaimolen van het park werd in 1925 gebouwd voor Excelsior Park, dat in 1973 sloot, en staat sinds 1976 in Valleyfair. Power Tower was eerst gepland op 300 voet, maar de FAA beperkte hem tot 275 voet vanwege het nabijgelegen vliegveld Flying Cloud. Steel Venom is de enige Impulse-achtbaan die nog een vasthoudrem heeft, en Excalibur en Thunder Canyon zijn buiten een rivierdijk gebouwd met het oog op mogelijke overstromingen.",
+      "pt": "O carrossel do parque foi construído em 1925 para o Excelsior Park, que fechou em 1973, e está no Valleyfair desde 1976. A Power Tower foi planeada com 300 pés, mas a FAA limitou-a a 275 pés por causa do aeroporto Flying Cloud, nas proximidades. A Steel Venom é a única montanha-russa Impulse que ainda tem um travão de retenção, e a Excalibur e a Thunder Canyon foram construídas fora de um dique fluvial a pensar em possíveis cheias.",
+      "ru": "Карусель парка построили в 1925 году для Excelsior Park, закрытого в 1973 году, а в Valleyfair она стоит с 1976 года. Power Tower сначала планировали высотой 300 футов, но FAA ограничила её 275 футами из-за близости аэропорта Flying Cloud. Steel Venom — единственные горки Impulse, у которых по-прежнему есть удерживающий тормоз, а Excalibur и Thunder Canyon построены за речной дамбой с расчётом на возможные наводнения.",
+      "zh": "乐园的旋转木马建于1925年，原属1973年关闭的 Excelsior Park，自1976年起落户 Valleyfair。Power Tower 最初计划高300英尺，但由于附近的 Flying Cloud 机场，美国联邦航空局将其限制在275英尺。Steel Venom 是唯一仍保留固定制动器的 Impulse 过山车，而 Excalibur 和 Thunder Canyon 则建在河堤之外，设计时考虑了洪水的可能。",
+      "ar": "بُنيت دوّارة المتنزه عام 1925 لمتنزه Excelsior Park الذي أُغلق عام 1973، وهي في Valleyfair منذ عام 1976. خُطط لبرج Power Tower أول الأمر بارتفاع 300 قدم لكن إدارة الطيران الفيدرالية قيّدته بـ 275 قدمًا بسبب قرب مطار Flying Cloud. وSteel Venom هو قطار Impulse الوحيد الذي لا يزال يملك مكبح تثبيت، أما Excalibur وThunder Canyon فقد بُنيتا خارج سد نهري مع مراعاة احتمال الفيضانات."
+    },
+    "ov_plan_body": {
+      "en": "Valleyfair is closed for the winter, and the 2027 opening date has not been announced yet. In 2026 the park opened on 10 May, with a passholder preview on 9 May, and the full Superior Shores Waterpark opened on 23 May, so early to mid May is only an estimate for 2027. It normally runs from May to October, and Thunder Canyon operates from Memorial Day weekend to Labor Day. The 2027 Hero Pass costs 85.99 dollars and the Legend Pass 139.99 dollars, and the Legend Pass is valid at all eight Enchanted Parks. In 2026 a Good Any Day ticket cost 64.99 dollars online, children aged 2 and under are free, and 2027 day-ticket prices were not yet found.",
+      "es": "Valleyfair está cerrado por invierno y todavía no se ha anunciado la fecha de apertura de 2027. En 2026 el parque abrió el 10 de mayo, con un preestreno para abonados el 9 de mayo, y el parque acuático Superior Shores abrió por completo el 23 de mayo, así que principios o mediados de mayo es solo una estimación para 2027. Normalmente funciona de mayo a octubre, y Thunder Canyon opera desde el fin de semana del Memorial Day hasta el Labor Day. El Hero Pass de 2027 cuesta 85,99 dólares y el Legend Pass 139,99 dólares, y el Legend Pass vale en los ocho parques de Enchanted Parks. En 2026 una entrada Good Any Day costaba 64,99 dólares en línea, los niños de 2 años o menos entran gratis, y aún no se encontraron los precios de las entradas de día de 2027.",
+      "fr": "Valleyfair est fermé pour l'hiver et la date d'ouverture 2027 n'a pas encore été annoncée. En 2026, le parc a ouvert le 10 mai, avec une avant-première pour les abonnés le 9 mai, et le parc aquatique Superior Shores a ouvert en totalité le 23 mai ; début ou mi-mai n'est donc qu'une estimation pour 2027. Il fonctionne normalement de mai à octobre, et Thunder Canyon opère du week-end du Memorial Day au Labor Day. Le Hero Pass 2027 coûte 85,99 dollars et le Legend Pass 139,99 dollars, ce dernier étant valable dans les huit parcs d'Enchanted Parks. En 2026, un billet Good Any Day coûtait 64,99 dollars en ligne, les enfants de 2 ans et moins entrent gratuitement, et les prix des billets journaliers 2027 n'ont pas encore été trouvés.",
+      "de": "Valleyfair ist im Winter geschlossen, und der Eröffnungstermin 2027 wurde noch nicht bekannt gegeben. 2026 öffnete der Park am 10. Mai, mit einer Vorschau für Dauerkarteninhaber am 9. Mai, und der gesamte Wasserpark Superior Shores öffnete am 23. Mai; Anfang bis Mitte Mai ist für 2027 also nur eine Schätzung. Normalerweise läuft der Betrieb von Mai bis Oktober, und Thunder Canyon ist vom Memorial-Day-Wochenende bis zum Labor Day in Betrieb. Der Hero Pass 2027 kostet 85,99 Dollar und der Legend Pass 139,99 Dollar; der Legend Pass gilt in allen acht Enchanted Parks. 2026 kostete ein Good-Any-Day-Ticket online 64,99 Dollar, Kinder bis 2 Jahre sind frei, und die Tagesticketpreise für 2027 waren noch nicht zu finden.",
+      "it": "Valleyfair è chiuso per l'inverno e la data di apertura del 2027 non è ancora stata annunciata. Nel 2026 il parco ha aperto il 10 maggio, con un'anteprima per gli abbonati il 9 maggio, e il parco acquatico Superior Shores è stato aperto per intero il 23 maggio; inizio o metà maggio è quindi solo una stima per il 2027. Di solito funziona da maggio a ottobre, e Thunder Canyon è in funzione dal weekend del Memorial Day al Labor Day. L'Hero Pass 2027 costa 85,99 dollari e il Legend Pass 139,99 dollari, e il Legend Pass vale in tutti e otto i parchi Enchanted Parks. Nel 2026 un biglietto Good Any Day costava 64,99 dollari online, i bambini fino a 2 anni entrano gratis e i prezzi dei biglietti giornalieri 2027 non sono ancora stati trovati.",
+      "nl": "Valleyfair is in de winter gesloten en de openingsdatum voor 2027 is nog niet bekendgemaakt. In 2026 opende het park op 10 mei, met een preview voor abonnementhouders op 9 mei, en het hele waterpark Superior Shores opende op 23 mei; begin tot half mei is voor 2027 dus slechts een schatting. Normaal is het park van mei tot oktober open, en Thunder Canyon draait van het Memorial Day-weekend tot Labor Day. De Hero Pass 2027 kost 85,99 dollar en de Legend Pass 139,99 dollar; de Legend Pass is geldig in alle acht Enchanted Parks. In 2026 kostte een Good Any Day-ticket online 64,99 dollar, kinderen tot en met 2 jaar zijn gratis en de dagticketprijzen voor 2027 zijn nog niet gevonden.",
+      "pt": "O Valleyfair está fechado no inverno e a data de abertura de 2027 ainda não foi anunciada. Em 2026 o parque abriu a 10 de maio, com uma pré-estreia para detentores de passe a 9 de maio, e o parque aquático Superior Shores abriu por completo a 23 de maio; o início ou meados de maio é, por isso, apenas uma estimativa para 2027. Normalmente funciona de maio a outubro, e a Thunder Canyon opera do fim de semana do Memorial Day até ao Labor Day. O Hero Pass de 2027 custa 85,99 dólares e o Legend Pass 139,99 dólares, e o Legend Pass é válido nos oito parques da Enchanted Parks. Em 2026 um bilhete Good Any Day custava 64,99 dólares online, as crianças até 2 anos entram grátis e os preços dos bilhetes diários de 2027 ainda não foram encontrados.",
+      "ru": "Valleyfair закрыт на зиму, дата открытия в 2027 году пока не объявлена. В 2026 году парк открылся 10 мая, а 9 мая был предпросмотр для владельцев абонементов; полностью аквапарк Superior Shores открылся 23 мая, поэтому начало или середина мая — лишь оценка на 2027 год. Обычно парк работает с мая по октябрь, а Thunder Canyon — с выходных Дня памяти до Дня труда. Hero Pass 2027 стоит 85,99 доллара, Legend Pass — 139,99 доллара, и Legend Pass действует во всех восьми парках Enchanted Parks. В 2026 году билет Good Any Day стоил 64,99 доллара онлайн, дети до 2 лет проходят бесплатно, а цены на однодневные билеты 2027 года пока не найдены.",
+      "zh": "Valleyfair 冬季闭园，2027年的开园日期尚未公布。2026年乐园于5月10日开园，5月9日为年卡持有者预览日，Superior Shores 水上乐园于5月23日全面开放，因此2027年的5月上旬或中旬只是估计。乐园通常5月至10月运营，Thunder Canyon 从阵亡将士纪念日周末运营到劳动节。2027年 Hero 年卡售价85.99美元，Legend 年卡139.99美元，Legend 年卡在 Enchanted Parks 的全部八座乐园通用。2026年 Good Any Day 门票网购64.99美元，2岁及以下儿童免费，2027年的单日票价格尚未找到。",
+      "ar": "Valleyfair مغلق في الشتاء ولم يُعلن بعد موعد افتتاح 2027. في 2026 افتُتح المتنزه في 10 مايو مع عرض تمهيدي لحاملي الاشتراكات في 9 مايو، وافتُتح المتنزه المائي Superior Shores بالكامل في 23 مايو، لذا فإن بداية أو منتصف مايو مجرد تقدير لعام 2027. يعمل عادةً من مايو إلى أكتوبر، وتعمل Thunder Canyon من عطلة يوم الذكرى حتى عيد العمال. يكلّف Hero Pass لعام 2027 مبلغ 85.99 دولارًا وLegend Pass مبلغ 139.99 دولارًا، ويصلح Legend Pass في جميع متنزهات Enchanted Parks الثمانية. في 2026 كانت تذكرة Good Any Day بسعر 64.99 دولارًا عبر الإنترنت، والأطفال حتى عمر سنتين مجانًا، ولم تُعرف بعد أسعار تذاكر اليوم لعام 2027."
+    },
+    "ov_photos_body": {
+      "en": "Power Tower and North Star rising above the midway make the park's signature skyline, and Wild Thing's huge first drop is a great shot from the ground. The wooden lattice of Renegade and High Roller looks best in the open air, and the antique carousel and the Ferris wheel are classic photo stops. Thunder Canyon, tucked away near Excalibur, is the spot for splashy rafting shots.",
+      "es": "Power Tower y North Star elevándose sobre la avenida central forman el perfil característico del parque, y la enorme primera caída de Wild Thing es una gran foto desde el suelo. La estructura de madera de Renegade y High Roller queda mejor al aire libre, y el carrusel antiguo y la noria son paradas clásicas para fotos. Thunder Canyon, escondida cerca de Excalibur, es el lugar para fotos de rafting con salpicaduras.",
+      "fr": "Power Tower et North Star qui dominent l'allée centrale forment la silhouette emblématique du parc, et la gigantesque première chute de Wild Thing fait une superbe photo depuis le sol. La structure en bois de Renegade et de High Roller est plus belle en plein air, et le carrousel ancien et la grande roue sont des classiques pour les photos. Thunder Canyon, nichée près d'Excalibur, est l'endroit idéal pour des photos de rafting éclaboussantes.",
+      "de": "Power Tower und North Star, die über der Hauptstraße aufragen, bilden die typische Skyline des Parks, und Wild Things riesige erste Abfahrt ist vom Boden aus ein tolles Motiv. Das Holzgerüst von Renegade und High Roller kommt unter freiem Himmel am besten zur Geltung, und das antike Karussell und das Riesenrad sind klassische Fotostopps. Thunder Canyon, versteckt neben Excalibur, ist der Ort für spritzige Rafting-Fotos.",
+      "it": "Power Tower e North Star che si alzano sopra il viale centrale formano lo skyline caratteristico del parco, e l'enorme prima discesa di Wild Thing è un ottimo scatto da terra. La struttura in legno di Renegade e High Roller rende meglio all'aperto, e la giostra d'epoca e la ruota panoramica sono classiche tappe fotografiche. Thunder Canyon, nascosta vicino a Excalibur, è il posto giusto per foto di rafting con gli spruzzi.",
+      "nl": "Power Tower en North Star die boven de hoofdstraat uitsteken vormen de kenmerkende skyline van het park, en de enorme eerste afdaling van Wild Thing is vanaf de grond een prachtig plaatje. De houten constructie van Renegade en High Roller komt buiten het best tot zijn recht, en de antieke draaimolen en het reuzenrad zijn klassieke fotostops. Thunder Canyon, verstopt bij Excalibur, is de plek voor spetterende raftingfoto's.",
+      "pt": "A Power Tower e a North Star a erguerem-se sobre a avenida principal formam o perfil característico do parque, e a enorme primeira descida da Wild Thing é uma ótima fotografia a partir do chão. A estrutura de madeira da Renegade e da High Roller fica melhor ao ar livre, e o carrossel antigo e a roda-gigante são paragens clássicas para fotografias. A Thunder Canyon, escondida junto à Excalibur, é o local para fotografias de rafting com salpicos.",
+      "ru": "Power Tower и North Star, возвышающиеся над центральной аллеей, образуют фирменный силуэт парка, а огромный первый спуск Wild Thing отлично смотрится на фото с земли. Деревянная конструкция Renegade и High Roller лучше всего выглядит на открытом воздухе, а старинная карусель и колесо обозрения — классические места для фото. Thunder Canyon, спрятанный рядом с Excalibur, — место для брызгающих снимков рафтинга.",
+      "zh": "Power Tower 和 North Star 高耸在中央大道上空，构成乐园标志性的天际线，而 Wild Thing 巨大的第一个落差从地面拍摄效果极佳。Renegade 和 High Roller 的木质结构在露天下最好看，古董旋转木马和摩天轮是经典的拍照点。藏在 Excalibur 附近的 Thunder Canyon 适合拍溅起水花的激流照片。",
+      "ar": "يشكّل برجا Power Tower وNorth Star المرتفعان فوق الشارع الرئيسي أفق المتنزه المميز، والمنحدر الأول الضخم لـ Wild Thing لقطة رائعة من الأرض. تبدو بنية Renegade وHigh Roller الخشبية أجمل في الهواء الطلق، والدوّارة العتيقة وعجلة فيريس محطتا تصوير كلاسيكيتان. أما Thunder Canyon المختبئة قرب Excalibur فهي مكان مناسب للقطات الرافتينغ المتناثرة بالماء."
+    }
+  },
+  "attractions": {
+    "wild_thing": {
+      "desc": {
+        "en": "The park's tallest coaster, a steel hypercoaster from D.H. Morgan which opened in 1996. It climbs to 63 m (207 ft), drops at a 60° angle and reaches about 119 km/h. Min 122cm.",
+        "es": "La montaña rusa más alta del parque, una hipermontaña rusa de acero de D.H. Morgan inaugurada en 1996. Sube hasta 63 m (207 pies), cae con un ángulo de 60° y alcanza unos 119 km/h. Mín. 122cm.",
+        "fr": "La montagne russe la plus haute du parc, un hypercoaster en acier de D.H. Morgan ouvert en 1996. Il grimpe à 63 m (207 pieds), plonge à 60° et atteint environ 119 km/h. Min 122cm.",
+        "de": "Die höchste Achterbahn des Parks, ein Stahl-Hypercoaster von D.H. Morgan, eröffnet 1996. Sie steigt auf 63 m (207 Fuß), stürzt in einem Winkel von 60° hinab und erreicht rund 119 km/h. Min 122cm.",
+        "it": "La montagna russa più alta del parco, un hypercoaster in acciaio di D.H. Morgan aperto nel 1996. Sale fino a 63 m (207 piedi), scende con un angolo di 60° e raggiunge circa 119 km/h. Min 122cm.",
+        "nl": "De hoogste achtbaan van het park, een stalen hypercoaster van D.H. Morgan, geopend in 1996. Hij klimt naar 63 m (207 voet), duikt onder een hoek van 60° naar beneden en haalt ongeveer 119 km/u. Min 122cm.",
+        "pt": "A montanha-russa mais alta do parque, uma hipermontanha-russa de aço da D.H. Morgan, inaugurada em 1996. Sobe a 63 m (207 pés), desce com um ângulo de 60° e atinge cerca de 119 km/h. Mín. 122cm.",
+        "ru": "Самые высокие американские горки парка — стальной гиперкоастер D.H. Morgan, открытый в 1996 году. Он поднимается на 63 м (207 футов), падает под углом 60° и развивает около 119 км/ч. Рост от 122 см.",
+        "zh": "乐园最高的过山车，由 D.H. Morgan 制造的钢制超级过山车，1996年开放。它爬升到63米（207英尺），以60°角俯冲，时速约119公里。 最低身高122厘米。",
+        "ar": "أعلى قطار أفعواني في المتنزه، وهو قطار فائق من الفولاذ من D.H. Morgan افتُتح عام 1996. يصعد إلى 63 م (207 أقدام) وينحدر بزاوية 60° ويبلغ نحو 119 كم/س. الحد الأدنى 122 سم."
+      }
+    },
+    "steel_venom": {
+      "desc": {
+        "en": "An Intamin Impulse coaster which opened on 17 May 2003. Riders are launched up a 56 m (185 ft) tower, twist through 360° at the top and fall back down, reaching about 109 km/h. Maximum rider height 198 cm. Min 132cm.",
+        "es": "Una montaña rusa Impulse de Intamin inaugurada el 17 de mayo de 2003. Los pasajeros son lanzados por una torre de 56 m (185 pies), giran 360° en lo alto y vuelven a caer, alcanzando unos 109 km/h. Altura máxima 198 cm. Mín. 132cm.",
+        "fr": "Un coaster Impulse d'Intamin ouvert le 17 mai 2003. Les passagers sont propulsés le long d'une tour de 56 m (185 pieds), effectuent une torsion de 360° au sommet et retombent, atteignant environ 109 km/h. Taille maximale 198 cm. Min 132cm.",
+        "de": "Ein Intamin-Impulse-Coaster, eröffnet am 17. Mai 2003. Die Fahrgäste werden einen 56 m (185 Fuß) hohen Turm hinaufkatapultiert, drehen sich oben um 360° und fallen wieder hinab, mit rund 109 km/h. Maximale Körpergröße 198 cm. Min 132cm.",
+        "it": "Una montagna russa Impulse di Intamin aperta il 17 maggio 2003. I passeggeri vengono lanciati lungo una torre di 56 m (185 piedi), compiono una torsione di 360° in cima e ricadono, raggiungendo circa 109 km/h. Altezza massima 198 cm. Min 132cm.",
+        "nl": "Een Intamin Impulse-achtbaan, geopend op 17 mei 2003. Passagiers worden een toren van 56 m (185 voet) opgelanceerd, draaien bovenin 360° en vallen weer terug, met ongeveer 109 km/u. Maximale lengte 198 cm. Min 132cm.",
+        "pt": "Uma montanha-russa Impulse da Intamin inaugurada a 17 de maio de 2003. Os passageiros são lançados por uma torre de 56 m (185 pés), rodam 360° no topo e voltam a cair, atingindo cerca de 109 km/h. Altura máxima 198 cm. Mín. 132cm.",
+        "ru": "Американские горки Intamin Impulse, открытые 17 мая 2003 года. Гостей запускают вверх по башне высотой 56 м (185 футов), в верхней точке они совершают поворот на 360° и падают обратно, развивая около 109 км/ч. Максимальный рост 198 см. Рост от 132 см.",
+        "zh": "Intamin 的 Impulse 过山车，2003年5月17日开放。乘客被弹射到56米（185英尺）高的塔顶，在顶端扭转360°后再落回，时速约109公里。最高身高198厘米。 最低身高132厘米。",
+        "ar": "قطار أفعواني Impulse من Intamin افتُتح في 17 مايو 2003. يُقذف الركاب على برج بارتفاع 56 م (185 قدمًا) ويلتفون 360° في القمة ثم يسقطون مجددًا، ويبلغون نحو 109 كم/س. الحد الأقصى للطول 198 سم. الحد الأدنى 132 سم."
+      }
+    },
+    "renegade": {
+      "desc": {
+        "en": "A wooden coaster from Great Coasters International, which opened in 2007 and won Best New Ride at the Golden Ticket Awards that year. It is about 33 m tall, reaches about 83 km/h and twists over 949 m of track in a ride of roughly two minutes. Min 122cm.",
+        "es": "Una montaña rusa de madera de Great Coasters International, inaugurada en 2007 y ganadora de la Mejor Nueva Atracción en los Golden Ticket Awards de ese año. Mide unos 33 m, alcanza unos 83 km/h y serpentea por 949 m de vía en un viaje de unos dos minutos. Mín. 122cm.",
+        "fr": "Une montagne russe en bois de Great Coasters International, ouverte en 2007 et lauréate du prix de la meilleure nouvelle attraction aux Golden Ticket Awards cette année-là. Elle mesure environ 33 m, atteint près de 83 km/h et serpente sur 949 m de voie pendant environ deux minutes. Min 122cm.",
+        "de": "Eine Holzachterbahn von Great Coasters International, eröffnet 2007 und im selben Jahr bei den Golden Ticket Awards als beste Neuheit ausgezeichnet. Sie ist etwa 33 m hoch, erreicht rund 83 km/h und windet sich über 949 m Strecke in einer Fahrt von etwa zwei Minuten. Min 122cm.",
+        "it": "Una montagna russa in legno di Great Coasters International, aperta nel 2007 e vincitrice del premio come miglior nuova attrazione ai Golden Ticket Awards di quell'anno. È alta circa 33 m, raggiunge circa 83 km/h e si snoda per 949 m di binario in un giro di circa due minuti. Min 122cm.",
+        "nl": "Een houten achtbaan van Great Coasters International, geopend in 2007 en dat jaar bekroond als beste nieuwe attractie bij de Golden Ticket Awards. Hij is ongeveer 33 m hoog, haalt ongeveer 83 km/u en slingert over 949 m baan in een rit van ongeveer twee minuten. Min 122cm.",
+        "pt": "Uma montanha-russa de madeira da Great Coasters International, inaugurada em 2007 e vencedora de Melhor Nova Atração nos Golden Ticket Awards desse ano. Tem cerca de 33 m, atinge cerca de 83 km/h e serpenteia por 949 m de via num passeio de cerca de dois minutos. Mín. 122cm.",
+        "ru": "Деревянные американские горки Great Coasters International, открытые в 2007 году и получившие в том же году награду за лучший новый аттракцион на Golden Ticket Awards. Высота — около 33 м, скорость — около 83 км/ч, трасса длиной 949 м вьётся примерно две минуты. Рост от 122 см.",
+        "zh": "Great Coasters International 制造的木质过山车，2007年开放，并在当年的 Golden Ticket 奖中获评最佳新项目。高约33米，时速约83公里，949米长的轨道蜿蜒曲折，行程约两分钟。 最低身高122厘米。",
+        "ar": "قطار أفعواني خشبي من Great Coasters International، افتُتح عام 2007 وفاز بجائزة أفضل لعبة جديدة في Golden Ticket Awards في العام نفسه. يبلغ ارتفاعه نحو 33 م وسرعته نحو 83 كم/س ويلتف على مسار طوله 949 م في رحلة تستغرق نحو دقيقتين. الحد الأدنى 122 سم."
+      }
+    },
+    "high_roller": {
+      "desc": {
+        "en": "A classic wooden out-and-back coaster that has been running since the park opened in 1976, and is still the park's oldest coaster. It is about 21 m tall and reaches about 80 km/h over 909 m of track, with new trains since 2016. Min 122cm.",
+        "es": "Una clásica montaña rusa de madera de ida y vuelta que funciona desde que el parque abrió en 1976 y sigue siendo la más antigua del parque. Mide unos 21 m y alcanza unos 80 km/h en 909 m de vía, con trenes nuevos desde 2016. Mín. 122cm.",
+        "fr": "Une montagne russe en bois classique en aller-retour qui fonctionne depuis l'ouverture du parc en 1976 et reste la plus ancienne du parc. Elle mesure environ 21 m et atteint environ 80 km/h sur 909 m de voie, avec de nouveaux trains depuis 2016. Min 122cm.",
+        "de": "Eine klassische hölzerne Out-and-Back-Achterbahn, die seit der Parkeröffnung 1976 läuft und noch immer die älteste Bahn des Parks ist. Sie ist etwa 21 m hoch und erreicht rund 80 km/h auf 909 m Strecke, mit neuen Zügen seit 2016. Min 122cm.",
+        "it": "Una classica montagna russa in legno andata e ritorno in funzione dall'apertura del parco nel 1976 e ancora la più vecchia del parco. È alta circa 21 m e raggiunge circa 80 km/h su 909 m di binario, con treni nuovi dal 2016. Min 122cm.",
+        "nl": "Een klassieke houten out-and-back-achtbaan die draait sinds de opening van het park in 1976 en nog steeds de oudste achtbaan van het park is. Hij is ongeveer 21 m hoog en haalt ongeveer 80 km/u over 909 m baan, met nieuwe treinen sinds 2016. Min 122cm.",
+        "pt": "Uma clássica montanha-russa de madeira de ida e volta que funciona desde a abertura do parque em 1976 e continua a ser a mais antiga do parque. Tem cerca de 21 m e atinge cerca de 80 km/h em 909 m de via, com comboios novos desde 2016. Mín. 122cm.",
+        "ru": "Классические деревянные горки «туда и обратно», работающие с момента открытия парка в 1976 году и до сих пор самые старые в парке. Высота — около 21 м, скорость — около 80 км/ч, длина трассы — 909 м; новые поезда — с 2016 года. Рост от 122 см.",
+        "zh": "经典的木质往返式过山车，自1976年乐园开放以来一直运行，至今仍是乐园最古老的过山车。高约21米，时速约80公里，轨道长909米，2016年起换用新列车。 最低身高122厘米。",
+        "ar": "قطار أفعواني خشبي كلاسيكي ذهابًا وإيابًا يعمل منذ افتتاح المتنزه عام 1976 ولا يزال أقدم قطار فيه. يبلغ ارتفاعه نحو 21 م وسرعته نحو 80 كم/س على مسار طوله 909 م، وفيه قطارات جديدة منذ 2016. الحد الأدنى 122 سم."
+      }
+    },
+    "corkscrew": {
+      "desc": {
+        "en": "A classic Arrow Dynamics looping coaster which opened in 1980 and is nearly identical to its sister Corkscrew at Cedar Point. It has a vertical loop and two corkscrews, reaches about 80 km/h and is the park's only coaster with inversions. Min 122cm.",
+        "es": "Una clásica montaña rusa con loopings de Arrow Dynamics, inaugurada en 1980 y casi idéntica a su hermana Corkscrew de Cedar Point. Tiene un looping vertical y dos tirabuzones, alcanza unos 80 km/h y es la única del parque con inversiones. Mín. 122cm.",
+        "fr": "Un coaster à loopings classique d'Arrow Dynamics, ouvert en 1980 et presque identique à son jumeau Corkscrew de Cedar Point. Il a une boucle verticale et deux tire-bouchons, atteint environ 80 km/h et c'est la seule montagne russe du parc avec des inversions. Min 122cm.",
+        "de": "Ein klassischer Looping-Coaster von Arrow Dynamics, eröffnet 1980 und fast identisch mit seiner Schwesterbahn Corkscrew im Cedar Point. Er hat einen senkrechten Looping und zwei Korkenzieher, erreicht rund 80 km/h und ist die einzige Achterbahn des Parks mit Inversionen. Min 122cm.",
+        "it": "Una classica montagna russa con giri della morte di Arrow Dynamics, aperta nel 1980 e quasi identica alla sorella Corkscrew di Cedar Point. Ha un loop verticale e due cavatappi, raggiunge circa 80 km/h ed è l'unica del parco con inversioni. Min 122cm.",
+        "nl": "Een klassieke looping-achtbaan van Arrow Dynamics, geopend in 1980 en bijna identiek aan zijn zus Corkscrew in Cedar Point. Hij heeft een verticale looping en twee kurkentrekkers, haalt ongeveer 80 km/u en is de enige achtbaan in het park met inversies. Min 122cm.",
+        "pt": "Uma clássica montanha-russa com loopings da Arrow Dynamics, inaugurada em 1980 e quase idêntica à sua irmã Corkscrew do Cedar Point. Tem um looping vertical e dois saca-rolhas, atinge cerca de 80 km/h e é a única do parque com inversões. Mín. 122cm.",
+        "ru": "Классические американские горки Arrow Dynamics с петлями, открытые в 1980 году и почти идентичные своим «сёстрам» Corkscrew в Cedar Point. Вертикальная петля и два штопора, скорость около 80 км/ч; это единственные горки парка с инверсиями. Рост от 122 см.",
+        "zh": "Arrow Dynamics 的经典环形过山车，1980年开放，与雪松角的姐妹项目 Corkscrew 几乎一样。它有一个垂直回环和两个螺旋，时速约80公里，是乐园里唯一带倒转的过山车。 最低身高122厘米。",
+        "ar": "قطار أفعواني كلاسيكي بحلقات من Arrow Dynamics، افتُتح عام 1980 ويكاد يطابق شقيقه Corkscrew في Cedar Point. فيه حلقة عمودية ولولبان ويبلغ نحو 80 كم/س، وهو القطار الوحيد في المتنزه الذي يحتوي على انقلابات. الحد الأدنى 122 سم."
+      }
+    },
+    "excalibur": {
+      "desc": {
+        "en": "An Arrow Dynamics mine-train coaster with a wooden structure, which opened in 1989. It has a steep first drop of about 32 m, a winding figure-eight layout and reaches about 88 km/h over 736 m of track. Min 122cm.",
+        "es": "Una montaña rusa de tren minero de Arrow Dynamics con estructura de madera, inaugurada en 1989. Tiene una primera caída empinada de unos 32 m, un recorrido sinuoso en forma de ocho y alcanza unos 88 km/h en 736 m de vía. Mín. 122cm.",
+        "fr": "Un coaster de type train de mine d'Arrow Dynamics à structure en bois, ouvert en 1989. Il a une première chute abrupte d'environ 32 m, un parcours sinueux en huit et atteint environ 88 km/h sur 736 m de voie. Min 122cm.",
+        "de": "Ein Minenzug-Coaster von Arrow Dynamics mit Holzkonstruktion, eröffnet 1989. Er hat eine steile erste Abfahrt von rund 32 m, eine kurvenreiche Achterführung und erreicht rund 88 km/h auf 736 m Strecke. Min 122cm.",
+        "it": "Una montagna russa a treno minerario di Arrow Dynamics con struttura in legno, aperta nel 1989. Ha una ripida prima discesa di circa 32 m, un percorso sinuoso a otto e raggiunge circa 88 km/h su 736 m di binario. Min 122cm.",
+        "nl": "Een mijntreinachtbaan van Arrow Dynamics met een houten constructie, geopend in 1989. Hij heeft een steile eerste afdaling van ongeveer 32 m, een kronkelend achtvormig parcours en haalt ongeveer 88 km/u over 736 m baan. Min 122cm.",
+        "pt": "Uma montanha-russa de comboio mineiro da Arrow Dynamics com estrutura de madeira, inaugurada em 1989. Tem uma primeira descida íngreme de cerca de 32 m, um percurso sinuoso em oito e atinge cerca de 88 km/h em 736 m de via. Mín. 122cm.",
+        "ru": "Американские горки-«шахтёрский поезд» Arrow Dynamics с деревянной конструкцией, открытые в 1989 году. Крутой первый спуск — около 32 м, извилистая трасса в виде восьмёрки, скорость около 88 км/ч, длина трассы — 736 м. Рост от 122 см.",
+        "zh": "Arrow Dynamics 的矿车式过山车，木质结构，1989年开放。第一个落差陡峭，约32米，轨道呈蜿蜒的8字形，时速约88公里，全长736米。 最低身高122厘米。",
+        "ar": "قطار أفعواني من نوع قطار المناجم من Arrow Dynamics ببنية خشبية، افتُتح عام 1989. له منحدر أول شديد بنحو 32 م ومسار متعرج على شكل ثمانية ويبلغ نحو 88 كم/س على مسار طوله 736 م. الحد الأدنى 122 سم."
+      }
+    },
+    "mad_mouse": {
+      "desc": {
+        "en": "An Arrow Dynamics wild mouse coaster which opened in 1999. Small cars snap around sharp hairpin turns and drop unexpectedly, so it feels fast even at about 48 km/h. Riders from 107 cm can ride with an adult, and from 122 cm alone. Min 107cm.",
+        "es": "Una montaña rusa tipo ratón loco de Arrow Dynamics, inaugurada en 1999. Los pequeños coches giran en curvas cerradas de horquilla y caen sin avisar, por lo que se siente rápida incluso a unos 48 km/h. Pueden subir desde 107 cm acompañados de un adulto y desde 122 cm solos. Mín. 107cm.",
+        "fr": "Une montagne russe de type wild mouse d'Arrow Dynamics, ouverte en 1999. Les petites voitures prennent des virages en épingle serrés et chutent sans prévenir, si bien qu'elle paraît rapide même à environ 48 km/h. Dès 107 cm avec un adulte, et dès 122 cm seul. Min 107cm.",
+        "de": "Eine Wild-Mouse-Achterbahn von Arrow Dynamics, eröffnet 1999. Die kleinen Wagen schnellen durch enge Haarnadelkurven und fallen unerwartet ab, sodass sie sich schon bei rund 48 km/h schnell anfühlt. Ab 107 cm in Begleitung eines Erwachsenen, ab 122 cm allein. Min 107cm.",
+        "it": "Una montagna russa wild mouse di Arrow Dynamics, aperta nel 1999. Le piccole vetture affrontano strette curve a gomito e scendono all'improvviso, così sembra veloce anche a circa 48 km/h. Dai 107 cm con un adulto e dai 122 cm da soli. Min 107cm.",
+        "nl": "Een wild mouse-achtbaan van Arrow Dynamics, geopend in 1999. De kleine wagens razen door scherpe haarspeldbochten en vallen onverwacht omlaag, waardoor hij zelfs bij ongeveer 48 km/u snel aanvoelt. Vanaf 107 cm met een volwassene, vanaf 122 cm alleen. Min 107cm.",
+        "pt": "Uma montanha-russa wild mouse da Arrow Dynamics, inaugurada em 1999. Os pequenos carros contornam curvas apertadas em gancho e descem de repente, por isso parece rápida mesmo a cerca de 48 km/h. A partir de 107 cm com um adulto e a partir de 122 cm sozinho. Mín. 107cm.",
+        "ru": "Американские горки «дикая мышь» Arrow Dynamics, открытые в 1999 году. Небольшие вагончики резко входят в крутые шпильки и неожиданно падают, поэтому ощущается быстрой даже при скорости около 48 км/ч. С 107 см — в сопровождении взрослого, с 122 см — самостоятельно. Рост от 107 см.",
+        "zh": "Arrow Dynamics 的疯狂老鼠过山车，1999年开放。小车厢在急转的发夹弯中飞驰并突然下落，即使时速只有约48公里，也感觉很快。身高107厘米以上可由成人陪同乘坐，122厘米以上可独自乘坐。 最低身高107厘米。",
+        "ar": "قطار أفعواني من نوع الفأر المجنون من Arrow Dynamics، افتُتح عام 1999. تنعطف العربات الصغيرة في منعطفات حادة وتسقط بشكل مفاجئ، فتبدو سريعة حتى عند نحو 48 كم/س. من 107 سم مع شخص بالغ، ومن 122 سم بمفرده. الحد الأدنى 107 سم."
+      }
+    },
+    "power_tower": {
+      "desc": {
+        "en": "An S&S Space Shot and Turbo Drop tower which opened in 2000 and is the park's tallest ride at 84 m (275 ft). The blast-up and free-fall towers were kept to this height because of the nearby Flying Cloud Airport. Min 122cm.",
+        "es": "Una torre Space Shot y Turbo Drop de S&S inaugurada en 2000, la atracción más alta del parque con 84 m (275 pies). Las torres de lanzamiento y de caída libre se limitaron a esta altura por la cercanía del aeropuerto Flying Cloud. Mín. 122cm.",
+        "fr": "Une tour Space Shot et Turbo Drop de S&S ouverte en 2000, l'attraction la plus haute du parc avec 84 m (275 pieds). Les tours de propulsion et de chute libre ont été limitées à cette hauteur à cause de l'aéroport voisin de Flying Cloud. Min 122cm.",
+        "de": "Ein S&S-Turm mit Space Shot und Turbo Drop, eröffnet 2000 und mit 84 m (275 Fuß) die höchste Attraktion des Parks. Die Katapult- und Freifalltürme wurden wegen des nahen Flugplatzes Flying Cloud auf diese Höhe begrenzt. Min 122cm.",
+        "it": "Una torre Space Shot e Turbo Drop di S&S aperta nel 2000, l'attrazione più alta del parco con 84 m (275 piedi). Le torri di lancio e di caduta libera sono state limitate a questa altezza a causa del vicino aeroporto Flying Cloud. Min 122cm.",
+        "nl": "Een S&S-toren met Space Shot en Turbo Drop, geopend in 2000 en met 84 m (275 voet) de hoogste attractie van het park. De lanceer- en valtorens zijn tot deze hoogte beperkt vanwege het nabijgelegen vliegveld Flying Cloud. Min 122cm.",
+        "pt": "Uma torre Space Shot e Turbo Drop da S&S inaugurada em 2000, a atração mais alta do parque com 84 m (275 pés). As torres de lançamento e de queda livre foram limitadas a esta altura devido ao aeroporto Flying Cloud, que fica perto. Mín. 122cm.",
+        "ru": "Башня Space Shot и Turbo Drop от S&S, открытая в 2000 году; с высотой 84 м (275 футов) это самый высокий аттракцион парка. Башни для выстрела вверх и свободного падения ограничили этой высотой из-за близкого аэропорта Flying Cloud. Рост от 122 см.",
+        "zh": "S&S 的太空射击塔和涡轮跳楼机，2000年开放，高84米（275英尺），是乐园最高的项目。由于附近的 Flying Cloud 机场，弹射塔和自由落体塔的高度被限制在这个数值。 最低身高122厘米。",
+        "ar": "برج Space Shot وTurbo Drop من S&S افتُتح عام 2000 وهو أعلى لعبة في المتنزه بارتفاع 84 م (275 قدمًا). وقد قُيّد ارتفاع برجي الإطلاق والسقوط الحر بهذا الحد بسبب قرب مطار Flying Cloud. الحد الأدنى 122 سم."
+      }
+    },
+    "xtreme_swing": {
+      "desc": {
+        "en": "An S&S Screamin' Swing which opened in 2006 and is one of the tallest of its kind in the world. Giant arms swing riders back and forth up to about 38 m (125 ft) above the ground at more than 95 km/h. Min 122cm.",
+        "es": "Un Screamin' Swing de S&S inaugurado en 2006, uno de los más altos de su tipo en el mundo. Unos brazos gigantes balancean a los pasajeros de un lado a otro hasta unos 38 m (125 pies) del suelo a más de 95 km/h. Mín. 122cm.",
+        "fr": "Un Screamin' Swing de S&S ouvert en 2006, l'un des plus hauts de son genre au monde. De gigantesques bras balancent les passagers d'avant en arrière jusqu'à environ 38 m (125 pieds) du sol à plus de 95 km/h. Min 122cm.",
+        "de": "Ein S&S Screamin' Swing, eröffnet 2006 und einer der höchsten seiner Art weltweit. Riesige Arme schwingen die Fahrgäste mit über 95 km/h bis in etwa 38 m (125 Fuß) Höhe hin und her. Min 122cm.",
+        "it": "Uno Screamin' Swing di S&S aperto nel 2006, uno dei più alti del suo genere al mondo. Bracci giganti fanno oscillare i passeggeri avanti e indietro fino a circa 38 m (125 piedi) da terra a oltre 95 km/h. Min 122cm.",
+        "nl": "Een S&S Screamin' Swing, geopend in 2006 en een van de hoogste van zijn soort ter wereld. Gigantische armen zwaaien passagiers met meer dan 95 km/u heen en weer tot ongeveer 38 m (125 voet) boven de grond. Min 122cm.",
+        "pt": "Um Screamin' Swing da S&S inaugurado em 2006, um dos mais altos do seu género no mundo. Braços gigantes balançam os passageiros para a frente e para trás até cerca de 38 m (125 pés) do chão a mais de 95 km/h. Mín. 122cm.",
+        "ru": "Screamin' Swing от S&S, открытый в 2006 году и один из самых высоких в мире среди аттракционов такого типа. Гигантские рычаги раскачивают гостей до высоты около 38 м (125 футов) со скоростью более 95 км/ч. Рост от 122 см.",
+        "zh": "S&S 的 Screamin' Swing 摆锤，2006年开放，是世界上同类项目中最高的之一。巨大的摆臂载着乘客前后摆动，最高离地约38米（125英尺），时速超过95公里。 最低身高122厘米。",
+        "ar": "أرجوحة Screamin' Swing من S&S افتُتحت عام 2006 وهي من أعلى ألعاب هذا النوع في العالم. تُمايل ذراع عملاقة الركاب ذهابًا وإيابًا حتى نحو 38 م (125 قدمًا) عن الأرض بسرعة تزيد على 95 كم/س. الحد الأدنى 122 سم."
+      }
+    },
+    "north_star": {
+      "desc": {
+        "en": "A Funtime Star Flyer swing tower which opened in 2017, replacing the park's old Enterprise. Riders in chair swings spin around a 70 m (230 ft) tower at about 64 km/h, more than 20 stories above the ground. Min 112cm.",
+        "es": "Una torre de columpios Star Flyer de Funtime inaugurada en 2017, que sustituyó al antiguo Enterprise del parque. Los pasajeros, en columpios con asiento, giran alrededor de una torre de 70 m (230 pies) a unos 64 km/h, a más de 20 pisos de altura. Mín. 112cm.",
+        "fr": "Une tour-balançoire Star Flyer de Funtime ouverte en 2017, qui a remplacé l'ancien Enterprise du parc. Les passagers, assis dans des balançoires, tournent autour d'une tour de 70 m (230 pieds) à environ 64 km/h, à plus de 20 étages du sol. Min 112cm.",
+        "de": "Ein Funtime-Star-Flyer-Turmkarussell, eröffnet 2017 als Ersatz für das frühere Enterprise des Parks. Die Fahrgäste in Kettensitzen drehen sich mit rund 64 km/h um einen 70 m (230 Fuß) hohen Turm, mehr als 20 Stockwerke über dem Boden. Min 112cm.",
+        "it": "Una torre con altalene Star Flyer di Funtime aperta nel 2017, al posto del vecchio Enterprise del parco. I passeggeri, seduti su altalene a seggiolino, ruotano attorno a una torre di 70 m (230 piedi) a circa 64 km/h, a oltre 20 piani da terra. Min 112cm.",
+        "nl": "Een Funtime Star Flyer-zweeftoren, geopend in 2017 ter vervanging van de oude Enterprise van het park. Passagiers in kettingstoeltjes draaien met ongeveer 64 km/u rond een toren van 70 m (230 voet), meer dan 20 verdiepingen boven de grond. Min 112cm.",
+        "pt": "Uma torre-baloiço Star Flyer da Funtime inaugurada em 2017, que substituiu o antigo Enterprise do parque. Os passageiros, em baloiços de cadeira, giram à volta de uma torre de 70 m (230 pés) a cerca de 64 km/h, a mais de 20 andares do chão. Mín. 112cm.",
+        "ru": "Башня-карусель Star Flyer от Funtime, открытая в 2017 году вместо старого аттракциона Enterprise. Гости в креслах на цепях кружатся вокруг башни высотой 70 м (230 футов) со скоростью около 64 км/ч на высоте более 20 этажей. Рост от 112 см.",
+        "zh": "Funtime 的 Star Flyer 摆荡塔，2017年开放，取代了乐园原来的 Enterprise。乘客坐在链条座椅上，以约64公里的时速绕着70米（230英尺）高的塔旋转，离地超过20层楼。 最低身高112厘米。",
+        "ar": "برج أرجوحة Star Flyer من Funtime افتُتح عام 2017 ليحلّ محل لعبة Enterprise القديمة في المتنزه. يدور الركاب في مقاعد معلّقة بالسلاسل حول برج بارتفاع 70 م (230 قدمًا) بسرعة نحو 64 كم/س، على ارتفاع يتجاوز 20 طابقًا. الحد الأدنى 112 سم."
+      }
+    },
+    "thunder_canyon": {
+      "desc": {
+        "en": "A river-rapids ride from 1987 in which riders sit in a large family-size raft and float down the canyon past rocks, rapids and waterfalls, with guests along the course firing water soakers. Expect to get drenched. It is at the back of the park next to Excalibur and normally runs from Memorial Day weekend to Labor Day. Closed for the winter: this water ride reopens with the 2027 season. The opening date has not been announced yet. Min 117cm.",
+        "es": "Una atracción de rápidos de 1987 en la que los pasajeros se sientan en una gran balsa familiar y descienden por el cañón entre rocas, rápidos y cascadas, mientras los visitantes del recorrido disparan pistolas de agua. Prepárate para acabar empapado. Está al fondo del parque, junto a Excalibur, y normalmente funciona desde el fin de semana del Memorial Day hasta el Labor Day. Cerrada por invierno: esta atracción acuática reabre con la temporada 2027. Todavía no se ha anunciado la fecha de apertura. Mín. 117cm.",
+        "fr": "Une attraction de rapides de 1987 où les passagers s'installent dans un grand radeau familial et descendent le canyon entre rochers, rapides et cascades, tandis que des visiteurs le long du parcours tirent avec des pistolets à eau. Attendez-vous à être trempé. Elle se trouve au fond du parc, à côté d'Excalibur, et fonctionne normalement du week-end du Memorial Day au Labor Day. Fermée pour l'hiver : cette attraction aquatique rouvrira avec la saison 2027. La date d'ouverture n'a pas encore été annoncée. Min 117cm.",
+        "de": "Eine Wildwasserbahn von 1987, bei der die Fahrgäste in einem großen Familienboot durch den Canyon an Felsen, Stromschnellen und Wasserfällen vorbeitreiben, während Gäste entlang der Strecke mit Wasserpistolen schießen. Man wird garantiert nass. Sie liegt im hinteren Parkteil neben Excalibur und ist normalerweise vom Memorial-Day-Wochenende bis zum Labor Day in Betrieb. Im Winter geschlossen: Diese Wasserattraktion öffnet mit der Saison 2027 wieder. Der Eröffnungstermin ist noch nicht bekannt. Min 117cm.",
+        "it": "Un'attrazione di rapide del 1987 in cui i passeggeri salgono su un grande gommone familiare e scendono lungo il canyon tra rocce, rapide e cascate, mentre i visitatori lungo il percorso sparano con pistole ad acqua. Preparatevi a bagnarvi. Si trova in fondo al parco, accanto a Excalibur, e di solito funziona dal weekend del Memorial Day al Labor Day. Chiusa per l'inverno: questa attrazione acquatica riaprirà con la stagione 2027. La data di apertura non è ancora stata annunciata. Min 117cm.",
+        "nl": "Een wildwaterbaan uit 1987 waarin passagiers in een grote gezinsboot door de canyon drijven, langs rotsen, stroomversnellingen en watervallen, terwijl gasten langs het parcours met waterpistolen schieten. Je wordt gegarandeerd nat. Hij ligt achter in het park naast Excalibur en draait normaal van het Memorial Day-weekend tot Labor Day. In de winter gesloten: deze wateratractie opent weer met het seizoen 2027. De openingsdatum is nog niet bekendgemaakt. Min 117cm.",
+        "pt": "Uma atração de rápidos de 1987 em que os passageiros se sentam num grande barco familiar e descem o desfiladeiro entre rochas, rápidos e cascatas, enquanto visitantes ao longo do percurso disparam pistolas de água. Prepare-se para ficar encharcado. Fica ao fundo do parque, junto ao Excalibur, e normalmente funciona do fim de semana do Memorial Day até ao Labor Day. Fechada no inverno: esta atração aquática reabre com a temporada de 2027. A data de abertura ainda não foi anunciada. Mín. 117cm.",
+        "ru": "Аттракцион с речными порогами 1987 года: гости садятся в большой семейный плот и спускаются по каньону мимо скал, порогов и водопадов, а зрители вдоль трассы стреляют из водяных пистолетов. Вымокнуть гарантировано. Он находится в глубине парка рядом с Excalibur и обычно работает с выходных Дня памяти до Дня труда. Закрыт на зиму: этот водный аттракцион снова откроется с началом сезона 2027 года. Дата открытия пока не объявлена. Рост от 117 см.",
+        "zh": "1987年开放的激流勇进项目，乘客坐在大型家庭木筏里漂流过峡谷，经过岩石、急流和瀑布，沿途的游客还会用水枪“偷袭”。保证会被淋透。它位于乐园深处，紧邻 Excalibur，通常从阵亡将士纪念日周末运营到劳动节。冬季关闭：这个水上项目将随2027年开园季重新开放，开放日期尚未公布。 最低身高117厘米。",
+        "ar": "لعبة مجاري مائية تعود إلى عام 1987، يجلس فيها الركاب على طوف عائلي كبير وينسابون في الوادي بين الصخور والمنحدرات المائية والشلالات، بينما يطلق الزوار على طول المسار مسدسات المياه. توقّع أن تبتل تمامًا. تقع في عمق المتنزه بجوار Excalibur وتعمل عادةً من عطلة يوم الذكرى حتى عيد العمال. مغلقة في الشتاء: تعود هذه اللعبة المائية مع موسم 2027. لم يُعلن موعد الافتتاح بعد. الحد الأدنى 117 سم."
+      }
+    },
+    "monster": {
+      "desc": {
+        "en": "A classic Eyerly Monster ride which has been spinning riders since 1977, one of the park's earliest thrill rides. Min 117cm.",
+        "es": "Una clásica atracción Monster de Eyerly que hace girar a sus pasajeros desde 1977, una de las primeras atracciones de emoción del parque. Mín. 117cm.",
+        "fr": "Une attraction Monster d'Eyerly classique qui fait tourner ses passagers depuis 1977, l'un des premiers manèges à sensations du parc. Min 117cm.",
+        "de": "Ein klassisches Eyerly-Monster-Fahrgeschäft, das seit 1977 Fahrgäste herumwirbelt und eine der ersten Thrill-Attraktionen des Parks ist. Min 117cm.",
+        "it": "Una classica attrazione Monster di Eyerly che fa girare i passeggeri dal 1977, una delle prime attrazioni adrenaliniche del parco. Min 117cm.",
+        "nl": "Een klassieke Eyerly Monster-attractie die passagiers al sinds 1977 rondslingert, een van de eerste thrillrides van het park. Min 117cm.",
+        "pt": "Uma clássica atração Monster da Eyerly que faz girar os passageiros desde 1977, uma das primeiras atrações de emoção do parque. Mín. 117cm.",
+        "ru": "Классический аттракцион Eyerly Monster, который кружит гостей с 1977 года — один из первых экстремальных аттракционов парка. Рост от 117 см.",
+        "zh": "经典的 Eyerly 怪兽旋转游乐设施，自1977年起就让乘客旋转翻腾，是乐园最早的刺激项目之一。 最低身高117厘米。",
+        "ar": "لعبة Monster الكلاسيكية من Eyerly التي تدوّر الركاب منذ عام 1977، وهي من أوائل ألعاب الإثارة في المتنزه. الحد الأدنى 117 سم."
+      }
+    },
+    "supercat": {
+      "desc": {
+        "en": "A classic ride built by Ramagosa and one of the attractions that opened with the park in 1976. Min 132cm.",
+        "es": "Una atracción clásica construida por Ramagosa y una de las que abrieron junto con el parque en 1976. Mín. 132cm.",
+        "fr": "Une attraction classique construite par Ramagosa, l'une de celles qui ont ouvert avec le parc en 1976. Min 132cm.",
+        "de": "Eine klassische Attraktion von Ramagosa und eine der Attraktionen, die 1976 mit dem Park eröffneten. Min 132cm.",
+        "it": "Un'attrazione classica costruita da Ramagosa e una di quelle aperte insieme al parco nel 1976. Min 132cm.",
+        "nl": "Een klassieke attractie gebouwd door Ramagosa en een van de attracties die in 1976 met het park openden. Min 132cm.",
+        "pt": "Uma atração clássica construída pela Ramagosa e uma das que abriram com o parque em 1976. Mín. 132cm.",
+        "ru": "Классический аттракцион производства Ramagosa, один из тех, что открылись вместе с парком в 1976 году. Рост от 132 см.",
+        "zh": "Ramagosa 制造的经典项目，是1976年乐园开园时就有的游乐设施之一。 最低身高132厘米。",
+        "ar": "لعبة كلاسيكية من صنع Ramagosa وإحدى الألعاب التي افتُتحت مع المتنزه عام 1976. الحد الأدنى 132 سم."
+      }
+    },
+    "ferris_wheel": {
+      "desc": {
+        "en": "A classic Chance Rides Ferris wheel, about 26 m (85 ft) tall, which gives a view over the park and its coasters. It has been part of the park since its early years in the 1970s. Min 122cm.",
+        "es": "Una clásica noria de Chance Rides de unos 26 m (85 pies) de altura que ofrece vistas del parque y de sus montañas rusas. Forma parte del parque desde sus primeros años en la década de 1970. Mín. 122cm.",
+        "fr": "Une grande roue classique de Chance Rides d'environ 26 m (85 pieds) de haut, qui offre une vue sur le parc et ses montagnes russes. Elle fait partie du parc depuis ses débuts dans les années 1970. Min 122cm.",
+        "de": "Ein klassisches Riesenrad von Chance Rides, etwa 26 m (85 Fuß) hoch, mit Blick über den Park und seine Achterbahnen. Es gehört seit den frühen Jahren in den 1970ern zum Park. Min 122cm.",
+        "it": "Una classica ruota panoramica di Chance Rides, alta circa 26 m (85 piedi), che offre una vista sul parco e sulle sue montagne russe. Fa parte del parco fin dai primi anni negli anni Settanta. Min 122cm.",
+        "nl": "Een klassiek reuzenrad van Chance Rides, ongeveer 26 m (85 voet) hoog, met uitzicht over het park en zijn achtbanen. Het maakt sinds de beginjaren in de jaren zeventig deel uit van het park. Min 122cm.",
+        "pt": "Uma roda-gigante clássica da Chance Rides com cerca de 26 m (85 pés) de altura, que oferece vistas sobre o parque e as suas montanhas-russas. Faz parte do parque desde os primeiros anos, na década de 1970. Mín. 122cm.",
+        "ru": "Классическое колесо обозрения Chance Rides высотой около 26 м (85 футов) с видом на парк и его американские горки. Оно стоит в парке с первых лет, с 1970-х. Рост от 122 см.",
+        "zh": "Chance Rides 制造的经典摩天轮，高约26米（85英尺），可以俯瞰乐园和过山车。自20世纪70年代乐园初期就一直在这里。 最低身高122厘米。",
+        "ar": "عجلة فيريس كلاسيكية من Chance Rides بارتفاع نحو 26 م (85 قدمًا) تمنح إطلالة على المتنزه وقطاراته الأفعوانية. وهي جزء من المتنزه منذ سنواته الأولى في السبعينيات. الحد الأدنى 122 سم."
+      }
+    },
+    "carousel": {
+      "desc": {
+        "en": "A historic carousel by Philadelphia Toboggan Coasters with 48 horses. It was built in 1925 for Excelsior Park, which closed in 1973, and has been at Valleyfair since 1976. Hand-held infants must ride in a chariot with a supervising companion rather than on a horse.",
+        "es": "Un histórico carrusel de Philadelphia Toboggan Coasters con 48 caballos. Se construyó en 1925 para Excelsior Park, que cerró en 1973, y está en Valleyfair desde 1976. Los bebés en brazos deben ir en un carruaje con un acompañante responsable en lugar de sobre un caballo.",
+        "fr": "Un carrousel historique de Philadelphia Toboggan Coasters avec 48 chevaux. Il a été construit en 1925 pour Excelsior Park, fermé en 1973, et se trouve à Valleyfair depuis 1976. Les bébés portés doivent prendre place dans une calèche avec un accompagnateur plutôt que sur un cheval.",
+        "de": "Ein historisches Karussell von Philadelphia Toboggan Coasters mit 48 Pferden. Es wurde 1925 für den 1973 geschlossenen Excelsior Park gebaut und steht seit 1976 in Valleyfair. Babys auf dem Arm müssen mit einer Begleitperson in einer Kutsche statt auf einem Pferd fahren.",
+        "it": "Una storica giostra di Philadelphia Toboggan Coasters con 48 cavalli. Fu costruita nel 1925 per l'Excelsior Park, chiuso nel 1973, ed è a Valleyfair dal 1976. I neonati in braccio devono salire su una carrozza con un accompagnatore anziché su un cavallo.",
+        "nl": "Een historische draaimolen van Philadelphia Toboggan Coasters met 48 paarden. Hij werd in 1925 gebouwd voor Excelsior Park, dat in 1973 sloot, en staat sinds 1976 in Valleyfair. Baby's op de arm moeten samen met een begeleider in een koets zitten in plaats van op een paard.",
+        "pt": "Um carrossel histórico da Philadelphia Toboggan Coasters com 48 cavalos. Foi construído em 1925 para o Excelsior Park, que fechou em 1973, e está no Valleyfair desde 1976. Os bebés ao colo têm de andar numa carruagem com um acompanhante em vez de num cavalo.",
+        "ru": "Историческая карусель Philadelphia Toboggan Coasters с 48 лошадками. Её построили в 1925 году для парка Excelsior Park, закрытого в 1973 году, а в Valleyfair она стоит с 1976 года. Младенцы на руках должны кататься в карете вместе с сопровождающим, а не на лошадке.",
+        "zh": "Philadelphia Toboggan Coasters 制造的历史悠久的旋转木马，有48匹木马。它于1925年为1973年关闭的 Excelsior Park 建造，自1976年起落户 Valleyfair。抱在手中的婴儿须由陪同者抱着坐在马车厢里，而不是骑马。",
+        "ar": "دوّارة تاريخية من Philadelphia Toboggan Coasters فيها 48 حصانًا. بُنيت عام 1925 لمتنزه Excelsior Park الذي أُغلق عام 1973، وهي في Valleyfair منذ عام 1976. على الرضّع المحمولين الجلوس في عربة مع مرافق مسؤول بدلًا من ركوب الحصان."
+      }
+    }
+  },
+  "food": {
+    "food_coasters": {
+      "desc": {
+        "en": "1950s-style diner near Xtreme Swing with two-patty burgers, fries and milkshakes. Prices are estimates.",
+        "es": "Restaurante estilo años 50 cerca de Xtreme Swing, con hamburguesas de dos carnes, patatas fritas y batidos. Los precios son estimaciones.",
+        "fr": "Diner des années 50 près de Xtreme Swing, avec des burgers à deux steaks, des frites et des milk-shakes. Les prix sont des estimations.",
+        "de": "Diner im Stil der 1950er nahe Xtreme Swing mit Burgern mit zwei Patties, Pommes und Milchshakes. Die Preise sind Schätzungen.",
+        "it": "Diner in stile anni Cinquanta vicino a Xtreme Swing, con hamburger a due patty, patatine e frappè. I prezzi sono stime.",
+        "nl": "Diner in jarenvijftigstijl bij Xtreme Swing met burgers met twee burgers, friet en milkshakes. Prijzen zijn schattingen.",
+        "pt": "Diner ao estilo dos anos 50 perto do Xtreme Swing, com hambúrgueres de dois hambúrgueres, batatas fritas e batidos. Os preços são estimativas.",
+        "ru": "Закусочная в стиле 1950-х рядом с Xtreme Swing: бургеры с двумя котлетами, картофель фри и молочные коктейли. Цены приблизительные.",
+        "zh": "靠近 Xtreme Swing 的50年代风格餐馆，供应双层肉饼汉堡、薯条和奶昔。价格为估算。",
+        "ar": "مطعم على طراز الخمسينيات قرب Xtreme Swing يقدّم برغر بقطعتين وبطاطس مقلية وميلك شيك. الأسعار تقديرية."
+      }
+    },
+    "food_lucky_loon_kitchen": {
+      "desc": {
+        "en": "\"Up north\" style restaurant near the entrance, with scratch-made chicken tenders, fried fish, mac and cheese and salads, plus patio seating. Prices are estimates.",
+        "es": "Restaurante de estilo «up north» junto a la entrada, con tiras de pollo caseras, pescado frito, macarrones con queso y ensaladas, además de terraza. Los precios son estimaciones.",
+        "fr": "Restaurant de style « up north » près de l'entrée, avec des tenders de poulet maison, du poisson frit, des macaronis au fromage et des salades, ainsi qu'une terrasse. Les prix sont des estimations.",
+        "de": "Restaurant im „Up-North“-Stil nahe dem Eingang mit hausgemachten Chicken Tenders, frittiertem Fisch, Mac and Cheese und Salaten sowie einer Terrasse. Die Preise sind Schätzungen.",
+        "it": "Ristorante in stile «up north» vicino all'ingresso, con straccetti di pollo fatti in casa, pesce fritto, mac and cheese e insalate, oltre a una terrazza. I prezzi sono stime.",
+        "nl": "Restaurant in «up north»-stijl bij de ingang, met zelfgemaakte kipnuggets, gebakken vis, mac and cheese en salades, plus een terras. Prijzen zijn schattingen.",
+        "pt": "Restaurante ao estilo «up north» perto da entrada, com tiras de frango caseiras, peixe frito, macarrão com queijo e saladas, além de esplanada. Os preços são estimativas.",
+        "ru": "Ресторан в стиле «севера» у входа: куриные тендеры собственного приготовления, жареная рыба, макароны с сыром и салаты, есть терраса. Цены приблизительные.",
+        "zh": "靠近入口的“北方风格”餐厅，供应手工现做的炸鸡条、炸鱼、芝士通心粉和沙拉，并设有露台座位。价格为估算。",
+        "ar": "مطعم بطابع «الشمال» قرب المدخل يقدّم قطع دجاج محضّرة يدويًا وسمكًا مقليًا وماك آند تشيز وسلطات، مع مقاعد على شرفة. الأسعار تقديرية."
+      }
+    },
+    "food_renegade_smokehouse": {
+      "desc": {
+        "en": "Smokehouse with slow-cooked meats, smoked turkey legs, cole slaw and kettle chips. Prices are estimates.",
+        "es": "Ahumadero con carnes cocinadas a fuego lento, muslos de pavo ahumados, ensalada de col y patatas kettle. Los precios son estimaciones.",
+        "fr": "Smokehouse avec des viandes cuites lentement, des pilons de dinde fumés, de la salade de chou et des chips kettle. Les prix sont des estimations.",
+        "de": "Smokehouse mit langsam gegartem Fleisch, geräucherten Putenkeulen, Krautsalat und Kettle-Chips. Die Preise sind Schätzungen.",
+        "it": "Smokehouse con carni cotte lentamente, cosce di tacchino affumicate, insalata di cavolo e patatine kettle. I prezzi sono stime.",
+        "nl": "Smokehouse met langzaam gegaarde vleessoorten, gerookte kalkoenpoten, koolsalade en kettlechips. Prijzen zijn schattingen.",
+        "pt": "Smokehouse com carnes cozinhadas lentamente, coxas de peru fumadas, salada de couve e batatas kettle. Os preços são estimativas.",
+        "ru": "Смокхаус с медленно приготовленным мясом, копчёными индюшиными ножками, капустным салатом и чипсами kettle. Цены приблизительные.",
+        "zh": "烟熏烧烤店，供应慢烤腌制肉类、烟熏火鸡腿、凉拌卷心菜和手工薯片。价格为估算。",
+        "ar": "مطعم مأكولات مدخّنة يقدّم لحومًا مطبوخة ببطء وأفخاذ ديك رومي مدخّنة وسلطة ملفوف ورقائق بطاطس كيتل. الأسعار تقديرية."
+      }
+    },
+    "food_northwoods_pizzeria": {
+      "desc": {
+        "en": "Pizzeria near the Carousel with Detroit-style pizza, chicken tenders, hot dogs and cheese curds. Prices are estimates.",
+        "es": "Pizzería cerca del Carrusel con pizza estilo Detroit, tiras de pollo, perritos calientes y cuajada de queso. Los precios son estimaciones.",
+        "fr": "Pizzeria près du Carrousel avec de la pizza façon Detroit, des tenders de poulet, des hot-dogs et des cheese curds. Les prix sont des estimations.",
+        "de": "Pizzeria nahe dem Karussell mit Pizza nach Detroit-Art, Chicken Tenders, Hotdogs und Cheese Curds. Die Preise sind Schätzungen.",
+        "it": "Pizzeria vicino alla Giostra con pizza in stile Detroit, straccetti di pollo, hot dog e cheese curds. I prezzi sono stime.",
+        "nl": "Pizzeria bij de draaimolen met pizza in Detroit-stijl, kipnuggets, hotdogs en cheese curds. Prijzen zijn schattingen.",
+        "pt": "Pizzaria perto do Carrossel com pizza ao estilo de Detroit, tiras de frango, cachorros-quentes e cheese curds. Os preços são estimativas.",
+        "ru": "Пиццерия рядом с каруселью: пицца в стиле Детройта, куриные тендеры, хот-доги и сырные шарики. Цены приблизительные.",
+        "zh": "靠近旋转木马的比萨店，供应底特律风格比萨、炸鸡条、热狗和炸奶酪粒。价格为估算。",
+        "ar": "بيتزيريا قرب الدوّارة تقدّم بيتزا على طراز ديترويت وقطع دجاج ونقانق وجبن مقلي. الأسعار تقديرية."
+      }
+    }
+  },
+  "hotels": {
+    "hotel_holiday_inn_express_shakopee": {
+      "desc": {
+        "en": "IHG hotel close to Valleyfair with an indoor pool, whirlpool, free breakfast and free parking.",
+        "es": "Hotel de IHG cerca de Valleyfair con piscina cubierta, jacuzzi, desayuno gratuito y aparcamiento gratuito.",
+        "fr": "Hôtel IHG proche de Valleyfair avec piscine couverte, bain à remous, petit-déjeuner gratuit et parking gratuit.",
+        "de": "IHG-Hotel in der Nähe von Valleyfair mit Hallenbad, Whirlpool, kostenlosem Frühstück und kostenlosem Parkplatz.",
+        "it": "Hotel IHG vicino a Valleyfair con piscina coperta, idromassaggio, colazione gratuita e parcheggio gratuito.",
+        "nl": "IHG-hotel vlak bij Valleyfair met overdekt zwembad, bubbelbad, gratis ontbijt en gratis parkeren.",
+        "pt": "Hotel IHG perto do Valleyfair com piscina interior, jacuzzi, pequeno-almoço gratuito e estacionamento gratuito.",
+        "ru": "Отель IHG рядом с Valleyfair: крытый бассейн, джакузи, бесплатный завтрак и бесплатная парковка.",
+        "zh": "靠近 Valleyfair 的 IHG 酒店，设有室内泳池、按摩浴池，提供免费早餐和免费停车。",
+        "ar": "فندق من IHG قرب Valleyfair فيه مسبح داخلي وجاكوزي وإفطار مجاني ومواقف مجانية."
+      }
+    },
+    "hotel_hampton_inn_shakopee": {
+      "desc": {
+        "en": "Hotel about 2.9 miles from Valleyfair with an indoor pool, 24-hour gym and free hot breakfast.",
+        "es": "Hotel a unos 2,9 millas (4,7 km) de Valleyfair con piscina cubierta, gimnasio 24 horas y desayuno caliente gratuito.",
+        "fr": "Hôtel à environ 2,9 miles (4,7 km) de Valleyfair avec piscine couverte, salle de sport ouverte 24 h/24 et petit-déjeuner chaud gratuit.",
+        "de": "Hotel rund 4,7 km (2,9 Meilen) von Valleyfair entfernt mit Hallenbad, rund um die Uhr geöffnetem Fitnessraum und kostenlosem warmem Frühstück.",
+        "it": "Hotel a circa 4,7 km (2,9 miglia) da Valleyfair con piscina coperta, palestra aperta 24 ore e colazione calda gratuita.",
+        "nl": "Hotel op ongeveer 4,7 km (2,9 mijl) van Valleyfair met overdekt zwembad, 24-uurs fitnessruimte en gratis warm ontbijt.",
+        "pt": "Hotel a cerca de 4,7 km (2,9 milhas) do Valleyfair com piscina interior, ginásio 24 horas e pequeno-almoço quente gratuito.",
+        "ru": "Отель примерно в 4,7 км (2,9 мили) от Valleyfair: крытый бассейн, круглосуточный фитнес-зал и бесплатный горячий завтрак.",
+        "zh": "距 Valleyfair 约4.7公里（2.9英里）的酒店，设有室内泳池、24小时健身房和免费热早餐。",
+        "ar": "فندق على بُعد نحو 4.7 كم (2.9 ميل) من Valleyfair فيه مسبح داخلي وصالة رياضية على مدار 24 ساعة وإفطار ساخن مجاني."
+      }
+    },
+    "hotel_fairfield_inn_shakopee": {
+      "desc": {
+        "en": "Marriott hotel a few minutes from Valleyfair with an indoor pool, 24-hour gym and free hot breakfast.",
+        "es": "Hotel de Marriott a pocos minutos de Valleyfair con piscina cubierta, gimnasio 24 horas y desayuno caliente gratuito.",
+        "fr": "Hôtel Marriott à quelques minutes de Valleyfair avec piscine couverte, salle de sport ouverte 24 h/24 et petit-déjeuner chaud gratuit.",
+        "de": "Marriott-Hotel wenige Minuten von Valleyfair entfernt mit Hallenbad, rund um die Uhr geöffnetem Fitnessraum und kostenlosem warmem Frühstück.",
+        "it": "Hotel Marriott a pochi minuti da Valleyfair con piscina coperta, palestra aperta 24 ore e colazione calda gratuita.",
+        "nl": "Marriott-hotel op enkele minuten van Valleyfair met overdekt zwembad, 24-uurs fitnessruimte en gratis warm ontbijt.",
+        "pt": "Hotel Marriott a poucos minutos do Valleyfair com piscina interior, ginásio 24 horas e pequeno-almoço quente gratuito.",
+        "ru": "Отель Marriott в нескольких минутах от Valleyfair: крытый бассейн, круглосуточный фитнес-зал и бесплатный горячий завтрак.",
+        "zh": "距 Valleyfair 几分钟车程的万豪酒店，设有室内泳池、24小时健身房和免费热早餐。",
+        "ar": "فندق ماريوت على بُعد دقائق من Valleyfair فيه مسبح داخلي وصالة رياضية على مدار 24 ساعة وإفطار ساخن مجاني."
+      }
+    },
+    "hotel_my_place_shakopee": {
+      "desc": {
+        "en": "Suite hotel with 64 suites, free Wi-Fi and a shared lounge, a few minutes from Valleyfair.",
+        "es": "Hotel de suites con 64 suites, wifi gratuito y sala común, a pocos minutos de Valleyfair.",
+        "fr": "Hôtel de suites avec 64 suites, Wi-Fi gratuit et salon commun, à quelques minutes de Valleyfair.",
+        "de": "Suitenhotel mit 64 Suiten, kostenlosem WLAN und Gemeinschaftslounge, wenige Minuten von Valleyfair entfernt.",
+        "it": "Hotel di suite con 64 suite, Wi-Fi gratuito e lounge comune, a pochi minuti da Valleyfair.",
+        "nl": "Suitehotel met 64 suites, gratis wifi en een gedeelde lounge, op enkele minuten van Valleyfair.",
+        "pt": "Hotel de suítes com 64 suítes, Wi-Fi gratuito e sala comum, a poucos minutos do Valleyfair.",
+        "ru": "Отель с апартаментами: 64 сьюта, бесплатный Wi-Fi и общая гостиная, в нескольких минутах от Valleyfair.",
+        "zh": "共有64间套房的套房酒店，提供免费无线网络和公共休息室，距 Valleyfair 几分钟车程。",
+        "ar": "فندق أجنحة يضم 64 جناحًا مع إنترنت لاسلكي مجاني وصالة مشتركة، على بُعد دقائق من Valleyfair."
+      }
+    },
+    "hotel_mystic_lake_casino": {
+      "desc": {
+        "en": "Large casino hotel in Prior Lake, about 5.6 miles from Shakopee, with a spa, entertainment, bars and restaurants.",
+        "es": "Gran hotel con casino en Prior Lake, a unas 5,6 millas de Shakopee, con spa, espectáculos, bares y restaurantes.",
+        "fr": "Grand hôtel-casino à Prior Lake, à environ 5,6 miles de Shakopee, avec spa, spectacles, bars et restaurants.",
+        "de": "Großes Casinohotel in Prior Lake, etwa 9 km (5,6 Meilen) von Shakopee entfernt, mit Spa, Unterhaltung, Bars und Restaurants.",
+        "it": "Grande hotel con casinò a Prior Lake, a circa 9 km (5,6 miglia) da Shakopee, con spa, spettacoli, bar e ristoranti.",
+        "nl": "Groot casinohotel in Prior Lake, ongeveer 9 km (5,6 mijl) van Shakopee, met spa, entertainment, bars en restaurants.",
+        "pt": "Grande hotel-casino em Prior Lake, a cerca de 9 km (5,6 milhas) de Shakopee, com spa, espetáculos, bares e restaurantes.",
+        "ru": "Большой отель-казино в Прайор-Лейк, примерно в 9 км (5,6 мили) от Шакопи: спа, развлечения, бары и рестораны.",
+        "zh": "位于 Prior Lake 的大型赌场酒店，距 Shakopee 约9公里（5.6英里），设有水疗中心、娱乐演出、酒吧和餐厅。",
+        "ar": "فندق كازينو كبير في Prior Lake على بُعد نحو 9 كم (5.6 ميل) من Shakopee، فيه سبا وعروض ترفيهية وحانات ومطاعم."
+      }
+    }
+  }
+}
